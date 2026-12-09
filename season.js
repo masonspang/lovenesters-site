@@ -43,11 +43,14 @@
           <a class="btn btn-ghost" href="events.html">See the events calendar</a>
         </div>
         <div class="sgrid2">${picks.map(v => `
-          <a class="scard" href="https://www.youtube.com/${v.short ? 'shorts/' : 'watch?v='}${esc(v.id)}" target="_blank" rel="noopener">
-            <span class="thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="tplay" aria-hidden="true">▶</span></span>
-            <b>${esc(v.title)}</b>
-            ${v.place ? `<small>${esc(v.place.town)}, ${esc(v.place.state)}</small>` : ''}
-          </a>`).join('')}</div>
+          <div class="scard">
+            <a class="scard-link" href="https://www.youtube.com/${v.short ? 'shorts/' : 'watch?v='}${esc(v.id)}" target="_blank" rel="noopener">
+              <span class="thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="tplay" aria-hidden="true">▶</span></span>
+              <b>${esc(v.title)}</b>
+              ${v.place ? `<small>${esc(v.place.town)}, ${esc(v.place.state)}</small>` : ''}
+            </a>
+            ${window.LN_SHARE_BTN ? window.LN_SHARE_BTN('https://www.youtube.com/watch?v=' + v.id, v.title) : ''}
+          </div>`).join('')}</div>
       </div>`;
     box.hidden = false;
   }

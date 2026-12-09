@@ -77,8 +77,8 @@
         <a class="btn btn-heart" href="plan.html">Plan a trip for me</a>`;
       return;
     }
-    const vids = p.videos.map(v => `<li><a class="vid" href="${esc(watchUrl(v))}" target="_blank" rel="noopener" data-id="${esc(v.id)}" data-short="${v.short ? 1 : ''}">
-        <span class="vplay" aria-hidden="true">▶</span><span>${esc(v.title)}</span></a></li>`).join('');
+    const vids = p.videos.map(v => `<li class="vrow"><a class="vid" href="${esc(watchUrl(v))}" target="_blank" rel="noopener" data-id="${esc(v.id)}" data-short="${v.short ? 1 : ''}">
+        <span class="vplay" aria-hidden="true">▶</span><span>${esc(v.title)}</span></a>${window.LN_SHARE_BTN ? window.LN_SHARE_BTN(watchUrl(v), v.title) : ''}</li>`).join('');
     panel.innerHTML = `
       <p class="ptag">${esc(p.town)}, ${esc(p.state)}</p>
       <h3>${esc(p.name)}</h3>

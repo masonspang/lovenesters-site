@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan your adventure</title>
+<meta name="claude:search" content="Adventure planner for the Lovenesters travel channel. A visitor picks where they're starting, how long they have and what they enjoy, or searches a word like waterfalls, and gets a Lovenesters-approved trip of places the couple has visited, with episodes, websites and a driving route. Styled like a vintage road-trip ticket and itinerary.">
+<meta name="description" content="Tell us where you're starting and what you love, and get a Lovenesters-approved Midwest adventure built from places Jeff and Debbye have been.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path d="M6 36c4 16 48 16 52 0" fill="#8a5a2b"/>
+      <path d="M6 36c8 6 44 6 52 0M9 42c10 5 36 5 46 0M14 48c8 3 28 3 36 0" stroke="#c48a4a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M32 34c-9-6-14-11-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-5 11-14 17z" fill="#e04a3f"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <div class="links">
+      <a href="index.html#videos">Videos</a>
+      <a href="plan.html" aria-current="page">Plan a trip</a>
+      <a href="map.html">Adventure map</a>
+      <a href="index.html#about">About us</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band planhead">
+  <div class="wrap">
+    <h1>Plan a Lovenesters-approved adventure</h1>
+    <p>Tell us where you're starting and what the two of you love. We'll build a trip from places we've actually been, with the episode to watch before you go.</p>
+  </div>
+</header>
+
+<main class="band planband">
+  <div class="wrap plangrid">
+    <form class="planner" id="planner" novalidate>
+      <label>Search for something specific <span class="opt">(optional)</span>
+        <input id="q" type="search" placeholder="Waterfalls, art, Dells, pie…" autocomplete="off">
+      </label>
+
+      <fieldset>
+        <legend>Where are you starting?</legend>
+        <div class="row">
+          <select id="start" aria-label="Starting city"></select>
+          <button type="button" class="btn btn-ghost small" id="locate">Use my location</button>
+        </div>
+        <p class="hint" id="lochint"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>How much time do you have?</legend>
+        <div class="seg" id="length"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>What sounds fun?</legend>
+        <div class="tagpick" id="tags"></div>
+      </fieldset>
+
+      <button class="btn btn-heart big" type="submit">Build our adventure</button>
+    </form>
+
+    <section class="ticket" id="result" aria-live="polite"></section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <p>© <span id="yr"></span> Lovenesters · Jeff and Debbye · Made in the Midwest</p>
+  </div>
+</footer>
+
+<script src="places.js"></script>
+<script src="plan.js"></script>
+</body>
+</html>

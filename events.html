@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events calendar</title>
+<meta name="claude:search" content="Year-round calendar of Midwest events the Lovenesters travel channel has filmed, like winter festivals, tulip and cranberry festivals, Halloween trails, train shows and Christmas light displays. Months run from now through the next year, each with the episode to watch and the event's website. A seasonal events guide or festival calendar.">
+<meta name="description" content="Yearly Midwest events Jeff and Debbye have filmed, month by month, with the episode to watch before you go.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path d="M6 36c4 16 48 16 52 0" fill="#8a5a2b"/>
+      <path d="M6 36c8 6 44 6 52 0M9 42c10 5 36 5 46 0M14 48c8 3 28 3 36 0" stroke="#c48a4a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M32 34c-9-6-14-11-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-5 11-14 17z" fill="#e04a3f"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <div class="links">
+      <a href="index.html#videos">Videos</a>
+      <a href="plan.html">Plan a trip</a>
+      <a href="map.html">Adventure map</a>
+      <a href="events.html" aria-current="page">Events</a>
+      <a href="partners.html">Work with us</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band evhead">
+  <div class="wrap">
+    <h1>Events calendar</h1>
+    <p>The yearly festivals, light shows and shows we've filmed and loved, month by month from now. Watch our episode first, then check the event's site for this year's dates.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="cal" id="cal"></div>
+    <div class="evcta">
+      <div><h3>Running an event we should see?</h3><p>Festivals, light shows and car shows are some of our favorite episodes.</p></div>
+      <a class="btn btn-heart" href="partners.html#inquire">Tell us about it</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <p>© <span id="yr"></span> Lovenesters · Jeff and Debbye · Made in the Midwest</p>
+  </div>
+</footer>
+
+<script src="places.js"></script>
+<script src="events.js"></script>
+<script>
+{
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const titles = {};
+  for (const p of window.PLACES || []) for (const v of p.videos) titles[v.id] = v.title;
+  for (const v of window.MORE_VIDEOS || []) titles[v.id] = v.title;
+  const today = new Date();
+  const m0 = today.getMonth();
+  const year = today.getFullYear();
+  const cal = document.getElementById('cal');
+  cal.innerHTML = Array.from({ length: 12 }, (_, k) => {
+    const m = (m0 + k) % 12;
+    const y = year + Math.floor((m0 + k) / 12);
+    const evs = (window.EVENTS || []).filter(e => e.months.includes(m + 1));
+    return `<section class="month ${k === 0 ? 'now' : ''} ${evs.length ? '' : 'quiet'}">
+      <h2>${esc(MONTHS[m])} <small>${y}</small>${k === 0 ? '<span class="nowtag">Now</span>' : ''}</h2>
+      ${evs.length ? `<ul>${evs.map(e => `
+        <li>
+          <b>${esc(e.name)}</b>
+          <span class="evmeta">${esc(e.town)} · ${esc(e.when)}</span>
+          <span class="evlinks">
+            ${e.videos.slice(0, 2).map(id => `<a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">▶ ${esc((titles[id] || 'Watch our episode').slice(0, 48))}${(titles[id] || '').length > 48 ? '…' : ''}</a>`).join('')}
+            ${e.site ? `<a href="${esc(e.site)}" target="_blank" rel="noopener">Event website</a>` : ''}
+          </span>
+        </li>`).join('')}</ul>` : `<p class="note">No filmed events yet. <a href="plan.html">Plan a trip instead</a>.</p>`}
+    </section>`;
+  }).join('');
+  document.getElementById('yr').textContent = year;
+}
+</script>
+</body>
+</html>

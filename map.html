@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovenesters adventure map</title>
+<meta name="claude:search" content="Interactive map of the places the Lovenesters YouTube channel has visited around the Upper Midwest and Lake Superior. Click a heart pin or a list card to see the episode, watch the video, and open the place's website or directions. Styled like a vintage road-trip map with lake-blue water and filter chips by state.">
+<meta name="description" content="Every stop Jeff and Debbye have filmed, on one map, with links to the video and the place's website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64">
+      <path d="M6 36c4 16 48 16 52 0" fill="#8a5a2b"/>
+      <path d="M6 36c8 6 44 6 52 0M9 42c10 5 36 5 46 0M14 48c8 3 28 3 36 0" stroke="#c48a4a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M32 34c-9-6-14-11-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-5 11-14 17z" fill="#e04a3f"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <div class="links">
+      <a href="index.html#videos">Videos</a>
+      <a href="map.html" aria-current="page">Adventure map</a>
+      <a href="index.html#about">About us</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band maphead">
+  <div class="wrap">
+    <h1>Our adventure map</h1>
+    <p>Every stop we've filmed, from Iowa's Amana Colonies to the far side of Lake Superior. Tap a heart to watch the episode and plan your own visit.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filter by state"></div>
+  </div>
+</header>
+
+<main class="band mapband">
+  <div class="wrap mapgrid">
+    <div class="mapfig" id="mapfig">
+      <svg id="map" viewBox="0 0 1000 720" role="img" aria-label="Map of the Upper Midwest and Lake Superior with heart pins at each place the Lovenesters visited">
+        <rect width="1000" height="720" class="water"/>
+        <g id="base"></g>
+        <g id="pins"></g>
+      </svg>
+      <div class="legend">
+        <span><i class="lg ep"></i>Has an episode</span>
+        <span><i class="lg mn"></i>Talked about, video to add</span>
+      </div>
+      <p class="loading" id="loading">Unfolding the map…</p>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <div class="wrap">
+    <h2 class="listhead">All the stops <span id="count"></span></h2>
+    <div class="plist" id="plist"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <p>© <span id="yr"></span> Lovenesters · Jeff and Debbye · Made in the Midwest</p>
+  </div>
+</footer>
+
+<script src="places.js"></script>
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-geo.min.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

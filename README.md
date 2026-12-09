@@ -1,0 +1,32 @@
+# Lovenesters website (draft)
+
+A plain HTML/CSS/JS static site. No build step, no framework: open `index.html` in a browser or upload the folder to any static host.
+
+## Files
+- `index.html` – all page content (hero, latest videos, states, about, follow links, contact, footer)
+- `styles.css` – design (lake teal, goldenrod, cherry red; Lilita One + Nunito from Google Fonts)
+- `script.js` – state cards, click-to-play YouTube player, contact form handling
+- `map.html` + `map.js` – the interactive adventure map (pins, state filters, place panel, list)
+- `places.js` – **the list of places on the map.** Add a trip by copying a block and setting lat/lng, videos and website
+- `basemap.json` – pre-drawn Midwest/Great Lakes outlines (from Natural Earth and US Census data via us-atlas, world-atlas and @geo-maps/earth-lakes-10m)
+- `vendor/` – d3-array and d3-geo, used only to place the pins
+
+## Before going live
+1. **Photos and logo:** swap the placeholder "Photo of Jeff and Debbye goes here" box and the nest-heart logo for real assets from the channel.
+2. **Social links:** Instagram and Facebook are linked; the merch card is still a placeholder.
+3. **Email:** replace `hello@yourdomain.com` in the contact section.
+4. **Contact form:** create a free form at formspree.io (or Netlify Forms) and paste its URL into `FORM_ENDPOINT` in `script.js`.
+5. **Copy:** have Jeff and Debbye review the About text and the state blurbs.
+
+## Adventure map
+18 places so far: 12 with a confirmed Lovenesters video, 6 mentioned in TV/news interviews (TMJ4, The Freeman) that still need their video link.
+Videos found but not yet pinned (location unclear from the title): "Wisconsin Ford museum preview" (k5glF_Z0X0c), "Check out these vintage snowmobiles…" (YiU49FKhWkc), "Exploring Hidden Treasures in a Small Town!" (4X-9Mv-t4V0, southern Iowa Great River Road).
+Ask the channel for a full export of their video list (YouTube Studio → Content) plus the businesses they'd like linked.
+Note: `map.html` loads `basemap.json` with fetch(), so open it through a web server (or the live host), not by double-clicking the file.
+
+## Latest videos
+The player loads the channel's uploads playlist (`UU` + channel id), so it always shows the newest videos with no maintenance. In the Claude preview, YouTube embeds are blocked, so the play button opens the channel instead; on a real domain it plays inline.
+
+## Deploying (free options)
+- **GitHub Pages:** push this folder to a repo, Settings → Pages → deploy from branch.
+- **Netlify / Cloudflare Pages:** drag-and-drop the folder, then point their domain's DNS at it.

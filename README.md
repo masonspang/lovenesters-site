@@ -7,6 +7,7 @@ A plain HTML/CSS/JS static site. No build step, no framework: open `index.html` 
 - `styles.css` – design (lake teal, goldenrod, cherry red; Lilita One + Nunito from Google Fonts)
 - `script.js` – state cards, click-to-play YouTube player, contact form handling
 - `map.html` + `map.js` – the interactive adventure map (pins, state filters, place panel, list)
+- `partners.html` + `partners.js` – "Work with us" page for restaurants, attractions, resorts and tourism boards, with an inquiry form (set `FORM_ENDPOINT` in partners.js too). Jeff and Debbye should confirm the promises on it (reply time, filming time, disclosure policy)
 - `plan.html` + `plan.js` – the "Plan a Lovenesters-approved adventure" trip builder. Visitors pick a start city (or their location), trip length, interests, or search a word, and get 1–5 stops from `places.js` ordered as a route, with episodes, websites and a Google Maps route link. Start cities, interest labels and trip lengths are lists at the top of `plan.js`
 - `places.js` – the places on the map and in the planner. **Generated** by `data/build_places.py`; edit that instead. Add a trip by copying a block and setting lat/lng, videos and website
 - `basemap.json` – pre-drawn Midwest/Great Lakes outlines (from Natural Earth and US Census data via us-atlas, world-atlas and @geo-maps/earth-lakes-10m)

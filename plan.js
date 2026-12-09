@@ -19,7 +19,8 @@
     ['Appleton, WI', 44.2619, -88.4154], ['Wausau, WI', 44.9591, -89.6301], ['Eau Claire, WI', 44.8113, -91.4985],
     ['La Crosse, WI', 43.8014, -91.2396], ['Chicago, IL', 41.8781, -87.6298], ['Rockford, IL', 42.2711, -89.094],
     ['Minneapolis–St. Paul, MN', 44.9778, -93.265], ['Duluth, MN', 46.7867, -92.1005], ['Des Moines, IA', 41.5868, -93.625],
-    ['Iowa City, IA', 41.6611, -91.5302], ['Grand Rapids, MI', 42.9634, -85.6681], ['Detroit, MI', 42.3314, -83.0458]
+    ['Iowa City, IA', 41.6611, -91.5302], ['Grand Rapids, MI', 42.9634, -85.6681], ['Detroit, MI', 42.3314, -83.0458],
+    ['Sioux Falls, SD', 43.5446, -96.7311], ['Rapid City, SD', 44.0805, -103.231]
   ];
 
   // ---- helpers ----
@@ -29,7 +30,14 @@
     const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a[0])) * Math.cos(toRad(b[0])) * Math.sin(dLng / 2) ** 2;
     return 12742 * Math.asin(Math.sqrt(h));
   };
-  const driveHr = (a, b) => km(a, b) * 1.25 / 88; // road factor and highway speed: a rough estimate
+  // Lake Michigan is in the way between Wisconsin and west Michigan: route those trips around it via Chicago
+  const CHI = [41.8781, -87.6298];
+  const acrossLake = (a, b) => {
+    const west = p => p[1] < -87.4 && p[0] > 41.9, eastLP = p => p[1] > -87.0 && p[0] < 45.75 && p[0] > 41.7;
+    return (west(a) && eastLP(b)) || (west(b) && eastLP(a));
+  };
+  const roadKm = (a, b) => acrossLake(a, b) ? km(a, CHI) + km(CHI, b) : km(a, b);
+  const driveHr = (a, b) => roadKm(a, b) * 1.25 / 88; // road factor and highway speed: a rough estimate
   const fmtHr = h => h < 0.75 ? Math.max(5, Math.round(h * 60 / 5) * 5) + ' min' : (Math.round(h * 2) / 2) + ' hr';
   const ll = p => [p.lat, p.lng];
   const watchUrl = v => v.short ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id;
@@ -95,7 +103,7 @@
       const tagHits = state.tags.filter(t => (p.tags || []).includes(t));
       const wordHits = words.filter(w => hay.includes(w) || hay.includes(w.replace(/s$/, '')));
       const hr = driveHr(origin, ll(p));
-      let score = tagHits.length * 3 + wordHits.length * 6 + (p.kind === 'episode' ? 1.5 : 0) - hr * 0.35;
+      let score = tagHits.length * 3 + wordHits.length * 6 + p.videos.length * 0.3 - hr * ({ day: 0.35, night: 0.2, weekend: 0.1, big: 0.03 }[L.id] || 0.2);
       return { p, hr, tagHits, wordHits, score };
     });
 
@@ -110,11 +118,11 @@
     const picked = [anchor];
     let hours = anchor.p.hours || 3;
     const others = scored
-      .filter(s => s !== anchor && s.hr <= L.maxHr && km(ll(s.p), ll(anchor.p)) < (L.id === 'day' ? 90 : L.id === 'night' ? 150 : L.id === 'weekend' ? 220 : 400))
-      .map(s => ({ ...s, score: s.score + (s.tagHits.length || s.wordHits.length ? 2 : 0) - km(ll(s.p), ll(anchor.p)) / 50 }))
+      .filter(s => s !== anchor && s.hr <= L.maxHr && roadKm(ll(s.p), ll(anchor.p)) < (L.id === 'day' ? 90 : L.id === 'night' ? 150 : L.id === 'weekend' ? 220 : 400))
+      .map(s => ({ ...s, score: s.score + (s.tagHits.length || s.wordHits.length ? 2 : 0) - roadKm(ll(s.p), ll(anchor.p)) / 50 }))
       .sort((a, b) => b.score - a.score);
     const filtered = words.length || state.tags.length;
-    const matches = s => s.tagHits.length || s.wordHits.length;
+    const matches = s => (state.tags.length && s.tagHits.length) || (words.length && s.wordHits.length >= anchor.wordHits.length && s.wordHits.length);
     // matching stops first; unrelated ones only to round out a trip that would otherwise be a single stop
     for (const pass of [true, false]) {
       for (const s of others) {
@@ -130,7 +138,7 @@
     const route = [];
     let cur = origin, rest = picked.slice(), drive = 0;
     while (rest.length) {
-      rest.sort((a, b) => km(cur, ll(a.p)) - km(cur, ll(b.p)));
+      rest.sort((a, b) => roadKm(cur, ll(a.p)) - roadKm(cur, ll(b.p)));
       const n = rest.shift();
       n.leg = driveHr(cur, ll(n.p)); drive += n.leg;
       route.push(n); cur = ll(n.p);

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lovenesters adventure map</title>
-<meta name="claude:search" content="Interactive map of the places the Lovenesters YouTube channel has visited around the Upper Midwest and Lake Superior. Click a heart pin or a list card to see the episode, watch the video, and open the place's website or directions. Styled like a vintage road-trip map with lake-blue water and filter chips by state.">
+<meta name="claude:search" content="Interactive map of the places the Lovenesters YouTube channel has visited across the Midwest, from South Dakota to Michigan and around Lake Superior. Click a heart pin or a list card to see the episode, watch the video, and open the place's website or directions. Styled like a vintage road-trip map with lake-blue water and filter chips by state.">
 <meta name="description" content="Every stop Jeff and Debbye have filmed, on one map, with links to the video and the place's website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,7 +40,7 @@
 <header class="band maphead">
   <div class="wrap">
     <h1>Our adventure map</h1>
-    <p>Every stop we've filmed, from Iowa's Amana Colonies to the far side of Lake Superior. Tap a heart to watch the episode, or <a href="plan.html">let us plan a trip for you</a>.</p>
+    <p>Every stop we've filmed, from the Black Hills to Mackinac Island and around Lake Superior. Tap a heart to watch the episode, or <a href="plan.html">let us plan a trip for you</a>.</p>
     <div class="chips" id="chips" role="group" aria-label="Filter by state"></div>
   </div>
 </header>
@@ -48,15 +48,12 @@
 <main class="band mapband">
   <div class="wrap mapgrid">
     <div class="mapfig" id="mapfig">
-      <svg id="map" viewBox="0 0 1000 720" role="img" aria-label="Map of the Upper Midwest and Lake Superior with heart pins at each place the Lovenesters visited">
-        <rect width="1000" height="720" class="water"/>
+      <svg id="map" viewBox="0 0 1000 600" role="img" aria-label="Map of the Midwest from South Dakota to Michigan and Lake Superior with heart pins at each place the Lovenesters visited">
+        <rect width="1000" height="600" class="water"/>
         <g id="base"></g>
         <g id="pins"></g>
       </svg>
-      <div class="legend">
-        <span><i class="lg ep"></i>Has an episode</span>
-        <span><i class="lg mn"></i>Talked about, video to add</span>
-      </div>
+      <p class="mapnote" id="mapnote" hidden>These trips are beyond the map. Pick one from the list below.</p>
       <p class="loading" id="loading">Unfolding the map…</p>
     </div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
@@ -65,6 +62,10 @@
   <div class="wrap">
     <h2 class="listhead">All the stops <span id="count"></span></h2>
     <div class="plist" id="plist"></div>
+    <details class="morevids">
+      <summary>Road trips, round-ups and more videos <span id="morecount"></span></summary>
+      <ul id="more"></ul>
+    </details>
   </div>
 </main>
 

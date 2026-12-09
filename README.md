@@ -8,7 +8,7 @@ A plain HTML/CSS/JS static site. No build step, no framework: open `index.html` 
 - `script.js` – state cards, click-to-play YouTube player, contact form handling
 - `map.html` + `map.js` – the interactive adventure map (pins, state filters, place panel, list)
 - `plan.html` + `plan.js` – the "Plan a Lovenesters-approved adventure" trip builder. Visitors pick a start city (or their location), trip length, interests, or search a word, and get 1–5 stops from `places.js` ordered as a route, with episodes, websites and a Google Maps route link. Start cities, interest labels and trip lengths are lists at the top of `plan.js`
-- `places.js` – **the list of places on the map and in the planner** (each has `hours` and `tags` for the planner). Add a trip by copying a block and setting lat/lng, videos and website
+- `places.js` – the places on the map and in the planner. **Generated** by `data/build_places.py`; edit that instead. Add a trip by copying a block and setting lat/lng, videos and website
 - `basemap.json` – pre-drawn Midwest/Great Lakes outlines (from Natural Earth and US Census data via us-atlas, world-atlas and @geo-maps/earth-lakes-10m)
 - `vendor/` – d3-array and d3-geo, used only to place the pins
 
@@ -20,9 +20,10 @@ A plain HTML/CSS/JS static site. No build step, no framework: open `index.html` 
 5. **Copy:** have Jeff and Debbye review the About text and the state blurbs.
 
 ## Adventure map
-18 places so far: 12 with a confirmed Lovenesters video, 6 mentioned in TV/news interviews (TMJ4, The Freeman) that still need their video link.
-Videos found but not yet pinned (location unclear from the title): "Wisconsin Ford museum preview" (k5glF_Z0X0c), "Check out these vintage snowmobiles…" (YiU49FKhWkc), "Exploring Hidden Treasures in a Small Town!" (4X-9Mv-t4V0, southern Iowa Great River Road).
-Ask the channel for a full export of their video list (YouTube Studio → Content) plus the businesses they'd like linked.
+120 places and every video from the channel's Videos tab (pasted 2026-12-09). 48 videos that aren't tied to one spot (road trips, round-ups, events whose location isn't in the title) are listed under "Road trips, round-ups and more videos" on the map page.
+
+**To add or change places:** edit the table in `data/build_places.py`, add new videos to `data/videos.txt` (`id|title`), then run `python3 data/build_places.py`. It rewrites `places.js` and lists any videos that are not pinned yet.
+Locations are town-level, picked from video titles; websites are only filled in where the official site was certain. Jeff and Debbye should review both, especially for the unpinned videos and businesses named in their descriptions.
 Note: `map.html` loads `basemap.json` with fetch(), so open it through a web server (or the live host), not by double-clicking the file.
 
 ## Latest videos

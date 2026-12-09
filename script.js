@@ -6,11 +6,11 @@
 
   // ---- States ("Where we roam") ----
   const states = [
-    { name: 'Wisconsin', blurb: 'Madison, the Dells, Eau Claire, Lake Geneva and more.' },
-    { name: 'Minnesota', blurb: 'Mall of America and the North Shore of Lake Superior.' },
-    { name: 'Michigan', blurb: 'Mackinac Island and the Lake Superior shore.' },
-    { name: 'Iowa', blurb: 'The Amana Colonies and the Great River Road.' },
-    { name: 'And nearby', blurb: "Ontario's side of the Lake Superior Circle Tour." }
+    { name: 'Wisconsin', blurb: 'The Dells, Door County, Madison, Milwaukee and dozens of small towns.' },
+    { name: 'Minnesota', blurb: 'Mall of America, New Ulm, Stillwater and the North Shore.' },
+    { name: 'Michigan', blurb: 'Mackinac, Pictured Rocks, Sleeping Bear and the Keweenaw.' },
+    { name: 'Iowa', blurb: 'Decorah, Dubuque, Pella and the Amana Colonies.' },
+    { name: 'And nearby', blurb: "South Dakota's Black Hills, Galena and Lake Superior's Canadian shore." }
   ];
   const yt = q => 'https://www.youtube.com/@Lovenesters/search?query=' + encodeURIComponent(q);
   document.getElementById('sgrid').innerHTML = states.map(s => `

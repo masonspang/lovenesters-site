@@ -35,23 +35,31 @@
   const visible = p => test(p);
   const filtered = () => GROUPS.some(g => pick[g.id] !== 0);
   const filtersEl = document.getElementById('filters');
+  // compact dropdowns: built once, counts refreshed on every change
+  filtersEl.innerHTML = GROUPS.map(g => `
+    <label class="fsel"><span>${esc(g.label)}</span>
+      <select data-g="${g.id}">${g.opts.map(([name], k) => `<option value="${k}">${esc(name)}</option>`).join('')}</select>
+    </label>`).join('');
   function drawFilters() {
-    filtersEl.innerHTML = GROUPS.map(g => `
-      <div class="frow" role="group" aria-label="${esc(g.label)}">
-        <span class="flabel">${esc(g.label)}</span>
-        <div class="chips">${g.opts.map(([name, fn], k) => {
-          const n = places.filter(p => fn(p) && test(p, g.id)).length;
-          return (k === 0 || n || pick[g.id] === k) ? `<button type="button" class="chip" data-g="${g.id}" data-k="${k}" aria-pressed="${pick[g.id] === k}">${esc(name)} <small>${n}</small></button>` : '';
-        }).join('')}</div>
-      </div>`).join('');
+    for (const g of GROUPS) {
+      const sel = filtersEl.querySelector(`select[data-g="${g.id}"]`);
+      sel.value = String(pick[g.id]);
+      g.opts.forEach(([name, fn], k) => {
+        const n = places.filter(p => fn(p) && test(p, g.id)).length;
+        const o = sel.options[k];
+        o.textContent = `${name} (${n})`;
+        o.disabled = k !== 0 && !n && pick[g.id] !== k;
+      });
+      sel.closest('.fsel').classList.toggle('on', pick[g.id] !== 0);
+    }
     const n = places.filter(visible).length;
     document.getElementById('fsum').innerHTML = filtered()
-      ? `Showing ${n} of ${places.length} places. <button type="button" class="linkbtn" id="freset">Clear filters</button>` : '';
+      ? `Showing ${n} of ${places.length} places · <button type="button" class="linkbtn" id="freset">Clear filters</button>` : `${places.length} places · ${nVideos} videos`;
   }
-  filtersEl.addEventListener('click', e => {
-    const b = e.target.closest('.chip');
-    if (!b) return;
-    pick[b.dataset.g] = +b.dataset.k;
+  filtersEl.addEventListener('change', e => {
+    const sel = e.target.closest('select');
+    if (!sel) return;
+    pick[sel.dataset.g] = +sel.value;
     render();
   });
   document.getElementById('fsum').addEventListener('click', e => {

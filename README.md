@@ -15,7 +15,7 @@ A plain HTML/CSS/JS static site. No build step, no framework: open `index.html` 
 ## Before going live
 1. **Photos and logo:** swap the placeholder "Photo of Jeff and Debbye goes here" box and the nest-heart logo for real assets from the channel.
 2. **Social links:** Instagram and Facebook are linked; the merch card is still a placeholder.
-3. **Email:** replace `hello@yourdomain.com` in the contact section.
+3. **Email:** lovenestersadventures@gmail.com is on the contact section.
 4. **Contact form:** create a free form at formspree.io (or Netlify Forms) and paste its URL into `FORM_ENDPOINT` in `script.js`.
 5. **Copy:** have Jeff and Debbye review the About text and the state blurbs.
 

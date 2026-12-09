@@ -852,6 +852,10 @@ window.PLACES = [
    {
     "id": "wz4eVCnGq94",
     "title": "Pumpkins like you've never seen before: The Hollows at Phantom Lake 2024"
+   },
+   {
+    "id": "8neVGpt254w",
+    "title": "Inside the most MAGICAL Halloween trail in the Midwest"
    }
   ]
  },
@@ -2959,10 +2963,6 @@ window.MORE_VIDEOS = [
  {
   "id": "mAXLY5EfB9o",
   "title": "Exploring a Massive Train show and meeting an Impractical Joker!"
- },
- {
-  "id": "8neVGpt254w",
-  "title": "Inside the most MAGICAL Halloween trail in the Midwest"
  },
  {
   "id": "ycfvqthgwU4",

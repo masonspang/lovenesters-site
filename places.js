@@ -110,7 +110,8 @@ window.PLACES = [
    "family",
    "indoor",
    "food",
-   "quirky"
+   "quirky",
+   "splurge"
   ],
   "blurb": "Indoor waterpark, new Aquadome slides, Tom Foolery and the food.",
   "videos": [
@@ -148,7 +149,8 @@ window.PLACES = [
   "tags": [
    "water",
    "family",
-   "indoor"
+   "indoor",
+   "splurge"
   ],
   "blurb": "The full guide and what changed in the latest updates.",
   "videos": [
@@ -174,7 +176,8 @@ window.PLACES = [
   "tags": [
    "water",
    "family",
-   "quirky"
+   "quirky",
+   "splurge"
   ],
   "blurb": "Neon Nights at Noah's Ark and the tallest waterslide in America at Mt. Olympus.",
   "videos": [
@@ -203,7 +206,8 @@ window.PLACES = [
   "tags": [
    "quirky",
    "family",
-   "indoor"
+   "indoor",
+   "splurge"
   ],
   "blurb": "Treehouses, a fantasy-style resort, Chula Vista and a hotel unlike anything else.",
   "videos": [
@@ -1469,7 +1473,8 @@ window.PLACES = [
   "hours": 8,
   "tags": [
    "outdoors",
-   "water"
+   "water",
+   "splurge"
   ],
   "blurb": "Possibly Wisconsin's most romantic getaway.",
   "videos": [
@@ -1858,7 +1863,8 @@ window.PLACES = [
    "outdoors",
    "history",
    "food",
-   "water"
+   "water",
+   "splurge"
   ],
   "blurb": "A car-free island and the iconic Grand Hotel.",
   "videos": [

@@ -13,25 +13,50 @@
   const region = p => MAPPED.includes(p.state) ? p.state : 'Further afield';
   const nVideos = new Set(places.flatMap(p => p.videos.map(v => v.id))).size;
 
-  let filter = 'All';
   let selected = -1;
   let W = 1000, H = 600;
   let project = null;
 
-  // ---- filter chips ----
-  const counts = {};
-  for (const p of places) counts[region(p)] = (counts[region(p)] || 0) + 1;
-  const chipNames = ['All', ...[...MAPPED, 'Further afield'].filter(s => counts[s])];
-  const chips = document.getElementById('chips');
-  chips.innerHTML = chipNames.map(s => `<button type="button" class="chip" data-s="${esc(s)}" aria-pressed="${s === filter}">${esc(s)} <small>${s === 'All' ? places.length : counts[s]}</small></button>`).join('');
-  chips.addEventListener('click', e => {
+  // ---- filters: one choice per group, groups combine ----
+  const WINTER = /christmas|winter|snow|santa|holiday|lights|krampus|birkebeiner|nutcracker/i;
+  const has = (p, t) => (p.tags || []).includes(t);
+  const GROUPS = [
+    { id: 'region', label: 'Region', opts: [['All', () => true], ...[...MAPPED, 'Further afield'].map(r => [r, p => region(p) === r])] },
+    { id: 'act', label: 'Activity', opts: [['Any', () => true],
+      ['Outdoors and hikes', p => has(p, 'outdoors')], ['On the water', p => has(p, 'water')], ['Food and drink', p => has(p, 'food')],
+      ['Art', p => has(p, 'art')], ['History and museums', p => has(p, 'history')], ['Quirky', p => has(p, 'quirky')],
+      ['Family fun', p => has(p, 'family')], ['Small towns', p => has(p, 'smalltown')], ['Shopping', p => has(p, 'shopping')], ['Rainy day', p => has(p, 'indoor')]] },
+    { id: 'pace', label: 'Pace and budget', opts: [['Any', () => true],
+      ['Active', p => has(p, 'outdoors')], ['Easygoing', p => !has(p, 'outdoors')], ['Free or cheap', p => has(p, 'free')], ['Splurge', p => has(p, 'splurge')]] },
+    { id: 'season', label: 'Season', opts: [['Any time', () => true], ['Winter and holidays', p => p.videos.some(v => WINTER.test(v.title))]] }
+  ];
+  const pick = Object.fromEntries(GROUPS.map(g => [g.id, 0]));
+  const test = (p, skip) => GROUPS.every(g => g.id === skip || g.opts[pick[g.id]][1](p));
+  const visible = p => test(p);
+  const filtered = () => GROUPS.some(g => pick[g.id] !== 0);
+  const filtersEl = document.getElementById('filters');
+  function drawFilters() {
+    filtersEl.innerHTML = GROUPS.map(g => `
+      <div class="frow" role="group" aria-label="${esc(g.label)}">
+        <span class="flabel">${esc(g.label)}</span>
+        <div class="chips">${g.opts.map(([name, fn], k) => {
+          const n = places.filter(p => fn(p) && test(p, g.id)).length;
+          return (k === 0 || n || pick[g.id] === k) ? `<button type="button" class="chip" data-g="${g.id}" data-k="${k}" aria-pressed="${pick[g.id] === k}">${esc(name)} <small>${n}</small></button>` : '';
+        }).join('')}</div>
+      </div>`).join('');
+    const n = places.filter(visible).length;
+    document.getElementById('fsum').innerHTML = filtered()
+      ? `Showing ${n} of ${places.length} places. <button type="button" class="linkbtn" id="freset">Clear filters</button>` : '';
+  }
+  filtersEl.addEventListener('click', e => {
     const b = e.target.closest('.chip');
     if (!b) return;
-    filter = b.dataset.s;
-    for (const c of chips.children) c.setAttribute('aria-pressed', c.dataset.s === filter);
+    pick[b.dataset.g] = +b.dataset.k;
     render();
   });
-  const visible = p => filter === 'All' || region(p) === filter;
+  document.getElementById('fsum').addEventListener('click', e => {
+    if (e.target.id === 'freset') { for (const k in pick) pick[k] = 0; render(); }
+  });
 
   // ---- detail panel ----
   const panel = document.getElementById('panel');
@@ -40,7 +65,7 @@
     if (!p) {
       panel.innerHTML = `<h3>Pick a heart</h3>
         <p>${places.length} places and ${nVideos} videos so far. Choose a pin on the map or a card below to see the episodes and how to visit.</p>
-        <p class="note">Pick a state above to zoom in.</p>
+        <p class="note">Use the filters above to narrow it down. The map zooms to what you pick.</p>
         <a class="btn btn-heart" href="plan.html">Plan a trip for me</a>`;
       return;
     }
@@ -86,6 +111,7 @@
   function renderList() {
     const vis = places.map((p, i) => [p, i]).filter(([p]) => visible(p));
     document.getElementById('count').textContent = '(' + vis.length + ')';
+    if (!vis.length) { plist.innerHTML = '<p class="note">No places match all of those filters yet. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>'; return; }
     plist.innerHTML = vis.map(([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">
         <b>${esc(p.name)}</b>
@@ -94,6 +120,7 @@
       </button>`).join('');
   }
   plist.addEventListener('click', e => {
+    if (e.target.closest('[data-reset]')) { for (const k in pick) pick[k] = 0; render(); return; }
     const c = e.target.closest('.pcard');
     if (c) select(+c.dataset.i, true);
   });
@@ -119,7 +146,7 @@
   function fitView() {
     if (!project) return;
     const pts = places.filter(visible).map(p => project([p.lng, p.lat])).filter(onMap);
-    if (filter === 'All' || !pts.length) vb = [0, 0, W, H];
+    if (!filtered() || !pts.length) vb = [0, 0, W, H];
     else {
       let x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0]));
       let y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
@@ -131,7 +158,7 @@
     }
     mapSvg.setAttribute('viewBox', vb.map(n => n.toFixed(1)).join(' '));
     mapSvg.style.setProperty('--z', (vb[2] / W).toFixed(3));
-    note.hidden = !(filter !== 'All' && !pts.length);
+    note.hidden = !(filtered() && !pts.length && places.some(visible));
   }
 
   function renderPins() {
@@ -165,6 +192,7 @@
   });
 
   function render() {
+    drawFilters();
     if (selected >= 0 && !visible(places[selected])) select(-1);
     fitView();
     renderPins();
@@ -198,6 +226,7 @@
 
   document.getElementById('yr').textContent = new Date().getFullYear();
   showPanel(-1);
+  drawFilters();
   renderList();
   loadMap();
 }

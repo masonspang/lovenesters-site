@@ -9,11 +9,12 @@
     smalltown: 'Small towns', shopping: 'Shopping', indoor: 'Rainy-day friendly', free: 'Free or cheap'
   };
   const LENGTHS = [
-    { id: 'day', label: 'Day trip', sub: 'up to 2 hr drive', maxHr: 2.25, stops: 2, budget: 7 },
-    { id: 'night', label: 'Overnight', sub: 'up to 4 hr', maxHr: 4.25, stops: 3, budget: 12 },
-    { id: 'weekend', label: 'Long weekend', sub: 'up to 7 hr', maxHr: 7.5, stops: 4, budget: 18 },
-    { id: 'big', label: 'Big adventure', sub: 'anywhere', maxHr: 99, stops: 5, budget: 28 }
+    { id: 'day', label: 'Day trip', sub: '1 or 2 stops', stops: 2, budget: 7, drive: 2 },
+    { id: 'night', label: 'Overnight', sub: '2 or 3 stops', stops: 3, budget: 12, drive: 3 },
+    { id: 'weekend', label: 'Long weekend', sub: '3 or 4 stops', stops: 4, budget: 18, drive: 5 },
+    { id: 'big', label: 'Big adventure', sub: 'up to 5 stops', stops: 5, budget: 28, drive: 99 }
   ];
+  const DRIVES = [[0.5, '30 min'], [1, '1 hr'], [2, '2 hr'], [3, '3 hr'], [5, '5 hr'], [99, 'Any']];
   const STARTS = [
     ['Milwaukee, WI', 43.0389, -87.9065], ['Madison, WI', 43.0731, -89.4012], ['Green Bay, WI', 44.5133, -88.0133],
     ['Appleton, WI', 44.2619, -88.4154], ['Wausau, WI', 44.9591, -89.6301], ['Eau Claire, WI', 44.8113, -91.4985],
@@ -46,9 +47,9 @@
   const haystack = p => [p.name, p.town, p.state, p.blurb, ...(p.tags || []).map(t => (TAGS[t] || '') + ' ' + t), ...p.videos.map(v => v.title)].join(' ').toLowerCase();
 
   // ---- state (remembered between visits when the browser allows) ----
-  let state = { start: 0, length: 'day', tags: [], q: '', here: null, skip: 0 };
+  let state = { start: 0, length: 'day', drive: 2, tags: [], q: '', here: null, skip: 0 };
   try { Object.assign(state, JSON.parse(localStorage.getItem('ln-plan') || '{}'), { here: null, skip: 0 }); } catch {}
-  const save = () => { try { localStorage.setItem('ln-plan', JSON.stringify({ start: state.start, length: state.length, tags: state.tags, q: state.q })); } catch {} };
+  const save = () => { try { localStorage.setItem('ln-plan', JSON.stringify({ start: state.start, length: state.length, drive: state.drive, tags: state.tags, q: state.q })); } catch {} };
 
   // ---- form ----
   const startSel = document.getElementById('start');
@@ -61,7 +62,20 @@
     lengthEl.innerHTML = LENGTHS.map(l => `<button type="button" data-l="${l.id}" aria-pressed="${l.id === state.length}"><b>${esc(l.label)}</b><small>${esc(l.sub)}</small></button>`).join('');
   };
   drawLengths();
-  lengthEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.length = b.dataset.l; drawLengths(); } });
+  lengthEl.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    state.length = b.dataset.l;
+    // a longer trip usually means a longer drive: nudge the drive time up, never down
+    const L = LENGTHS.find(l => l.id === state.length);
+    if (L && L.drive > state.drive) { state.drive = L.drive; drawDrives(); }
+    drawLengths();
+  });
+  const driveEl = document.getElementById('drive');
+  const drawDrives = () => {
+    driveEl.innerHTML = DRIVES.map(([h, t]) => `<button type="button" class="tchip" data-h="${h}" aria-pressed="${h === state.drive}">${esc(t)}</button>`).join('');
+  };
+  drawDrives();
+  driveEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.drive = +b.dataset.h; drawDrives(); } });
 
   const tagsEl = document.getElementById('tags');
   const drawTags = () => {
@@ -107,7 +121,8 @@
       return { p, hr, tagHits, wordHits, score };
     });
 
-    let pool = scored.filter(s => s.hr <= L.maxHr);
+    const maxHr = state.drive >= 99 ? 99 : state.drive + 0.15;
+    let pool = scored.filter(s => s.hr <= maxHr);
     if (words.length) pool = pool.filter(s => s.wordHits.length) ;
     else if (state.tags.length) pool = pool.filter(s => s.tagHits.length);
     pool.sort((a, b) => b.score - a.score);
@@ -116,9 +131,10 @@
     // anchor: best match (or the next ones on "Show me another")
     const anchor = pool[state.skip % pool.length];
     const picked = [anchor];
-    let hours = anchor.p.hours || 3;
+    const effHr = p => Math.min(p.hours || 3, { day: 3.5, night: 5, weekend: 6 }[L.id] || 8);
+    let hours = effHr(anchor.p);
     const others = scored
-      .filter(s => s !== anchor && s.hr <= L.maxHr && roadKm(ll(s.p), ll(anchor.p)) < (L.id === 'day' ? 90 : L.id === 'night' ? 150 : L.id === 'weekend' ? 220 : 400))
+      .filter(s => s !== anchor && s.hr <= maxHr && roadKm(ll(s.p), ll(anchor.p)) < (L.id === 'day' ? 90 : L.id === 'night' ? 150 : L.id === 'weekend' ? 220 : 400))
       .map(s => ({ ...s, score: s.score + (s.tagHits.length || s.wordHits.length ? 2 : 0) - roadKm(ll(s.p), ll(anchor.p)) / 50 }))
       .sort((a, b) => b.score - a.score);
     const filtered = words.length || state.tags.length;
@@ -128,7 +144,7 @@
       for (const s of others) {
         if (picked.length >= L.stops || (!pass && picked.length >= 2)) break;
         if (picked.includes(s) || (filtered && pass && !matches(s))) continue;
-        const h = s.p.hours || 3;
+        const h = effHr(s.p);
         if (hours + h > L.budget) continue;
         picked.push(s); hours += h;
       }
@@ -143,7 +159,44 @@
       n.leg = driveHr(cur, ll(n.p)); drive += n.leg;
       route.push(n); cur = ll(n.p);
     }
-    return { L, origin, originName, route, hours, drive, total: pool.length };
+    const nearby = scored.filter(s => s.hr <= maxHr && !route.some(x => x.p === s.p)).sort((a, b) => a.hr - b.hr).slice(0, 8);
+    return { L, origin, originName, route, hours, drive, total: pool.length, nearby, maxHr };
+  }
+
+  // ---- route map (uses the same base map as the adventure map) ----
+  let basePromise = null;
+  const getBase = () => basePromise || (basePromise = fetch('basemap.json').then(x => x.json()).catch(() => null));
+  async function drawRoute(r) {
+    const svg = document.getElementById('routemap');
+    const m = await getBase();
+    if (!svg || !svg.isConnected || !m || !window.d3 || !d3.geoConicConformal) { svg?.closest('figure')?.remove(); return; }
+    const proj = d3.geoConicConformal().parallels(m.proj.parallels).rotate(m.proj.rotate).scale(m.proj.scale).translate(m.proj.translate);
+    const o = proj([r.origin[1], r.origin[0]]);
+    const pts = r.route.map(s => proj([s.p.lng, s.p.lat]));
+    const all = [o, ...pts];
+    const ok = all.every(p => p && p[0] > -50 && p[0] < m.W + 50 && p[1] > -50 && p[1] < m.H + 50);
+    if (!ok) { svg.closest('figure').remove(); return; }
+    // km to map units near the start, for the drive-time circle
+    const k1 = proj([r.origin[1] + 1 / (111 * Math.cos(r.origin[0] * Math.PI / 180)), r.origin[0]]);
+    const unitPerKm = Math.hypot(k1[0] - o[0], k1[1] - o[1]);
+    const ringR = state.drive >= 99 ? 0 : unitPerKm * state.drive * 88 / 1.25;
+    const box = ringR && ringR < 220 ? [...all, [o[0] - ringR, o[1] - ringR], [o[0] + ringR, o[1] + ringR]] : all;
+    let x0 = Math.min(...box.map(p => p[0])), x1 = Math.max(...box.map(p => p[0]));
+    let y0 = Math.min(...box.map(p => p[1])), y1 = Math.max(...box.map(p => p[1]));
+    const ratio = 16 / 10;
+    let w = Math.max(x1 - x0 + 90, 160), h = Math.max(y1 - y0 + 90, 100);
+    if (w / h > ratio) h = w / ratio; else w = h * ratio;
+    const vx = (x0 + x1) / 2 - w / 2, vy = (y0 + y1) / 2 - h / 2;
+    const z = w / m.W;
+    svg.setAttribute('viewBox', `${vx.toFixed(1)} ${vy.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+    const line = 'M' + all.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
+    svg.innerHTML = `<rect x="${vx}" y="${vy}" width="${w}" height="${h}" class="water"/>
+      <path class="canada" d="${m.canada}"/>${m.states.map(s => `<path class="state" d="${s.d}" style="stroke-width:${(1.2 * z).toFixed(2)}"/>`).join('')}
+      ${m.lakes.map(d => `<path class="lake" d="${d}"/>`).join('')}
+      ${ringR ? `<circle class="ring" cx="${o[0]}" cy="${o[1]}" r="${ringR.toFixed(1)}" style="stroke-width:${(2 * z).toFixed(2)}"/>` : ''}
+      <path class="rline" d="${line}" style="stroke-width:${(3 * z).toFixed(2)};stroke-dasharray:${(8 * z).toFixed(2)} ${(6 * z).toFixed(2)}"/>
+      <g transform="translate(${o[0]} ${o[1]}) scale(${z})"><circle class="home" r="9"/><text class="rtext" y="-16">Start</text></g>
+      ${pts.map((p, i) => `<g transform="translate(${p[0]} ${p[1]}) scale(${z})"><circle class="rstop" r="13"/><text class="rnum" y="5">${i + 1}</text></g>`).join('')}`;
   }
 
   // ---- result ----
@@ -159,7 +212,7 @@
     if (r.empty) {
       out.innerHTML = `<div class="tk-empty">
         <h2>No match yet</h2>
-        <p>We haven't filmed a ${esc(r.L.label.toLowerCase())} that matches from ${esc(r.originName)}. Try more time, fewer picks, or a different word.</p>
+        <p>Nothing we've filmed matches that within ${esc(DRIVES.find(d => d[0] === state.drive)?.[1] || '')} of ${esc(r.originName)}. Try a longer drive, fewer picks, or a different word.</p>
         ${r.near ? `<p>Closest Lovenesters stop: <b>${esc(r.near.p.name)}</b>, about ${esc(fmtHr(r.near.hr))} away.</p>` : ''}
         <a class="btn btn-ghost" href="index.html#contact">Suggest a place we should visit</a></div>`;
       return;
@@ -176,11 +229,12 @@
           <span class="num" aria-hidden="true">${i + 1}</span>
           <div>
             <h3>${esc(s.p.name)}</h3>
-            <p class="where">${esc(s.p.town)}, ${esc(s.p.state)} · plan ${esc(fmtHr(s.p.hours || 3))} here</p>
+            <p class="where">${esc(s.p.town)}, ${esc(s.p.state)} · plan ${esc(fmtHr(Math.min(s.p.hours || 3, { day: 3.5, night: 5, weekend: 6 }[r.L.id] || 8)))} here</p>
             <p>${esc(s.p.blurb)}</p>
             ${why(s) ? `<p class="why">${esc(why(s))}</p>` : ''}
             <div class="links2">
-              ${s.p.videos.map(v => `<a href="${esc(watchUrl(v))}" target="_blank" rel="noopener">▶ Watch: ${esc(v.title.length > 60 ? v.title.slice(0, 57) + '…' : v.title)}</a>`).join('')}
+              ${s.p.videos.slice(0, 2).map(v => `<a href="${esc(watchUrl(v))}" target="_blank" rel="noopener">▶ Watch: ${esc(v.title.length > 60 ? v.title.slice(0, 57) + '…' : v.title)}</a>`).join('')}
+              ${s.p.videos.length > 2 ? `<a href="map.html">+${s.p.videos.length - 2} more videos on the map</a>` : ''}
               ${s.p.site ? `<a href="${esc(s.p.site)}" target="_blank" rel="noopener">Website</a>` : ''}
               <a href="${esc(mapsUrl(s.p))}" target="_blank" rel="noopener">Directions</a>
             </div>
@@ -201,13 +255,17 @@
           <p class="tk-sum">${r.route.length} ${r.route.length > 1 ? 'stops' : 'stop'} · about ${esc(fmtHr(r.drive))} of driving to reach them all · ${esc(fmtHr(r.hours))} of exploring</p>
         </div>
       </div>
+      <figure class="routefig"><svg id="routemap" role="img" aria-label="Map of the route from ${esc(r.originName)} through each stop"></svg>
+        <figcaption>${state.drive >= 99 ? 'Your route' : `Shaded: roughly ${esc(DRIVES.find(d => d[0] === state.drive)[1])} of driving from ${esc(r.originName)}`}. Lines show the order, not the roads.</figcaption></figure>
       <ol class="stops-list">${stops}</ol>
+      ${r.nearby.length ? `<div class="nearby"><h3>Also within ${state.drive >= 99 ? 'reach' : esc(DRIVES.find(d => d[0] === state.drive)[1])}</h3><ul>${r.nearby.map(s => `<li><span>${esc(fmtHr(s.hr))}</span><span class="nb"><a href="${esc(s.p.videos[0] ? watchUrl(s.p.videos[0]) : mapsUrl(s.p))}" target="_blank" rel="noopener">${esc(s.p.name)}</a><small>${esc(s.p.town)}</small></span></li>`).join('')}</ul></div>` : ''}
       <div class="tk-actions">
         <a class="btn btn-heart" href="${esc(routeUrl)}" target="_blank" rel="noopener">Open the route in Google Maps</a>
         <button type="button" class="btn btn-ghost" id="copy">Copy this plan</button>
         ${r.total > 1 ? `<button type="button" class="btn btn-ghost" id="again">Show me another</button>` : ''}
       </div>
       <p class="hint" id="copyhint">Drive times are rough estimates. Check hours and seasons on each website before you go.</p>`;
+    drawRoute(r);
     out.querySelector('#again')?.addEventListener('click', () => { state.skip++; render(plan()); out.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     out.querySelector('#copy').addEventListener('click', async () => {
       const text = [title + ' (a Lovenesters-approved adventure)', ...r.route.map((s, i) =>

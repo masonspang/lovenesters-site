@@ -280,3 +280,32 @@ legend{font-weight:800;font-size:15px;margin-bottom:8px;padding:0}
 .homework{margin-top:18px}
 @media (max-width:860px){.pthero,.audience,.promise-grid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.steps,.two{grid-template-columns:minmax(0,1fr)}.stamp-big{width:120px;height:120px;font-size:16px}}
+.filters{display:grid;gap:10px;margin-top:18px}
+.frow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px;align-items:center}
+.flabel{font-weight:800;color:var(--gold);font-size:15px}
+.frow .chips{margin:0;gap:6px}
+.frow .chip{min-height:38px;padding:0 14px;font-size:14px}
+.fsum{margin:12px 0 0;font-weight:700;min-height:1.4em}
+.linkbtn{font:inherit;font-weight:800;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:4px}
+@media (max-width:700px){.frow{grid-template-columns:minmax(0,1fr);gap:4px}.frow .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.frow .chip{flex:none}}
+.routefig{margin:0 0 18px}
+#routemap{display:block;width:100%;height:auto;aspect-ratio:16/10;border-radius:16px;border:2px solid var(--gold);font-family:"Nunito",sans-serif}
+#routemap .water{fill:light-dark(#bfe3ee,#123a45)}
+#routemap .lake{fill:light-dark(#9fd3e0,#174a57)}
+#routemap .canada{fill:light-dark(#eef1e4,#1c3138)}
+#routemap .state{fill:light-dark(#fbf6e6,#21393f);stroke:light-dark(#c9b98f,#3d5d63)}
+#routemap .ring{fill:#f2c14e33;stroke:#e0a83a}
+#routemap .rline{fill:none;stroke:var(--heart);stroke-linecap:round}
+#routemap .home{fill:var(--lake);stroke:#fff;stroke-width:3}
+#routemap .rstop{fill:var(--heart);stroke:#fff;stroke-width:3}
+#routemap .rnum{fill:#fff;font-weight:800;font-size:14px;text-anchor:middle}
+#routemap .rtext{fill:light-dark(#1b2a2f,#eef3f1);font-weight:800;font-size:13px;text-anchor:middle;paint-order:stroke;stroke:light-dark(#fffdf8,#0f1d22);stroke-width:4px}
+.routefig figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.nearby{margin-top:22px;background:var(--soft);border-radius:16px;padding:16px 18px}
+.nearby h3{margin:0 0 8px;font-size:20px}
+.nearby ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.nearby li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:baseline;font-size:15px}
+.nearby li>span:first-child{font-weight:800;color:var(--lake);white-space:nowrap}
+:root[data-theme=dark] .nearby li span{color:#7cc7d4}
+.nearby a{font-weight:800;color:var(--ink)}
+.nearby small{color:var(--muted);margin-left:6px}

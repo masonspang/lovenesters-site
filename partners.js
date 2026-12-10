@@ -10,8 +10,11 @@
   // ---- quick facts, counted from the site's own data ----
   const vids = new Set([...places.flatMap(p => p.videos.map(v => v.id)), ...more.map(v => v.id)]).size;
   const states = new Set(places.map(p => p.state)).size;
+  // From the media kit. Update these from YouTube Studio when they change.
+  const KIT = { subscribers: '12.6K', monthlyViews: '100K', totalViews: '2.5M' };
   document.getElementById('facts').innerHTML = [
-    [Math.floor(vids / 10) * 10 + '+', 'videos published'], [places.length, 'places on our map'], [states, 'states and provinces'], ['Weekly', 'new episodes']
+    [KIT.subscribers, 'YouTube subscribers'], [KIT.monthlyViews, 'average views a month'], [KIT.totalViews, 'total views'],
+    [Math.floor(vids / 10) * 10 + '+', 'videos published'], [places.length, 'places on our map'], ['Weekly', 'new episodes']
   ].map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('');
 
   // ---- a sample of featured places (the ones with a website link) ----

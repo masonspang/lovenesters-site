@@ -204,7 +204,7 @@
   function render(r) {
     if (!r) {
       out.innerHTML = `<div class="tk-empty">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+        <img class="emptylogo" src="images/logo-512.png" alt="" width="140" height="140">
         <h2>Your adventure will appear here</h2>
         <p>Every stop is a place Jeff and Debbye have visited, so you know it's worth the drive.</p></div>`;
       return;
@@ -213,7 +213,7 @@
       out.innerHTML = `<div class="tk-empty">
         <h2>No match yet</h2>
         <p>Nothing we've filmed matches that within ${esc(DRIVES.find(d => d[0] === state.drive)?.[1] || '')} of ${esc(r.originName)}. Try a longer drive, fewer picks, or a different word.</p>
-        ${r.near ? `<p>Closest Lovenesters stop: <b>${esc(r.near.p.name)}</b>, about ${esc(fmtHr(r.near.hr))} away.</p>` : ''}
+        ${r.near ? `<p>Closest LoveNesters stop: <b>${esc(r.near.p.name)}</b>, about ${esc(fmtHr(r.near.hr))} away.</p>` : ''}
         <a class="btn btn-ghost" href="index.html#contact">Suggest a place we should visit</a></div>`;
       return;
     }
@@ -248,9 +248,9 @@
     const title = `${r.L.label} to ${a.p.town}`;
     out.innerHTML = `
       <div class="tk-top">
-        <div class="stamp" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#logo"/></svg><span>Lovenesters<br>approved</span></div>
+        <div class="stamp" aria-hidden="true"><img src="images/logo-128.png" alt=""><span>LoveNesters<br>approved</span></div>
         <div>
-          <p class="tk-kicker">Your Lovenesters-approved adventure</p>
+          <p class="tk-kicker">Your LoveNesters-approved adventure</p>
           <h2>${esc(title)}</h2>
           <p class="tk-sum">${r.route.length} ${r.route.length > 1 ? 'stops' : 'stop'} · about ${esc(fmtHr(r.drive))} of driving to reach them all · ${esc(fmtHr(r.hours))} of exploring</p>
         </div>
@@ -268,7 +268,7 @@
     drawRoute(r);
     out.querySelector('#again')?.addEventListener('click', () => { state.skip++; render(plan()); out.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     out.querySelector('#copy').addEventListener('click', async () => {
-      const text = [title + ' (a Lovenesters-approved adventure)', ...r.route.map((s, i) =>
+      const text = [title + ' (a LoveNesters-approved adventure)', ...r.route.map((s, i) =>
         `${i + 1}. ${s.p.name}, ${s.p.town}, ${s.p.state}` + (s.p.videos[0] ? `\n   Watch: ${watchUrl(s.p.videos[0])}` : '') + (s.p.site ? `\n   ${s.p.site}` : '')), 'Route: ' + routeUrl].join('\n');
       const hint = document.getElementById('copyhint');
       try { await navigator.clipboard.writeText(text); hint.textContent = 'Copied. Paste it into a text or email to your travel buddy.'; }

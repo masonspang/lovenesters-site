@@ -40,3 +40,10 @@ The player loads the channel's uploads playlist (`UU` + channel id), so it alway
 - `resources.html`: state tourism, road-condition and park links, packing list, merch shop, affiliate disclosure.
 - `site.js` draws the shared footer and newsletter forms on every page. Set `NEWSLETTER_ENDPOINT` to connect a real email list.
 - Merch shop: https://lovenesters-shop.fourthwall.com/ (nav "Shop" button, home Follow card, footer, resources page).
+
+## Brand assets and Takeout data (added 12/10)
+- `images/`: logo (black and white PNGs), favicon and touch icons, `jeff-debbye.jpg` (cropped from the media kit), and `logo-intro.mp4` (their animated logo, shrunk to 960px, no sound; plays once in the home hero).
+- Colors follow the media kit: sky blue #56c1ff, teal #48b1cb, deep blue #0b5a87 (see `:root` in styles.css). Map pins stay red hearts so they stand out on the blue lakes.
+- Media kit stats (12.6K subscribers, 100K views a month, 2.5M total) are in `KIT` at the top of partners.js. Update them from YouTube Studio.
+- `data/build_recs.py` reads a Google Takeout "video metadata" folder and writes `data/recs.json` (every business linked in the video descriptions) and `data/recordings.json` (video recording locations). Re-run it with a new Takeout export, then `build_places.py` and `build_guides.py`.
+- The map panel and guides show "Places we recommend" from recs.json. Guides are built for places with 2+ videos or 4+ recommended spots.

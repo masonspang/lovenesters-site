@@ -14,7 +14,7 @@
         <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
         <button class="btn btn-heart" type="submit">Sign me up</button>
       </label>
-      <label class="nl-check"><input type="checkbox" name="group_trips" value="yes"> Tell me about Lovenesters group trips</label>
+      <label class="nl-check"><input type="checkbox" name="group_trips" value="yes"> Tell me about LoveNesters group trips</label>
       <p class="nl-status" role="status"></p>
     </form>`;
 
@@ -24,7 +24,7 @@
     foot.innerHTML = `
       <div class="wrap fgrid2">
         <div class="fcol fnl">
-          <a class="brand" href="${root}index.html"><svg aria-hidden="true" viewBox="0 0 64 64"><use href="#logo"/></svg>Lovenesters</a>
+          <a class="brand" href="${root}index.html"><img src="${root}images/logo-white-128.png" alt="" width="44" height="44">LoveNesters</a>
           <p>One email a week with our newest Midwest adventure. No spam, unsubscribe anytime.</p>
           ${nlForm('foot')}
         </div>
@@ -41,7 +41,7 @@
           <a href="https://lovenesters-shop.fourthwall.com/" target="_blank" rel="noopener">Merch shop</a></nav>
       </div>
       <div class="wrap flegal">
-        <p>© ${new Date().getFullYear()} Lovenesters · Jeff and Debbye · Made in the Midwest<span id="yr" hidden></span></p>
+        <p>© ${new Date().getFullYear()} LoveNesters · Jeff and Debbye · Made in the Midwest<span id="yr" hidden></span></p>
         <p>Some links on this site may be affiliate links. If you buy through them we may earn a small commission at no extra cost to you. Hosted or sponsored visits are always disclosed in our videos.</p>
       </div>`;
   }
@@ -56,7 +56,7 @@
     const email = f.email.value.trim();
     if (!/^\S+@\S+\.\S+$/.test(email)) { status.textContent = 'Please enter a valid email address.'; return; }
     if (!NEWSLETTER_ENDPOINT) {
-      const body = 'Please add me to the Lovenesters email list: ' + email + (f.group_trips.checked ? '\nI would like to hear about group trips too.' : '');
+      const body = 'Please add me to the LoveNesters email list: ' + email + (f.group_trips.checked ? '\nI would like to hear about group trips too.' : '');
       status.innerHTML = `Our sign-up list isn't connected yet, so nothing was sent. <a href="mailto:${EMAIL}?subject=${encodeURIComponent('Add me to your email list')}&body=${encodeURIComponent(body)}">Email us to join</a>.`;
       return;
     }
@@ -76,7 +76,7 @@
     if (!b) return;
     e.preventDefault();
     e.stopPropagation();
-    const url = b.dataset.share, title = b.dataset.title || 'Lovenesters';
+    const url = b.dataset.share, title = b.dataset.title || 'LoveNesters';
     const say = t => { const old = b.textContent; b.textContent = t; setTimeout(() => { b.textContent = old; }, 1800); };
     try {
       if (navigator.share) { await navigator.share({ title, url }); return; }

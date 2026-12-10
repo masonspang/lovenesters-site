@@ -85,6 +85,8 @@
       <p>${esc(p.blurb)}</p>
       <div class="pframe" id="pframe" hidden></div>
       <ul class="vlist">${vids}</ul>
+      ${p.spots ? `<details class="pspots"${p.spots.length <= 6 ? ' open' : ''}><summary>Places we recommend here (${p.spots.length})</summary>
+        <ul>${p.spots.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></details>` : ''}
       <div class="pbtns">
         ${p.site ? `<a class="btn btn-heart" href="${esc(p.site)}" target="_blank" rel="noopener">Visit website</a>` : ''}
         <a class="btn btn-ghost" href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">Directions</a>

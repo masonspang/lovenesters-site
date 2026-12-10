@@ -1,4 +1,4 @@
-// Yearly events the Lovenesters have filmed. Dates move every year, so each event has the months it
+// Yearly events the LoveNesters have filmed. Dates move every year, so each event has the months it
 // usually happens and a short "when" note. Always check the event's own site before going.
 // months: 1 = January … 12 = December. videos: YouTube ids from places.js / data/videos.txt.
 window.EVENTS = [

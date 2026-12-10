@@ -34,8 +34,8 @@ P = [
  ('Dells attractions after dark and indoors', 'Wisconsin Dells', 'Wisconsin', 43.612, -89.775, 4, 'quirky family indoor', '',
   'Wizard Quest, Aquavia Lumina, Tommy Bartlett Exploratory, Nights of Lights and Timbavati wildlife park.',
   'WyZq7SKu7lw NjRaVUkm7tE -8cD1t43Zcw ruR_ef6y7_A rqoTbI2yZvY wqDpyL2SCXg'),
- ('Ishnala, Del-Bar and Dawn Manor', 'Lake Delton', 'Wisconsin', 43.585, -89.80, 3, 'food history', '',
-  'Classic Wisconsin supper clubs and a newly restored historic restaurant.', 'a2PgjB7Vm8s cj3SI4G-Qlg'),
+ ('Dells supper clubs and Dawn Manor', 'Lake Delton', 'Wisconsin', 43.585, -89.80, 3, 'food history', '',
+  "Classic supper clubs like Ishnala and Del-Bar, the new waterfront Daylene's, and a restored historic restaurant.", 'a2PgjB7Vm8s cj3SI4G-Qlg 8dAQJ6lWAsw'),
  ('Pewits Nest and Mid-Continent Railroad', 'Baraboo area', 'Wisconsin', 43.43, -89.80, 4, 'outdoors history family', '',
   'A hidden gorge and a vintage steam railroad near the Dells.', 'VeP2DyAmhbc'),
  ('Seth Peterson Cottage', 'Lake Delton', 'Wisconsin', 43.567, -89.85, 2, 'history art', 'https://www.sethpeterson.org',
@@ -75,7 +75,7 @@ P = [
  # ---------------- Lake Geneva and the southeast ----------------
  ('Lake Geneva', 'Lake Geneva', 'Wisconsin', 42.5917, -88.4334, 5, 'water history quirky family', 'https://www.visitlakegeneva.com',
   'Winterfest snow sculpting, the giant balloon build, the Santa Cruise, Black Point mansion and a drive-through safari.',
-  '9Lj7Pa2pd5s HfeAco0UaI0 qS8Rom6Yz_Q NgYGIkU-8wY LeIz_NtJLRY CIKFyzkykcc DdIe-wL8eUM'),
+  '9Lj7Pa2pd5s HfeAco0UaI0 qS8Rom6Yz_Q LeIz_NtJLRY CIKFyzkykcc DdIe-wL8eUM gm4hmmvCVpM U0cxJGmqayI Xhq6Trutra8'),
  ('Yerkes Observatory', 'Williams Bay', 'Wisconsin', 42.5703, -88.5562, 2, 'history quirky', 'https://yerkesobservatory.org',
   'The Great Refractor, the telescope that changed the world.', 'cQbVdVDvvzU'),
  ('Delavan', 'Delavan', 'Wisconsin', 42.6331, -88.6437, 2, 'history', '', 'A classic car show.', 'CoZJ-dmQo4U'),
@@ -178,7 +178,7 @@ P = [
   'Attractions guide, food tours, a $100 food challenge and scavenger hunts.',
   '7PF-vJOMxVc _RGQKrtLe9k MdsaFN8DtsY QygMIrB_GMo xaJafbAKiYc VvpmreKFgsg'),
  ("Jim's Apple Farm candy store", 'Jordan', 'Minnesota', 44.6669, -93.6266, 2, 'food quirky family', '', "Minnesota's largest candy store.", 'LGpdwosvjZA'),
- ('Stillwater', 'Stillwater', 'Minnesota', 45.0564, -92.8060, 4, 'smalltown food history', '', 'Winter activities, what to see and eat.', 'Urklvrf0RE0'),
+ ('Stillwater', 'Stillwater', 'Minnesota', 45.0564, -92.8060, 4, 'smalltown food history', '', 'Winter activities, what to see and eat, and the World Snow Sculpting Championship.', 'Urklvrf0RE0 NgYGIkU-8wY'),
  ('Mankato', 'Mankato', 'Minnesota', 44.1636, -93.9994, 4, 'smalltown outdoors food', '', 'A day trip guide.', 'Si0fG1o6Uh4'),
  ('New Ulm', 'New Ulm', 'Minnesota', 44.3125, -94.4605, 4, 'food history smalltown', '', 'A taste of Germany in the Midwest.', 'ZIsPndJQw-I'),
  ("Minnesota's Great River Road", 'Wabasha', 'Minnesota', 44.3836, -92.0329, 5, 'outdoors water smalltown', '', 'Hidden gems along the river.', 'EUoQbbTiEmo'),
@@ -222,6 +222,49 @@ P = [
  ('Golden Isles', 'Jekyll Island', 'Georgia', 31.07, -81.42, 6, 'water outdoors', '', 'Island hopping Jekyll and St. Simons.', 'PlC6tWaHSH4'),
 ]
 
+# Added from the Google Takeout recording locations and descriptions (12/10).
+P += [
+ ('Montello and the Historic Dodge House', 'Montello', 'Wisconsin', 43.7914, -89.3198, 4, 'smalltown history shopping food outdoors', 'https://historicdodgehouse.com/',
+  'Stay in an 1893 house, watch a private movie in the historic theater, then find candy, antiques and the granite quarry falls.', 'mGnPe0uZHZU ycfvqthgwU4'),
+ ('Corn Palace and I-90 stops', 'Mitchell', 'South Dakota', 43.7094, -98.0298, 3, 'quirky history free art', 'https://cornpalace.com/',
+  "The Corn Palace, the Dignity statue and Al's Oasis: the stops most people drive right past.", 'T6BrAA1VUrk'),
+ ('Winona and the Alexander Mansion', 'Winona', 'Minnesota', 44.0554, -91.6664, 4, 'history smalltown', 'https://www.alexandermansionbb.com/',
+  'An Amtrak Borealis train trip to a hidden-gem bed and breakfast.', 'AADWIQX7_O0'),
+ ('Country Christmas', 'Pewaukee', 'Wisconsin', 43.0542, -88.2169, 2, 'family', 'https://www.thecountrychristmas.com/',
+  "Wisconsin's longest-running drive-through Christmas light display.", 'Qfrg4MtZyTk E6T4JN23__M'),
+ ('LARK Toys', 'Kellogg', 'Minnesota', 44.3086, -91.9957, 2, 'quirky shopping family food', 'https://www.larktoys.com/',
+  'A hand-carved carousel, vintage toys, candy and fudge.', 'cycWRgRq4HU'),
+ ('Annunciation Greek Orthodox Church', 'Wauwatosa', 'Wisconsin', 43.0495, -88.0076, 1.5, 'history art', 'https://www.annunciationwi.org/',
+  "One of Frank Lloyd Wright's most unusual buildings.", 'raw2FBAE2Wc'),
+ ('Top of the Lake Snowmobile Museum', 'Naubinway', 'Michigan', 46.0925, -85.4476, 1.5, 'history quirky indoor', 'https://www.snowmobilemuseum.com/',
+  'Rare and vintage snowmobiles with an expert guide.', 'gDrf9wYcEF4'),
+ ('Paine Art Center and Gardens', 'Oshkosh', 'Wisconsin', 44.0247, -88.5426, 2, 'art history indoor', 'https://www.thepaine.org/',
+  'Nutcracker in the Castle, a holiday storybook inside a historic mansion.', 'bYsyV3cwv84'),
+ ('Warbirds and Classics over the Midwest', 'Fond du Lac', 'Wisconsin', 43.773, -88.4471, 3, 'quirky family outdoors', 'https://midwestwarbirds.com/',
+  'Giant-scale radio-controlled warbirds in the air.', 'MiqRmm3piME'),
+ ('St. Ignace and the eastern U.P.', 'St. Ignace', 'Michigan', 45.8756, -84.7323, 6, 'outdoors quirky smalltown', 'https://www.castlerockmi.com/',
+  'Castle Rock, a troll statue, Palms Book State Park and the Fayette ghost town.', 'DmbWxT9b1XA'),
+ ('Waukesha toy swap meet', 'Waukesha', 'Wisconsin', 43.0108, -88.2292, 2, 'quirky shopping indoor', '',
+  "Vintage Hot Wheels and rare finds at a collectors' swap meet.", 'IXNgYXooJ_Y'),
+ ("Sam's Christmas Village", 'Somerset', 'Wisconsin', 45.1244, -92.6735, 2, 'family outdoors', 'https://samschristmasvillage.com/',
+  'A big Christmas light display out in the woods, and more.', 'a88MwRNmlZI'),
+ ('Timberland Hills Orchard', 'Frederic', 'Wisconsin', 45.6591, -92.4671, 3, 'outdoors food family', 'https://www.timberlandhillsorchard.com/',
+  'Apple picking, cider making and fall fun.', 'MhejYFWwpP8'),
+ ('Tichigan Lions car show', 'Big Bend', 'Wisconsin', 42.8864, -88.2088, 3, 'quirky family outdoors', 'https://www.lionscharitycarshow.com/',
+  "Wisconsin's largest one-day car show.", 'nKNerSA32Z0'),
+ ('All-Ford car show', 'Brookfield', 'Wisconsin', 43.0609, -88.1261, 2, 'quirky outdoors', '',
+  'Thunderbirds, Mustangs and Model As from every decade.', 'gwd2nxhz5HI'),
+ ('Toy Train Barn', 'Argyle', 'Wisconsin', 42.7011, -89.8671, 2, 'quirky family indoor', '',
+  'Huge model railroad layouts with clever animations.', 'FIGepWpTIFs'),
+ ('Columbus Antique Mall', 'Columbus', 'Wisconsin', 43.338, -89.0154, 4, 'shopping indoor history', 'https://columbusantiquemall.wixsite.com/columbusantiquemall',
+  "Wisconsin's largest antique mall: three floors that take all day.", 'NXGCMNgwcIM'),
+]
+# More videos for places already in the table.
+ADD = {'Volo Auto Museum': 'MvbIjN7uNFk JwPLRe4XFNA', 'Sheboygan and Kohler': 'JvokRv-PKuw', 'Madison': 'bXfMEv59nV4',
+       'Milwaukee': '2yqqm7qgC3Q', 'Custer State Park': '6fvvx_AUoUs', 'Trainfest': 'mAXLY5EfB9o'}
+P = [row[:9] + (row[9] + (' ' + ADD[row[0]] if row[0] in ADD else ''),) for row in P]
+assert all(k in [r[0] for r in P] for k in ADD)
+
 def main():
     titles = dict(SHORTS)
     titles.update(EXTRA)
@@ -229,6 +272,8 @@ def main():
         if '|' in line:
             vid, t = line.rstrip('\n').split('|', 1)
             titles[vid] = t
+    rp = os.path.join(HERE, 'recs.json')
+    recs = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else {}
     used, out = set(), []
     for name, town, state, lat, lng, hours, tags, site, blurb, ids in P:
         vids = []
@@ -243,6 +288,18 @@ def main():
              'hours': hours, 'tags': tags.split(), 'blurb': blurb, 'videos': vids}
         if site:
             p['site'] = site
+        # Businesses they link in these videos' descriptions (from build_recs.py), minus the place's own site.
+        own = site.rstrip('/').split('//')[-1].removeprefix('www.') if site else None
+        seen, spots = set(), []
+        for v in vids:
+            for nm, u in recs.get(v['id'], []):
+                key = u.rstrip('/').split('//')[-1].removeprefix('www.')
+                if key in seen or (own and key == own):
+                    continue
+                seen.add(key)
+                spots.append([nm, u])
+        if spots:
+            p['spots'] = spots
         out.append(p)
     # Spread the many Dells-area pins in a small ring so each one can be clicked.
     import math

@@ -50,8 +50,8 @@ e = html.escape
 LOGO = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="logo" viewBox="0 0 64 64">
 <path d="M6 36c4 16 48 16 52 0" fill="#8a5a2b"/><path d="M6 36c8 6 44 6 52 0M9 42c10 5 36 5 46 0M14 48c8 3 28 3 36 0" stroke="#c48a4a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
 <path d="M32 34c-9-6-14-11-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-5 11-14 17z" fill="#e04a3f"/></symbol></defs></svg>'''
-FAV = ('<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath d=%22M32 56C14 44 4 34 4 22a14 14 0 0 1 28-6 14 14 0 0 1 28 6c0 12-10 22-28 34z%22 fill=%22%23e04a3f%22/%3E%3C/svg%3E">'
-       '\n<meta name="theme-color" content="#0e5e6f">')
+FAV = ('<link rel="icon" type="image/png" href="../images/icon-64.png">\n<link rel="apple-touch-icon" href="../images/icon-180.png">'
+       '\n<meta name="theme-color" content="#0b5a87">\n<meta property="og:image" content="../images/logo-512.png">')
 
 
 def page(title, desc, search, body, cur, extra_head=''):
@@ -81,7 +81,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 {LOGO}
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="../index.html"><svg aria-hidden="true"><use href="#logo"/></svg>Lovenesters</a>
+    <a class="brand" href="../index.html"><img src="../images/logo-white-128.png" alt="" width="40" height="40">LoveNesters</a>
     <div class="links">
       {links}
     </div>
@@ -120,7 +120,7 @@ def main():
         if f.endswith('.html'):
             os.remove(os.path.join(OUT, f))
 
-    guides = [p for p in places if len(p['videos']) >= 2 or p['name'] in TIPS]
+    guides = [p for p in places if len(p['videos']) >= 2 or len(p.get('spots', [])) >= 4 or p['name'] in TIPS]
     guides.sort(key=lambda p: (-len(p['videos']), p['name']))
     for p in guides:
         p['slug'] = slug(p['name'])
@@ -139,9 +139,9 @@ def main():
         if any(SUMMER.search(v['title']) for v in vids) or 'water' in p['tags']:
             seasons.append('Summer')
         tips = TIPS.get(p['name'], [])
-        title = f"{p['name']} travel guide | Lovenesters"
+        title = f"{p['name']} travel guide | LoveNesters"
         desc = f"{p['blurb']} Jeff and Debbye's guide to {p['name']}, {p['state']}, with {len(vids)} videos, what to see and do, and nearby stops."
-        search = (f"Lovenesters travel guide to {p['name']} in {p['town']}, {p['state']}: a page with the couple's videos from there, "
+        search = (f"LoveNesters travel guide to {p['name']} in {p['town']}, {p['state']}: a page with the couple's videos from there, "
                   f"what kind of trip it suits, how long to plan, nearby stops and links to plan a visit. A destination guide or travel blog post.")
         ld = {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': p['name'], 'description': p['blurb'],
               'address': {'@type': 'PostalAddress', 'addressLocality': p['town'], 'addressRegion': p['state']},
@@ -178,6 +178,7 @@ def main():
       <h2>What we covered</h2>
       <p>We've made {len(vids)} videos here. Watch them before you go to see exactly what to expect.</p>
       <ul class="gvids">{vlist}</ul>
+      {("<h2>Places we visited and recommend</h2><p>Every spot we linked in these episodes, straight from our video descriptions.</p><ul class='gspots'>" + "".join(f"<li><a href='{e(u)}' target='_blank' rel='noopener'>{e(n)}</a></li>" for n, u in p['spots']) + "</ul>") if p.get('spots') else ""}
       {"<h2>Jeff and Debbye's tips</h2><ul class='gtips'>" + "".join(f"<li>{e(t)}</li>" for t in tips) + "</ul>" if tips else ""}
       {("<h2>Events here</h2><ul class='gvids'>" + "".join(f"<li><b>{e(ev['name'])}</b> · {e(ev['when'])}</li>" for ev in evs) + "</ul><p><a href='../events.html'>See the full events calendar</a></p>") if evs else ""}
     </article>
@@ -195,7 +196,7 @@ def main():
         </div>
       </div>
       {f'<div class="gbox nearby"><h3>Nearby stops we love</h3><ul>{nearby}</ul></div>' if near else ''}
-      <div class="gbox gcta"><h3>Make it a trip</h3><p>Build a Lovenesters-approved itinerary that includes this stop.</p><a class="btn btn-heart" href="../plan.html">Plan my trip</a></div>
+      <div class="gbox gcta"><h3>Make it a trip</h3><p>Build a LoveNesters-approved itinerary that includes this stop.</p><a class="btn btn-heart" href="../plan.html">Plan my trip</a></div>
     </aside>
   </div>
 </main>
@@ -211,7 +212,7 @@ def main():
             states.append(p['state'])
     grid = '\n'.join(
         f'''<section class="gstate"><h2>{e(st)}</h2><div class="gcards">''' + ''.join(
-            f'<a class="gcard" href="{p["slug"]}.html"><b>{e(p["name"])}</b><span>{e(p["blurb"])}</span><small>{len(p["videos"])} videos · {e(p["town"])}</small></a>'
+            f'<a class="gcard" href="{p["slug"]}.html"><b>{e(p["name"])}</b><span>{e(p["blurb"])}</span><small>{len(p["videos"])} video{'s' if len(p["videos"]) != 1 else ''} · {e(p["town"])}</small></a>'
             for p in cards if p['state'] == st) + '</div></section>' for st in states)
     body = f'''
 <header class="band pagehead ghead">
@@ -223,8 +224,8 @@ def main():
 <main class="band" id="main"><div class="wrap">{grid}</div></main>
 '''
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page(
-        'Travel guides | Lovenesters', f'{len(cards)} Midwest destination guides from Jeff and Debbye of Lovenesters.',
-        'Index of Lovenesters destination travel guides grouped by state, each a card linking to a guide page with videos, tips and nearby stops. A travel blog guides index.',
+        'Travel guides | LoveNesters', f'{len(cards)} Midwest destination guides from Jeff and Debbye of LoveNesters.',
+        'Index of LoveNesters destination travel guides grouped by state, each a card linking to a guide page with videos, tips and nearby stops. A travel blog guides index.',
         body, 'Guides'))
     print(len(cards), 'guides written')
 

@@ -29,7 +29,7 @@
     e.preventDefault();
     const f = document.createElement('iframe');
     f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=UU' + CHANNEL_ID.slice(2) + '&autoplay=1';
-    f.title = 'Lovenesters latest videos';
+    f.title = 'LoveNesters latest videos';
     f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     f.allowFullscreen = true;
     document.getElementById('player').replaceChildren(f);
@@ -63,3 +63,12 @@
 
   document.getElementById('yr').textContent = new Date().getFullYear();
 }
+
+// ---- animated logo in the hero: plays once, then offers a replay ----
+(() => {
+  const v = document.querySelector('.intro'), b = document.querySelector('.replay');
+  if (!v) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.currentTime = 11.3; b.hidden = false; }
+  v.addEventListener('ended', () => { b.hidden = false; });
+  b.addEventListener('click', () => { b.hidden = true; v.currentTime = 0; v.play(); });
+})();

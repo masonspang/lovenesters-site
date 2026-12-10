@@ -95,7 +95,277 @@ window.PLACES = [
     "short": true
    }
   ],
-  "site": "https://www.wisdells.com"
+  "site": "https://www.wisdells.com",
+  "spots": [
+   [
+    "Upper Dells Boat Tour",
+    "https://www.dellsboats.com/"
+   ],
+   [
+    "Aquavia Lumina",
+    "https://www.aquavialumina.com/"
+   ],
+   [
+    "Original Wisconsin Ducks",
+    "https://www.wisconsinducktours.com/"
+   ],
+   [
+    "Land of Natura",
+    "https://landofnatura.com/"
+   ],
+   [
+    "Lost Canyon",
+    "https://www.lostcanyontour.com/"
+   ],
+   [
+    "Rocky Arbor State Park",
+    "https://dnr.wisconsin.gov/topic/parks/rockyarbor"
+   ],
+   [
+    "Mirror Lake State Park",
+    "https://dnr.wisconsin.gov/topic/parks/mirrorlake"
+   ],
+   [
+    "Devil's Lake State Park",
+    "https://dnr.wisconsin.gov/topic/parks/devilslake"
+   ],
+   [
+    "Upper Dells Jet Boat Tour",
+    "https://www.jetboatadv.com/"
+   ],
+   [
+    "Pizza Lab",
+    "https://www.dellspizzalab.com/"
+   ],
+   [
+    "Pizza Pub",
+    "https://www.pizzapub.com/"
+   ],
+   [
+    "Moosejaw Pizza & Brewing Company",
+    "https://www.dellsmoosejaw.com/"
+   ],
+   [
+    "The Keg & The Patio",
+    "https://dellskeg.com/"
+   ],
+   [
+    "The Green Owl",
+    "https://www.thegreenowl.net/"
+   ],
+   [
+    "Hot Rocks",
+    "https://www.eatonhotrocks.com/"
+   ],
+   [
+    "Mr. Pancake",
+    "https://www.mrpancake.com/"
+   ],
+   [
+    "Courtyard Cafe",
+    "https://www.courtyardcafedells.com/"
+   ],
+   [
+    "Bella Goose Coffee",
+    "https://www.bellagoosecoffee.com/"
+   ],
+   [
+    "Taqueria Mexico",
+    "https://www.taqmex.com/"
+   ],
+   [
+    "Denny's Diner",
+    "https://www.dennysdiner.com/"
+   ],
+   [
+    "Dawn Manor",
+    "https://www.dawnmanor.com/"
+   ],
+   [
+    "Ishnala",
+    "https://www.ishnala.com/"
+   ],
+   [
+    "Paul Bunyan's Cook Shanty",
+    "https://dellspaulbunyans.com/"
+   ],
+   [
+    "Monk's Bar and Grill",
+    "https://www.monksbarandgrill.com/location/monks-bar-and-grill-wisconsin-dells/"
+   ],
+   [
+    "River's Edge Pub & Grub",
+    "https://www.riversedgewisconsindells.com/en/"
+   ],
+   [
+    "The Grateful Shed",
+    "https://www.thegratefulsheds.com/"
+   ],
+   [
+    "Buffalo Phil's",
+    "https://www.buffalophilsgrille.com/"
+   ],
+   [
+    "B Luxgrill",
+    "https://www.b-luxgrill.com/"
+   ],
+   [
+    "BJ's",
+    "https://wisdellsbjs.com/"
+   ],
+   [
+    "Hot Dog Avenue",
+    "https://www.dellshotdogavenue.com/"
+   ],
+   [
+    "Pure Sugar",
+    "https://kernelpopcornsfactory.com/store-location/"
+   ],
+   [
+    "Candy Connection",
+    "https://www.wisdellsfudge.com/"
+   ],
+   [
+    "Wisconsin Dairyland Fudge",
+    "https://www.wisconsindairylandfudge.com/"
+   ],
+   [
+    "Goody Goody Gum Drop",
+    "https://www.goodygumdrop.com/"
+   ],
+   [
+    "Wizard Quest",
+    "https://www.wizardquest.com/"
+   ],
+   [
+    "Cheese Ball Croquet",
+    "https://www.cheeseballcroquet.com/"
+   ],
+   [
+    "Escapology",
+    "https://www.escapology.com/en/the-dells-wi"
+   ],
+   [
+    "Chula Vista",
+    "https://chulavistaresort.com/"
+   ],
+   [
+    "Wilderness Resort",
+    "https://www.wildernessresort.com/"
+   ],
+   [
+    "Kalahari Resort",
+    "https://www.kalahariresorts.com/wisconsin"
+   ],
+   [
+    "Mount Olympus",
+    "https://www.mtolympuspark.com/"
+   ],
+   [
+    "Christmas Mountain",
+    "https://christmasmountainvillage.co/"
+   ],
+   [
+    "Wisconsin Dells Mountain Coaster",
+    "https://www.wisconsindellsmountaincoaster.com/"
+   ],
+   [
+    "Cheese Ball Croquet",
+    "https://www.wisdells.com/wisconsin-dells-attractions/Cheese-Ball-Croquet"
+   ],
+   [
+    "Big Boy",
+    "https://bigboywisdells.com/"
+   ],
+   [
+    "Bigfoot Snow Tubing",
+    "https://www.dellsducks.com/bigfoot-tubing"
+   ],
+   [
+    "Pals Restaurant",
+    "https://www.palsdells.com/"
+   ],
+   [
+    "Pure Sugar",
+    "https://puresugarexperience.com/"
+   ],
+   [
+    "Elm Street Plaza",
+    "https://www.wisdells.com/wisconsin-dells-events/Elm-Street-Plaza"
+   ],
+   [
+    "Gifts of the World",
+    "https://www.dellsgiftsoftheworld.com/"
+   ],
+   [
+    "Parson's Indian Trading Post",
+    "https://www.parsonsindiantradingpost.net/"
+   ],
+   [
+    "Riverwalk",
+    "https://www.travelwisconsin.com/local-parks/dells-scenic-river-walk-378854"
+   ],
+   [
+    "Adelman's Gorge",
+    "https://dnr.wisconsin.gov/topic/statenaturalareas/AblemansGorge"
+   ],
+   [
+    "House of Jerky",
+    "https://dellshouseofjerky.com/"
+   ],
+   [
+    "Carr Valley Cheese",
+    "https://carrvalleycheese.com/"
+   ],
+   [
+    "Dells",
+    "https://www.dells.com/"
+   ],
+   [
+    "Passporttosavings",
+    "https://www.passporttosavings.com/"
+   ],
+   [
+    "Wisdells",
+    "https://www.wisdells.com/wisconsin-dells-deals"
+   ],
+   [
+    "Museum of Root Beer",
+    "https://www.museumofrootbeer.com/"
+   ],
+   [
+    "Top Secret Attraction",
+    "https://www.mtolympuspark.com/top-secret-exposed/"
+   ],
+   [
+    "Wisconsin Dells Antique Mall",
+    "https://wisconsindellscraftmall.com/"
+   ],
+   [
+    "Holiday Wholesale",
+    "https://www.holidaywholesale.com/"
+   ],
+   [
+    "Riverside & Great Northern Railway",
+    "https://www.dellstrain.com/"
+   ],
+   [
+    "Natura Destinations",
+    "https://www.naturadestinations.com/"
+   ],
+   [
+    "Natura Treescape",
+    "https://www.naturadestinations.com/resorts/natura-treescape/"
+   ],
+   [
+    "The Vue",
+    "https://www.naturadestinations.com/resorts/natura-vue/"
+   ],
+   [
+    "Aloha Beach",
+    "https://www.naturadestinations.com/resorts/natura-beach/"
+   ]
+  ]
  },
  {
   "name": "Kalahari Resort",
@@ -136,7 +406,17 @@ window.PLACES = [
     "title": "Kalahari Wisconsin Dells | Is it worth it? | Waterslide POV | Full resort tour"
    }
   ],
-  "site": "https://www.kalahariresorts.com/wisconsin/"
+  "site": "https://www.kalahariresorts.com/wisconsin/",
+  "spots": [
+   [
+    "Kalahari Resorts",
+    "https://www.kalahariresorts.com/"
+   ],
+   [
+    "Tom Foolery Adventure Park",
+    "https://www.tomfoolerysadventurepark.com/wisconsin"
+   ]
+  ]
  },
  {
   "name": "Wilderness Resort",
@@ -193,6 +473,20 @@ window.PLACES = [
     "id": "M7mJURg_SDY",
     "title": "Mt Olympus WI Dells | A Deal too good to be true? | Waterslide POV"
    }
+  ],
+  "spots": [
+   [
+    "Noah's Ark Waterpark",
+    "https://www.noahsarkwaterpark.com/"
+   ],
+   [
+    "Mount Olympus Waterpark",
+    "https://www.mtolympuspark.com/"
+   ],
+   [
+    "Christmas Mountain Village",
+    "https://christmasmountainvillage.co/ski-3"
+   ]
   ]
  },
  {
@@ -227,6 +521,24 @@ window.PLACES = [
     "id": "p-y15W_-1DQ",
     "title": "The Ultimate Guide to the Chula Vista Resort in the Wisconsin Dells"
    }
+  ],
+  "spots": [
+   [
+    "Kalahari Treehouse Adventures",
+    "https://www.kalahariresorts.com/wisconsin/accommodations/treehouse-adventures/"
+   ],
+   [
+    "The Dellshire Resort",
+    "https://www.dellshireresort.com/"
+   ],
+   [
+    "Wisconsin Hotel",
+    "https://thewisconsinhotel.com/"
+   ],
+   [
+    "Chula vista resort",
+    "https://chulavistaresort.com/"
+   ]
   ]
  },
  {
@@ -268,10 +580,40 @@ window.PLACES = [
     "id": "wqDpyL2SCXg",
     "title": "Land of Natura: Hidden Gem Waterpark You Need to See!"
    }
+  ],
+  "spots": [
+   [
+    "Wizard Quest",
+    "https://www.wizardquest.com/"
+   ],
+   [
+    "Passporttosavings",
+    "https://www.passporttosavings.com/"
+   ],
+   [
+    "Aquavialumina",
+    "https://www.aquavialumina.com/"
+   ],
+   [
+    "Tommy Bartlett Exploratory",
+    "https://www.tommybartlett.com/"
+   ],
+   [
+    "Mt. Olympus Nights of Lights",
+    "https://www.mtolympuspark.com/nights-of-lights-events/"
+   ],
+   [
+    "Timbavati Wildlife Park",
+    "https://timbavatiwildlifepark.com/"
+   ],
+   [
+    "Landofnatura",
+    "https://landofnatura.com/"
+   ]
   ]
  },
  {
-  "name": "Ishnala, Del-Bar and Dawn Manor",
+  "name": "Dells supper clubs and Dawn Manor",
   "town": "Lake Delton",
   "state": "Wisconsin",
   "lat": 43.53,
@@ -282,7 +624,7 @@ window.PLACES = [
    "food",
    "history"
   ],
-  "blurb": "Classic Wisconsin supper clubs and a newly restored historic restaurant.",
+  "blurb": "Classic supper clubs like Ishnala and Del-Bar, the new waterfront Daylene's, and a restored historic restaurant.",
   "videos": [
    {
     "id": "a2PgjB7Vm8s",
@@ -291,7 +633,29 @@ window.PLACES = [
    {
     "id": "cj3SI4G-Qlg",
     "title": "Step Inside Wisconsin's Newest Historic Restaurant - Dawn Manor"
+   },
+   {
+    "id": "8dAQJ6lWAsw",
+    "title": "This New Wisconsin Supper Club BLEW us Away!"
    }
+  ],
+  "spots": [
+   [
+    "Ishnala.com",
+    "https://www.ishnala.com/"
+   ],
+   [
+    "The Del-Bar",
+    "https://www.del-bar.com/"
+   ],
+   [
+    "Dawn Manor",
+    "https://www.dawnmanor.com/"
+   ],
+   [
+    "Daylene's Supper Club",
+    "https://www.daylenessupperclub.com/"
+   ]
   ]
  },
  {
@@ -313,6 +677,20 @@ window.PLACES = [
     "id": "VeP2DyAmhbc",
     "title": "Wisconsin Dells Hidden Gems: Pewits Nest, Mid-Continent Railroad Museum"
    }
+  ],
+  "spots": [
+   [
+    "Pewit's Nest Natural area",
+    "https://dnr.wi.gov/topic/Lands/naturalareas/index.asp?SNA=200"
+   ],
+   [
+    "Mid-Continent Railway Museum",
+    "https://www.midcontinent.org/"
+   ],
+   [
+    "You can download my No Copyright Music here",
+    "https://no-copyright-music.com"
+   ]
   ]
  },
  {
@@ -334,7 +712,17 @@ window.PLACES = [
     "title": "Full Tour of Frank Lloyd Wright Seth Peterson cottage"
    }
   ],
-  "site": "https://www.sethpeterson.org"
+  "site": "https://www.sethpeterson.org",
+  "spots": [
+   [
+    "Mirror Lake State Park",
+    "https://dnr.wisconsin.gov/topic/parks/mirrorlake"
+   ],
+   [
+    "Buffalo Phil's",
+    "https://www.buffalophilsgrille.com/"
+   ]
+  ]
  },
  {
   "name": "Circus World and Baraboo",
@@ -364,7 +752,49 @@ window.PLACES = [
     "title": "Explore Circus World Museum and meet the business owners in this WI small town. Baraboo Vlog."
    }
   ],
-  "site": "https://circusworldbaraboo.org"
+  "site": "https://circusworldbaraboo.org",
+  "spots": [
+   [
+    "Circus World Museum",
+    "https://circusworld.wisconsinhistory.org/"
+   ],
+   [
+    "AL. Ringling Theater",
+    "https://www.alringling.org/"
+   ],
+   [
+    "AL. Ringling Mansion",
+    "https://alringlingmansion.com/"
+   ],
+   [
+    "Little Village Cafe",
+    "https://www.littlevillagecafe.com/"
+   ],
+   [
+    "Baraboo Toy Soldier Shoppe & Miniatures",
+    "https://barabootoysoldiershoppe.com/"
+   ],
+   [
+    "A Sense of Adventure",
+    "https://www.asenseofadv.com/"
+   ],
+   [
+    "Baraboo Mystery Weekend",
+    "https://www.baraboomysteryweekend.com/"
+   ],
+   [
+    "Baraboo Candy Company",
+    "https://baraboocandy.com/"
+   ],
+   [
+    "Music: Clowning Around by Shane Ivers",
+    "https://www.silvermansound.com"
+   ],
+   [
+    "Music:  Circus Theme Alexander Nakarada",
+    "https://www.serpentsoundstudios.com/21-circus-theme"
+   ]
+  ]
  },
  {
   "name": "Dr. Evermor's Forevertron",
@@ -385,6 +815,20 @@ window.PLACES = [
     "id": "G-w4Pb8zEI0",
     "title": "The World's Largest Scrap Metal Sculpture: Exploring Dr. Evermor's Visionary Park"
    }
+  ],
+  "spots": [
+   [
+    "Dr. Evermor's Sculpture Park",
+    "https://www.worldofdrevermor.com/"
+   ],
+   [
+    "Jaybird Cafe",
+    "https://www.jaybirdcafesp.com/"
+   ],
+   [
+    "Parfrey's Glen State Natural Area",
+    "https://dnr.wi.gov/topic/Lands/naturalareas/index.asp?SNA=1"
+   ]
   ]
  },
  {
@@ -426,9 +870,95 @@ window.PLACES = [
    {
     "id": "eXQZykETqgs",
     "title": "Enter the Mad City Model Train Show: An Unforgettable Experience!"
+   },
+   {
+    "id": "bXfMEv59nV4",
+    "title": "Full tour of one of the BEST Model railroad shows in the Midwest"
    }
   ],
-  "site": "https://www.visitmadison.com"
+  "site": "https://www.visitmadison.com",
+  "spots": [
+   [
+    "Capitol",
+    "https://tours.wisconsin.gov/pub/Content.aspx?p=Capitol%20Tour"
+   ],
+   [
+    "Memorial Union",
+    "https://chazen.wisc.edu/"
+   ],
+   [
+    "Dane County Farmers Market",
+    "https://www.dcfm.org/"
+   ],
+   [
+    "Best Cheese Curds",
+    "https://theoldfashioned.com/"
+   ],
+   [
+    "Olbrich Botanical Gardens",
+    "https://www.olbrich.org/"
+   ],
+   [
+    "Children's Museum",
+    "https://madisonchildrensmuseum.org/"
+   ],
+   [
+    "Zoo",
+    "https://www.henryvilaszoo.gov/"
+   ],
+   [
+    "Marigold Kitchen",
+    "http://marigoldkitchen.com/"
+   ],
+   [
+    "Tipsy Cow",
+    "https://www.tipsycowmadison.com/"
+   ],
+   [
+    "Prost!",
+    "https://www.letsprost.net/"
+   ],
+   [
+    "Wisconsin Cheese Mart",
+    "https://www.wisconsincheesemart.com/"
+   ],
+   [
+    "Ian's Pizza",
+    "https://ianspizza.com/"
+   ],
+   [
+    "Michelangelo's Coffee House",
+    "https://www.michelangeloscoffeehouse.com/"
+   ],
+   [
+    "Paul's Pel'meni",
+    "https://www.paulspelmenimadison.com/39592"
+   ],
+   [
+    "Mad City Train Show",
+    "https://www.nmra-scwd.org/mad-city-model-railroad-show"
+   ],
+   [
+    "Milwaukee Lionel RR club",
+    "https://milw-lrrc.org/"
+   ],
+   [
+    "Fever River Railroad",
+    "https://www.feverriver.org/"
+   ],
+   [
+    "Valley Model Railroad",
+    "https://vmrr.org/"
+   ],
+   [
+    "Milwaukee \"n\" southeastern",
+    "https://www.mnse.org/"
+   ],
+   [
+    "Mad City model Railroad show",
+    "https://www.nmra-scwd.org/home.html"
+   ]
+  ]
  },
  {
   "name": "Epic Systems campus",
@@ -454,7 +984,17 @@ window.PLACES = [
     "title": "A Tour of Wisconsin's hidden gem. Epic Systems is a little known tourist attraction. It is Unique!"
    }
   ],
-  "site": "https://www.epic.com"
+  "site": "https://www.epic.com",
+  "spots": [
+   [
+    "Epic Systems Visitor center",
+    "https://www.epic.com/visiting"
+   ],
+   [
+    "...",
+    "https://drive.google.com/file/d/1sEOh"
+   ]
+  ]
  },
  {
   "name": "National Mustard Museum",
@@ -497,7 +1037,13 @@ window.PLACES = [
     "title": "The Secrets of Taliesin | Explore the home of Americas greatest architect - Frank Lloyd Wright"
    }
   ],
-  "site": "https://www.taliesinpreservation.org"
+  "site": "https://www.taliesinpreservation.org",
+  "spots": [
+   [
+    "a href=\"\"Arrow PNGs by Vecteezy",
+    "https://www.vecteezy.com/free-png/arrow"
+   ]
+  ]
  },
  {
   "name": "House on the Rock",
@@ -539,6 +1085,24 @@ window.PLACES = [
     "id": "RquwUM71K-4",
     "title": "Discover Dodgeville Wisconsin - the Wonderful and the Wacky"
    }
+  ],
+  "spots": [
+   [
+    "Governor Dodge State Park",
+    "https://dnr.wisconsin.gov/topic/parks/govdodge"
+   ],
+   [
+    "Don Q Inn",
+    "https://www.donqinn.net/"
+   ],
+   [
+    "Blue Mound State Park",
+    "https://dnr.wisconsin.gov/topic/parks/bluemound"
+   ],
+   [
+    "Bestwestern",
+    "https://www.bestwestern.com/en_US/book/hotel-rooms.50107.html"
+   ]
   ]
  },
  {
@@ -582,6 +1146,20 @@ window.PLACES = [
     "id": "oQcevPS4fK4",
     "title": "Troll Town: The Strange Story of the Trolls of Mt Horeb, Wisconsin"
    }
+  ],
+  "spots": [
+   [
+    "Troll map",
+    "https://www.mounthorebchamber.com/trolls"
+   ],
+   [
+    "Mt. Horeb Chamber of Commerce",
+    "https://www.mounthorebchamber.com/"
+   ],
+   [
+    "The Bargin Nook",
+    "https://hodancs.org/bargain-nook-stores/"
+   ]
   ]
  },
  {
@@ -603,6 +1181,16 @@ window.PLACES = [
     "id": "zRQfqWyphFc",
     "title": "Explore Stoughton Wisconsin during their Syttende Mai festival and learn about Norwegian culture."
    }
+  ],
+  "spots": [
+   [
+    "Dnr",
+    "https://dnr.wisconsin.gov/topic/parks/lakekegonsa"
+   ],
+   [
+    "Stoughtonfestivals",
+    "https://www.stoughtonfestivals.com/"
+   ]
   ]
  },
  {
@@ -623,6 +1211,16 @@ window.PLACES = [
     "id": "tuXa5Qdzng4",
     "title": "Exploring Fort Atkinson Wisconsin | A small town full of history and charm"
    }
+  ],
+  "spots": [
+   [
+    "Feather your Nest",
+    "https://featheryournestfortatkinson.com/"
+   ],
+   [
+    "Jones Market",
+    "https://shopjonesmarket.com/"
+   ]
   ]
  },
  {
@@ -694,6 +1292,36 @@ window.PLACES = [
     "id": "7XPNz0AxbZE",
     "title": "Dodge County Fall Fun - Beaver Dam"
    }
+  ],
+  "spots": [
+   [
+    "Dodge County Historical Society",
+    "https://dodgecountyhistory.com/"
+   ],
+   [
+    "Great Harvest Bread Company",
+    "http://greatharvestbeaverdam.com/"
+   ],
+   [
+    "Ovans Peony farm",
+    "https://ovanspeonyfarm.com/"
+   ],
+   [
+    "Commons",
+    "https://commons.wikimedia.org/w/index.php?curid=19361307"
+   ],
+   [
+    "Dodge County Fair",
+    "https://dodgecountyfairgrounds.com/"
+   ],
+   [
+    "Waldvogel's Farm",
+    "https://www.waldvogelfarm.com/"
+   ],
+   [
+    "Dodgecountyfairgrounds",
+    "https://dodgecountyfairgrounds.com/events/"
+   ]
   ]
  },
  {
@@ -715,6 +1343,20 @@ window.PLACES = [
     "id": "Huf3OFajfFA",
     "title": "Exploring the Wisconsin Horicon Marsh, Bird Watching, Bees and Cheese Free adventures - Vlog"
    }
+  ],
+  "spots": [
+   [
+    "Widmer's Cheese Cellars",
+    "https://www.widmerscheese.com/"
+   ],
+   [
+    "Horicon Marsh Education Center",
+    "https://horiconmarsh.org/"
+   ],
+   [
+    "Honey Acres",
+    "https://honeyacres.com/"
+   ]
   ]
  },
  {
@@ -746,10 +1388,6 @@ window.PLACES = [
     "title": "National Snow Sculpting Championship 2024 - Results - Lake Geneva"
    },
    {
-    "id": "NgYGIkU-8wY",
-    "title": "World Snow Sculpting Championship 2024 - RESULTS"
-   },
-   {
     "id": "LeIz_NtJLRY",
     "title": "Make Christmas memories aboard the Santa Cruise in Lake Geneva"
    },
@@ -760,9 +1398,111 @@ window.PLACES = [
    {
     "id": "DdIe-wL8eUM",
     "title": "Safari Lake Geneva - a Wild ride - Drive Through Animal Feeding experience"
+   },
+   {
+    "id": "gm4hmmvCVpM",
+    "title": "Wisconsin's Best kept secret: A Vegas-style Christmas Show!"
+   },
+   {
+    "id": "U0cxJGmqayI",
+    "title": "We found the most magical Christmas Town in Wisconsin"
+   },
+   {
+    "id": "Xhq6Trutra8",
+    "title": "Magical Balloon Art: Behind the scenes of The Balloon Adventure"
    }
   ],
-  "site": "https://www.visitlakegeneva.com"
+  "site": "https://www.visitlakegeneva.com",
+  "spots": [
+   [
+    "The Big Balloon Build",
+    "https://www.bigballoonbuild.com/"
+   ],
+   [
+    "Wisconsin Balloon Decor",
+    "https://www.wisconsinballoondecor.com/"
+   ],
+   [
+    "Inspiration Ministries",
+    "https://www.inspirationministries.org/"
+   ],
+   [
+    "PremiumConwin",
+    "https://premiumconwin.com/"
+   ],
+   [
+    "Qualatex",
+    "https://us.qualatex.com/en-us/"
+   ],
+   [
+    "/",
+    "https://www.visitlakegeneva.com/winterfest/"
+   ],
+   [
+    "Santa Cruise",
+    "https://www.visitlakegeneva.com/event/santa-cruise/13890/"
+   ],
+   [
+    "Black Point Estate",
+    "https://blackpointestate.wisconsinhistory.org/"
+   ],
+   [
+    "Lake Geneva Boat Tours",
+    "https://www.cruiselakegeneva.com/public-tours/"
+   ],
+   [
+    "Safarilakegeneva",
+    "https://safarilakegeneva.com/"
+   ],
+   [
+    "Thisbigworld",
+    "https://thisbigworld.co/LOVENESTERS"
+   ],
+   [
+    "The Dancing Horses Theater",
+    "https://thedancinghorses.com/"
+   ],
+   [
+    "Yerkes Observatory",
+    "https://yerkesobservatory.org/"
+   ],
+   [
+    "World's Tallest glass tree",
+    "https://worldstallestglasstree.com/"
+   ],
+   [
+    "Grand Geneva",
+    "https://www.grandgeneva.com/"
+   ],
+   [
+    "Lake Geneva Museum",
+    "https://genevalakemuseum.org/"
+   ],
+   [
+    "Incrediblytwisted",
+    "https://www.incrediblytwisted.com/"
+   ],
+   [
+    "Santacauses",
+    "https://santacauses.org/"
+   ],
+   [
+    "Covenantharbor",
+    "https://covenantharbor.org/"
+   ],
+   [
+    "Treehouseforkids",
+    "https://treehouseforkids.net/"
+   ],
+   [
+    "Thecreativeheartstudio",
+    "https://thecreativeheartstudio.com/"
+   ],
+   [
+    "Pacha Balloon Creations",
+    "https://pacha-balloon-creations.myshopify.com/"
+   ]
+  ]
  },
  {
   "name": "Yerkes Observatory",
@@ -802,6 +1542,24 @@ window.PLACES = [
     "id": "CoZJ-dmQo4U",
     "title": "Wisconsin Classic Car show - Delavan 2022"
    }
+  ],
+  "spots": [
+   [
+    "The cars that time forgot",
+    "https://www.carstimeforgot.com/"
+   ],
+   [
+    "Lake Lawn Resort",
+    "https://www.lakelawnresort.com/"
+   ],
+   [
+    "Download MP3 - ...",
+    "https://support.google.com/youtube/an"
+   ],
+   [
+    "You can download my No Copyright Music here",
+    "https://no-copyright-music.com"
+   ]
   ]
  },
  {
@@ -823,7 +1581,29 @@ window.PLACES = [
     "title": "Time Travel on Tracks | Riding the Historic East Troy Railway | Street Cars & Interurbans"
    }
   ],
-  "site": "https://easttroyrr.org"
+  "site": "https://easttroyrr.org",
+  "spots": [
+   [
+    "The Elegant Farmer",
+    "https://www.elegantfarmer.com/"
+   ],
+   [
+    "J. Lauber's Ice Cream Parlor",
+    "https://www.jlaubers.com/"
+   ],
+   [
+    "Wisconsin Garden Railway Society",
+    "http://wigrs.org/"
+   ],
+   [
+    "East Troy Brewery",
+    "https://etbrew.com/"
+   ],
+   [
+    "Music: [Clowning Around] by Shane Ivers",
+    "https://www.silvermansound.com"
+   ]
+  ]
  },
  {
   "name": "Mukwonago and the Hollow at Phantom Lake",
@@ -861,6 +1641,72 @@ window.PLACES = [
     "id": "8neVGpt254w",
     "title": "Inside the most MAGICAL Halloween trail in the Midwest"
    }
+  ],
+  "spots": [
+   [
+    "Blue Bay Restaurant",
+    "http://www.bluebayrestaurant.net/"
+   ],
+   [
+    "Red Brick Museum",
+    "https://mukwonagohistoricalsociety.org/"
+   ],
+   [
+    "Mukwonago Chamber of Commerce",
+    "https://www.mukwonagochamber.org/"
+   ],
+   [
+    "Espresso Love",
+    "https://www.espressolovecoffee.com/"
+   ],
+   [
+    "Indianhead Park",
+    "https://www.villageofmukwonago.gov/parks-and-recreation/pages/indianhead-park"
+   ],
+   [
+    "Mukwonago County Park",
+    "https://www.waukeshacounty.gov/mukwonago/"
+   ],
+   [
+    "Elegant Farmer",
+    "https://www.elegantfarmer.com/"
+   ],
+   [
+    "The Garden Mart",
+    "https://www.thegardenmartofmukwonago.com/"
+   ],
+   [
+    "Wilted Rose",
+    "https://wiltedrosecustoms.com/"
+   ],
+   [
+    "Midnight Magic",
+    "https://www.mukwonagochamber.org/midnightmagic"
+   ],
+   [
+    "Thomas GreenHouse",
+    "https://thomasgreenhouse.net/"
+   ],
+   [
+    "St. Johns Church",
+    "https://www.stjohnslutheran-muk.org/"
+   ],
+   [
+    "Thehollowwi",
+    "https://thehollowwi.com/"
+   ],
+   [
+    "Phantomlakeymca",
+    "https://www.phantomlakeymca.org/"
+   ],
+   [
+    "...",
+    "https://drive.google.com/file/d/1sEOh"
+   ],
+   [
+    "The Hollows at Phantom Lake",
+    "https://www.thehollowsphantomlake.org/"
+   ]
   ]
  },
  {
@@ -954,9 +1800,123 @@ window.PLACES = [
    {
     "id": "SSkfe_zDT0I",
     "title": "Full tour of Brickworld Milwaukee 2024 with Interviews"
+   },
+   {
+    "id": "2yqqm7qgC3Q",
+    "title": "The store with the WEIRDEST Scavenger Hunt | American Science and Surplus"
    }
   ],
-  "site": "https://www.visitmilwaukee.org"
+  "site": "https://www.visitmilwaukee.org",
+  "spots": [
+   [
+    "Harley Davidson Museum",
+    "https://www.harley-davidson.com/us/en/museum.html?h"
+   ],
+   [
+    "Milwaukee Art Museum",
+    "https://mam.org/"
+   ],
+   [
+    "Henry Meyer Festival Park",
+    "https://www.milwaukeeworldfestival.com/"
+   ],
+   [
+    "River Walk",
+    "https://city.milwaukee.gov/DCD/Projects/RiverWalk"
+   ],
+   [
+    "SafeHouse",
+    "https://www.safe-house.com/"
+   ],
+   [
+    "Usingers Sausage",
+    "https://www.usinger.com/"
+   ],
+   [
+    "Wisconsin Cheese Mart",
+    "https://www.wisconsincheesemart.com/"
+   ],
+   [
+    "Fiserv Forum",
+    "https://www.fiservforum.com/"
+   ],
+   [
+    "Miller Brewery Tour",
+    "https://www.millerbrewerytour.com/av?url=https://www.millerbrewerytour.com/"
+   ],
+   [
+    "Lake Front Brewing",
+    "https://lakefrontbrewery.com/"
+   ],
+   [
+    "Broken Bat Brewing",
+    "https://brokenbatbrewery.com/"
+   ],
+   [
+    "Milwaukee Public Market",
+    "https://milwaukeepublicmarket.org/"
+   ],
+   [
+    "Mitchell Park Domes",
+    "https://www.mitchellparkdomes.com/"
+   ],
+   [
+    "Milwaukee Food & City Tours",
+    "https://milwaukeefoodtours.com"
+   ],
+   [
+    "Zaffiro's Pizza the Original",
+    "https://www.zaffirospizza.com/"
+   ],
+   [
+    "La Masa",
+    "https://lamasaempanadas.com/"
+   ],
+   [
+    "Petersciortinos",
+    "https://petersciortinosbakery.com/"
+   ],
+   [
+    "Harley Davidson",
+    "https://www.harley-davidson.com/us/en/museum.html?hbx_camp_id=hd_museum_redirect&urlvar=h-dmuseum.com"
+   ],
+   [
+    "Enchant Milwaukee",
+    "https://enchantchristmas.com/plan-your-stay-milwaukee-franklin-field/"
+   ],
+   [
+    "Snowglobe Milwaukee",
+    "https://snowglobemagic.com/events/milwaukee/"
+   ],
+   [
+    "World of Wheels - Milwaukee",
+    "https://autorama.com/attend/milwaukee/"
+   ],
+   [
+    "Brickworld",
+    "https://brickworld.com"
+   ],
+   [
+    "Deezbricks",
+    "https://www.deezbricks.com/"
+   ],
+   [
+    "KLUG",
+    "https://kenoshalug.org/"
+   ],
+   [
+    "Michigan LUG",
+    "https://www.lugnet.com/org/us/michlug/"
+   ],
+   [
+    "GreenBay/Northeast WI FOXLUG",
+    "https://foxlug.org/"
+   ],
+   [
+    "Sciplus",
+    "https://sciplus.com/"
+   ]
+  ]
  },
  {
   "name": "Trainfest",
@@ -980,7 +1940,25 @@ window.PLACES = [
    {
     "id": "YX0FlOJn_qk",
     "title": "Amazing Model Railroad Layouts | Trainfest 2024 Show recap"
+   },
+   {
+    "id": "mAXLY5EfB9o",
+    "title": "Exploring a Massive Train show and meeting an Impractical Joker!"
    }
+  ],
+  "spots": [
+   [
+    "Trainfest 2025",
+    "https://www.trainfest.com"
+   ],
+   [
+    "Photo booth experience",
+    "https://www.360posemke.com/"
+   ],
+   [
+    "Trainfest 2024",
+    "https://www.train-fest.com/"
+   ]
   ]
  },
  {
@@ -1029,6 +2007,20 @@ window.PLACES = [
     "id": "p92h3_gLtT8",
     "title": "Christmas Magic at an Iconic Wisconsin Supper Club - Fox & Hounds"
    }
+  ],
+  "spots": [
+   [
+    "Spectacular Sculpture",
+    "https://www.bobrowitzsculpture.com/"
+   ],
+   [
+    "Holy Hill Basilica",
+    "https://www.holyhill.com/"
+   ],
+   [
+    "Fox & Hounds",
+    "https://foxandhoundsrestaurant.com/Wis"
+   ]
   ]
  },
  {
@@ -1093,6 +2085,20 @@ window.PLACES = [
     "id": "X8ccpLJMA0o",
     "title": "Vintage Cars are everywhere in Wisconsin's largest automobile museum"
    }
+  ],
+  "spots": [
+   [
+    "Wisconsin Automotive Museum",
+    "https://wisconsinautomuseum.com/"
+   ],
+   [
+    "The Mine Shaft",
+    "https://mineshaftrestaurant.com/"
+   ],
+   [
+    "Scoop Deville",
+    "https://scoopdevillehartford.com/"
+   ]
   ]
  },
  {
@@ -1118,6 +2124,44 @@ window.PLACES = [
     "id": "fSSZasqjt98",
     "title": "Frank Lloyd Wright inspired Day in Racine | Wingspread tour"
    }
+  ],
+  "spots": [
+   [
+    "O&H Bakery",
+    "https://www.ohdanishbakery.com/"
+   ],
+   [
+    "Larsen's Bakery",
+    "https://larsenskringle.com/"
+   ],
+   [
+    "Bendsten's Bakery",
+    "https://www.bendtsensbakery.com/"
+   ],
+   [
+    "Wells Brothers",
+    "https://www.wellsbrosracine.com/"
+   ],
+   [
+    "Case IH Experience Center",
+    "https://www.caseih.com/northamerica/en-us/connect-with-us/plant-tours"
+   ],
+   [
+    "Wingspread",
+    "https://wrightinwisconsin.org/wingspread-wind-point"
+   ],
+   [
+    "Windpoint Lighthouse",
+    "https://windpointlighthouse.org/"
+   ],
+   [
+    "Infusino's",
+    "https://www.infusinosrestaurant.com/"
+   ],
+   [
+    "Quarry Lake State Park",
+    "https://www.racinecounty.com/departments/public-works-and-development-services/parks-department/quarry-lake-park-karen-a-nelson-memorial-dog-park"
+   ]
   ]
  },
  {
@@ -1143,6 +2187,32 @@ window.PLACES = [
     "id": "UV8H7GFzz2Y",
     "title": "Passionate Kite Flyers: Discover the Love Behind the Soaring Thrills! Kenosha Kite Festival"
    }
+  ],
+  "spots": [
+   [
+    "Petrifying Springs",
+    "https://www.kenoshacounty.org/1652/Petrifying-Springs-Park"
+   ],
+   [
+    "Southpoint lighthouse",
+    "https://kenoshahistorycenter.org/lightstation.html"
+   ],
+   [
+    "Carthage College",
+    "https://www.carthage.edu/admissions/visit/"
+   ],
+   [
+    "Gift of Wings",
+    "http://www.giftofwings.com/"
+   ],
+   [
+    "Route 66 Kites",
+    "https://www.rte66kites.com/"
+   ],
+   [
+    "Out of site kite flight",
+    "https://www.kenosha.org/visitors/events/annual-city-events/6-outta-site-kite-flight"
+   ]
   ]
  },
  {
@@ -1167,7 +2237,61 @@ window.PLACES = [
    {
     "id": "stU84w7S3P4",
     "title": "The Kohler Art Museums in Sheboygan make for a unique adventure."
+   },
+   {
+    "id": "JvokRv-PKuw",
+    "title": "The Model Train Museum in Wisconsin you HAVE to see!"
    }
+  ],
+  "spots": [
+   [
+    "Johnsonville Marketplace",
+    "https://www.johnsonvillemarketplace.com/"
+   ],
+   [
+    "Sunday Dough",
+    "https://www.sundaydough.com/"
+   ],
+   [
+    "John Michael Kohler Arts Center",
+    "https://www.jmkac.org/"
+   ],
+   [
+    "Kohler Art Preserve",
+    "https://www.jmkac.org/venue/art-preserve/"
+   ],
+   [
+    "James Tellen Woodland Sculpture Garden",
+    "https://www.kohlerfoundation.org/preservation/preserved-sites/tellen-woodland-sculpture-garden/"
+   ],
+   [
+    "The Greenhouse",
+    "https://www.kohlerwisconsin.com/dining/dining-locations-list-page/the-green-house"
+   ],
+   [
+    "Bookworm Gardens",
+    "https://www.bookwormgardens.org/"
+   ],
+   [
+    "Lottie Cooper Shipwreck",
+    "https://visitsheboygan.com/listing/lottie-cooper-shipwreck/769/"
+   ],
+   [
+    "Sheboygan Railroad Museum",
+    "https://www.sssmre.org/museum.htm"
+   ],
+   [
+    "Horse & Plow Tavern",
+    "https://www.kohlerwisconsin.com/dining/dining-locations-list-page/the-horse-and-plow"
+   ],
+   [
+    "Art Preserve of the John Michael Kohler Arts Center",
+    "https://www.jmkac.org/art-preserve/"
+   ],
+   [
+    "Sheboygan Society of Model Railroad Engineers",
+    "https://sssmre.org/"
+   ]
   ]
  },
  {
@@ -1230,6 +2354,76 @@ window.PLACES = [
     "id": "szdpbMZR18s",
     "title": "100 years of Classic cars in Wisconsin's Newest Automobile Museum: The Automobile Gallery"
    }
+  ],
+  "spots": [
+   [
+    "Lambeau Field Stadium Tours",
+    "https://www.packershofandtours.com/explore/stadium-tours"
+   ],
+   [
+    "Packers Hall of Fame",
+    "https://www.packershofandtours.com/explore/hall-of-fame"
+   ],
+   [
+    "Titletown",
+    "https://www.titletown.com/"
+   ],
+   [
+    "Packers Heritage Trail",
+    "https://www.packershofandtours.com/explore/heritage-trail"
+   ],
+   [
+    "Bhava Coffee",
+    "https://www.bhavacoffee.com/"
+   ],
+   [
+    "Pancake Place",
+    "https://eatpancakeplace.com/"
+   ],
+   [
+    "Kroll's West",
+    "https://www.krollswest.com/"
+   ],
+   [
+    "Al's Hamburgers",
+    "https://alshamburgergb.com/"
+   ],
+   [
+    "Zesty's",
+    "https://www.zestyscustard.com/"
+   ],
+   [
+    "Cheestake Rebellion",
+    "https://cheesesteak-rebellion.com/menu"
+   ],
+   [
+    "Uncle Mikes Bake Shope",
+    "https://unclemikesbakeshoppe.com/"
+   ],
+   [
+    "Olde World Pastries Plus",
+    "https://oldeworldpastriesplus.com/"
+   ],
+   [
+    "Sammy's Pizza",
+    "https://www.sammyspizzagreenbay.com/"
+   ],
+   [
+    "Rustique Pizzeria",
+    "https://rustiquegb.com/"
+   ],
+   [
+    "Primal Eats",
+    "https://www.primaleats.com/"
+   ],
+   [
+    "National Railroad museum",
+    "https://nationalrrmuseum.org/"
+   ],
+   [
+    "The Automobile Gallery & Event Center",
+    "https://theautomobilegallery.org/"
+   ]
   ]
  },
  {
@@ -1279,7 +2473,153 @@ window.PLACES = [
     "title": "The Best Winter activities in Door County Wisconsin"
    }
   ],
-  "site": "https://www.doorcounty.com"
+  "site": "https://www.doorcounty.com",
+  "spots": [
+   [
+    "Potawatomi State Park",
+    "https://dnr.wisconsin.gov/topic/parks/potawatomi"
+   ],
+   [
+    "Peninsula State Park",
+    "https://dnr.wisconsin.gov/topic/parks/peninsula"
+   ],
+   [
+    "Whitefish Dunes State Park",
+    "https://dnr.wisconsin.gov/topic/parks/whitefish"
+   ],
+   [
+    "Newport State Park",
+    "https://dnr.wisconsin.gov/topic/parks/newport"
+   ],
+   [
+    "Rock Island State Park",
+    "https://dnr.wisconsin.gov/topic/parks/rockisland"
+   ],
+   [
+    "Hands on Art Studio",
+    "https://www.handsonartstudio.com/"
+   ],
+   [
+    "Uncle Tom's Candy",
+    "https://uncletomscandy.com/"
+   ],
+   [
+    "Door County Candle",
+    "https://doorcountycandle.com/"
+   ],
+   [
+    "The Farm",
+    "https://www.thefarmindoorcounty.com/"
+   ],
+   [
+    "Skyline Drive-in",
+    "https://www.doorcountydrivein.com/"
+   ],
+   [
+    "Maritime Museum",
+    "https://dcmm.org/"
+   ],
+   [
+    "Old Post Office",
+    "https://oldpostoffice-doorcounty.com/"
+   ],
+   [
+    "The Boynton Chapel",
+    "https://www.lawrence.edu/bjorklunden/boynton-chapel"
+   ],
+   [
+    "The Garden Door",
+    "https://www.dcmga.org/"
+   ],
+   [
+    "Edgewood Orchard Galleries",
+    "https://edgewoodorchard.com/"
+   ],
+   [
+    "George Burr Gallery",
+    "https://www.georgeburr.com/"
+   ],
+   [
+    "Anderson Dock",
+    "https://ephraim.wi.gov/visiting-anderson-dock/"
+   ],
+   [
+    "Cave point County Park",
+    "https://www.co.door.wi.gov/554/Cave-Point-County-Park"
+   ],
+   [
+    "Ellison Bluff State Natural Area",
+    "https://www.co.door.wi.gov/534/Ellison-Bluff-County-Park"
+   ],
+   [
+    "Door Peninsula Winery",
+    "https://store.dcwine.com/winery/"
+   ],
+   [
+    "Seaquist Orchards",
+    "https://seaquistorchards.com/"
+   ],
+   [
+    "Al Johnsons Swedish Restaurant",
+    "https://www.aljohnsonsshop.com/"
+   ],
+   [
+    "Wild Tomato",
+    "https://wildtomatopizza.com/"
+   ],
+   [
+    "Sister Bay Bowl",
+    "https://www.sisterbaybowl.com/"
+   ],
+   [
+    "Door County Creamery",
+    "https://doorcountycreamery.com/gelato/"
+   ],
+   [
+    "Cornerstone Pub",
+    "https://baileysharborcornerstonepub.com/"
+   ],
+   [
+    "Husby's Bar and Grill",
+    "https://www.husbysdoorcounty.com/"
+   ],
+   [
+    "Jackson Harbor Soup",
+    "https://www.jacksonharborsoup.com/"
+   ],
+   [
+    "Cana Island Lighthouse",
+    "https://www.co.door.wi.gov/556/Cana-Island-Lighthouse"
+   ],
+   [
+    "Woods Orchard Market",
+    "https://www.woodorchard.com/"
+   ],
+   [
+    "Door County Trolley",
+    "https://doorcountytrolley.com/"
+   ],
+   [
+    "Lautenbachs Country Market",
+    "https://www.orchardcountry.com/"
+   ],
+   [
+    "Toft Point State natural area",
+    "https://dnr.wi.gov/topic/Lands/naturalareas/index.asp?SNA=57"
+   ],
+   [
+    "Door Peninsula Winery",
+    "https://www.dcwine.com/"
+   ],
+   [
+    "The Emissary movie",
+    "https://www.theemissarymovie.com/"
+   ],
+   [
+    "The Open Hearth Lodge",
+    "https://www.openhearthlodgedoorcounty.com/"
+   ]
+  ]
  },
  {
   "name": "Washington Island",
@@ -1300,6 +2640,36 @@ window.PLACES = [
     "id": "BsdnRVN8R5E",
     "title": "Discover Wisconsins magical island in Door County - Washington Island"
    }
+  ],
+  "spots": [
+   [
+    "Washington Island Ferry",
+    "https://wisferry.com/washington-island/"
+   ],
+   [
+    "Tram Tour",
+    "https://wisferry.com/cherry-train-tours/"
+   ],
+   [
+    "Stavkirke",
+    "https://www.trinitylutheran-wi.com/stavkirke"
+   ],
+   [
+    "Jackson Harbor Soup",
+    "https://www.jacksonharborsoup.com/"
+   ],
+   [
+    "Washington Island Farm Museum",
+    "https://www.doorcounty.com/business-directory/recreation/washington-island-farm-museum"
+   ],
+   [
+    "Wisco",
+    "https://www.doorcounty.com/business-directory/dining/washington-island-coffee"
+   ],
+   [
+    "Fragrant Isle",
+    "https://fragrantisle.com/"
+   ]
   ]
  },
  {
@@ -1320,6 +2690,32 @@ window.PLACES = [
     "id": "GmFlWaF2lbU",
     "title": "Shawano's Secret Side: What Most Visitors Miss"
    }
+  ],
+  "spots": [
+   [
+    "Lark Country Store",
+    "https://justplainbusiness.com/lark-country-store/"
+   ],
+   [
+    "Twigs Beverage",
+    "https://www.twigsbeverage.net/"
+   ],
+   [
+    "The Stock Market",
+    "https://shawanostockmarket.com/"
+   ],
+   [
+    "Stubborn Brothers Brewery",
+    "https://www.stubbornbros.com/contact-1"
+   ],
+   [
+    "Shawno Barn Quilts",
+    "https://www.shawanocountry.com/visitor-info/barn-quilts/"
+   ],
+   [
+    "Primal Eats",
+    "https://www.primaleats.com/"
+   ]
   ]
  },
  {
@@ -1340,6 +2736,28 @@ window.PLACES = [
     "id": "rbkplbrgeuA",
     "title": "Exploring Stevens Point, WI - Potatoes, Pints, and Pointers"
    }
+  ],
+  "spots": [
+   [
+    "Stevens Point Brewery",
+    "https://www.pointbeer.com/about/tours/"
+   ],
+   [
+    "University of Wisconsin Stevens Point",
+    "https://www.uwsp.edu/sbcb/tropical-conservatory/"
+   ],
+   [
+    "Food + Farm Exploration Center",
+    "https://explorefoodandfarm.org/"
+   ],
+   [
+    "Feltz Dairy Store",
+    "https://feltzsdairystore.com/"
+   ],
+   [
+    "Stevens Point Sculpture Park",
+    "https://stevenspointsculpturepark.org/"
+   ]
   ]
  },
  {
@@ -1361,6 +2779,12 @@ window.PLACES = [
     "id": "6_LOjoJ2JP4",
     "title": "Don't miss this Hidden Gem: The secrets of Jurustic Park"
    }
+  ],
+  "spots": [
+   [
+    "Jurustic Park",
+    "https://www.jurustic.com/"
+   ]
   ]
  },
  {
@@ -1382,6 +2806,24 @@ window.PLACES = [
     "id": "TWaEbbxzCDk",
     "title": "Exploring Rhinelander through its Mythical beast"
    }
+  ],
+  "spots": [
+   [
+    "Rhinelander Chamber of Commerce",
+    "https://www.rhinelanderchamber.com/"
+   ],
+   [
+    "Pioneer Village",
+    "https://rhinelanderpphc.com/"
+   ],
+   [
+    "The Hodag Store",
+    "https://www.thehodagstore.com/"
+   ],
+   [
+    "Fun Factory Sweet Shoppe",
+    "https://funfactorysweets.com/"
+   ]
   ]
  },
  {
@@ -1402,6 +2844,12 @@ window.PLACES = [
     "id": "JUmW87rwdW4",
     "title": "Tour an EPIC collection of Vintage and Racing Snowmobiles | Snowmobile Hall of Fame"
    }
+  ],
+  "spots": [
+   [
+    "Snowmobile hall of Fame",
+    "https://www.snowmobilehalloffame.com/"
+   ]
   ]
  },
  {
@@ -1423,6 +2871,32 @@ window.PLACES = [
     "id": "amXIVTKaDKc",
     "title": "The World's Largest Cranberry Festival | What to do see and eat at Cranfest in Warrens Wisconsin"
    }
+  ],
+  "spots": [
+   [
+    "Cranfest",
+    "https://www.cranfest.com/"
+   ],
+   [
+    "Wetherby Cranberry Company",
+    "https://freshcranberries.com/"
+   ],
+   [
+    "Northwoods Cheese",
+    "https://northwoodscheese.com/"
+   ],
+   [
+    "Sparks Spices",
+    "https://sparkspices.com"
+   ],
+   [
+    "Kernel Popcorn's Factory",
+    "https://kernelpopcornsfactory.com/"
+   ],
+   [
+    "Out of the Woods Goods",
+    "http://outofthewoodsgoods.com/"
+   ]
   ]
  },
  {
@@ -1442,6 +2916,24 @@ window.PLACES = [
     "id": "0Jrhclvvp_Q",
     "title": "Your Guide to Outdoor Fun in Black River Falls | UTVing and more"
    }
+  ],
+  "spots": [
+   [
+    "Jackson Country UTV Trails",
+    "https://www.co.jackson.wi.us/?SEC=C2B31457-8C97-47F9-9A06-69450615FD41"
+   ],
+   [
+    "Wazee Lake Recreational area",
+    "https://www.jacksoncountyparks.us/parks/camping/lake_wazee/"
+   ],
+   [
+    "Foundation Bike Trail",
+    "https://blackriverfallswi.gov/foundation-trail/"
+   ],
+   [
+    "Castle Mound Camp Ground",
+    "https://dnr.wisconsin.gov/topic/statenaturalareas/CastleMoundPineForest"
+   ]
   ]
  },
  {
@@ -1482,6 +2974,12 @@ window.PLACES = [
     "id": "JQl6igfwoh8",
     "title": "Is this Wisconsin's Most Romantic Getaway? - Canoe Bay"
    }
+  ],
+  "spots": [
+   [
+    "Canoe Bay",
+    "https://www.canoebay.com/"
+   ]
   ]
  },
  {
@@ -1508,7 +3006,33 @@ window.PLACES = [
     "title": "Things to do in Eau Claire Wisconsin - A great town with a rich art scene - Sculpture Tour 2022"
    }
   ],
-  "site": "https://www.sculpturetour.org"
+  "site": "https://www.sculpturetour.org",
+  "spots": [
+   [
+    "Sculpture Tour",
+    "https://www.visiteauclaire.com/sculpture-tour/"
+   ],
+   [
+    "Tour Map",
+    "https://www.visiteauclaire.com/sculpture-tour/tour-map/"
+   ],
+   [
+    "Peoples Choice vote",
+    "https://www.visiteauclaire.com/sculpture-tour/vote/"
+   ],
+   [
+    "Color Block",
+    "https://www.visiteauclaire.com/sculpture-tour/color-block/"
+   ],
+   [
+    "Carson Park",
+    "https://www.visiteauclaire.com/carsonpark/"
+   ],
+   [
+    "Visiteauclaire",
+    "https://www.visiteauclaire.com/"
+   ]
+  ]
  },
  {
   "name": "Menomonie",
@@ -1529,6 +3053,32 @@ window.PLACES = [
     "id": "rHa-8O2l9kg",
     "title": "Menomonie, Wisconsin: Unearthing the Hidden Treasures of Art and History in this small town."
    }
+  ],
+  "spots": [
+   [
+    "Red Cedar State Trail",
+    "https://dnr.wisconsin.gov/topic/parks/redcedar"
+   ],
+   [
+    "Scupture Tour",
+    "https://exploremenomonie.com/sculpture-tour/"
+   ],
+   [
+    "Mabel Tainter Center for the arts",
+    "https://www.mabeltainter.org/"
+   ],
+   [
+    "University of Wisconsin Stout",
+    "https://www.uwstout.edu/"
+   ],
+   [
+    "Menomonie Lions Club Game Park",
+    "https://menomonielions.org/projects-and-events/game-park/"
+   ],
+   [
+    "Devils Punch Bowl",
+    "https://landmarkwi.org/devils-punchbowl/"
+   ]
   ]
  },
  {
@@ -1557,6 +3107,12 @@ window.PLACES = [
     "id": "19DOguqhYFQ",
     "title": "Elmer's Auto & Toy Museum | AUCTION RESULTS"
    }
+  ],
+  "spots": [
+   [
+    "Elmer's Auto and Toy Museum",
+    "http://www.elmersautoandtoymuseum.com/"
+   ]
   ]
  },
  {
@@ -1595,7 +3151,85 @@ window.PLACES = [
     "title": "Wisconsin Ford museum preview"
    }
   ],
-  "site": "https://www.explorelacrosse.com"
+  "site": "https://www.explorelacrosse.com",
+  "spots": [
+   [
+    "Grandad's Park",
+    "https://www.cityoflacrosse.org/Home/Components/FacilityDirectory/FacilityDirectory/75/"
+   ],
+   [
+    "La Crosse River Queen",
+    "https://lacrossequeen.com/"
+   ],
+   [
+    "Dahl Auto Museum",
+    "https://www.dahlautomuseum.com/"
+   ],
+   [
+    "Pump House Regional Art Center",
+    "https://www.thepumphouse.org/?gad_source=1"
+   ],
+   [
+    "International Friendship Gardens",
+    "https://www.riversidegardens.org/"
+   ],
+   [
+    "Pettibone Park",
+    "https://www.cityoflacrosse.org/Home/Components/FacilityDirectory/FacilityDirectory/92/1118?npage=3"
+   ],
+   [
+    "Breakfast Club and Pub",
+    "https://www.breakfastclub-pub.com/"
+   ],
+   [
+    "Meringue Bakery Cafe & NOM",
+    "https://www.meringuebakerycafe.com/"
+   ],
+   [
+    "The Root Note",
+    "https://therootnotewi.com/"
+   ],
+   [
+    "Cabin Coffee",
+    "https://cabincoffeecompany.com/location/la-crosse/"
+   ],
+   [
+    "The Waterfront Restaurant and Tavern",
+    "https://www.thewaterfrontlacrosse.com/"
+   ],
+   [
+    "The Pearl Ice Cream Parlor & Confectionery",
+    "https://www.pearlicecream.com/"
+   ],
+   [
+    "Buzzard Billy's",
+    "https://lacrosse.buzzardbillys.com/"
+   ],
+   [
+    "Free range exchange",
+    "https://www.freerangeexchange.biz/lacrosse"
+   ],
+   [
+    "Polito's",
+    "https://politospizza.com/"
+   ],
+   [
+    "Pickermann's Soup & Sandwich shop",
+    "https://www.lacrossepickermans.com/"
+   ],
+   [
+    "Grandad bluff",
+    "https://explorelacrosse.com/the-grandad-bluff/"
+   ],
+   [
+    "Kwik Trip",
+    "https://www.kwiktrip.com/"
+   ],
+   [
+    "Shrine of Our lady of Guadalupe",
+    "https://www.guadalupeshrine.org/"
+   ]
+  ]
  },
  {
   "name": "Sparta and the Elroy-Sparta Trail",
@@ -1620,6 +3254,24 @@ window.PLACES = [
     "id": "kZkxMefjLhQ",
     "title": "Explore the FAST graveyard; the Deke Slayton Museum and more in Sparta Wisconsin. Travel Vlog"
    }
+  ],
+  "spots": [
+   [
+    "Dnr",
+    "https://dnr.wisconsin.gov/topic/parks/elroysparta"
+   ],
+   [
+    "FAST - Mold Graveyard",
+    "https://www.fastfiberglass.com/"
+   ],
+   [
+    "Deke Slayton Memorial Space and Bike Museum",
+    "https://dekeslaytonmuseum.org/"
+   ],
+   [
+    "Monroe County Local History Room and Museum",
+    "https://www.co.monroe.wi.us/departments/local-history-room"
+   ]
   ]
  },
  {
@@ -1663,6 +3315,40 @@ window.PLACES = [
     "id": "C8wsw0loqUk",
     "title": "The BEST of Wisconsin's Great River Road - what to eat see and do"
    }
+  ],
+  "spots": [
+   [
+    "Perrot State Park",
+    "https://dnr.wisconsin.gov/topic/parks/perrot"
+   ],
+   [
+    "Nelson's Creamery",
+    "https://nelsoncheesefactory.com/our-menu/"
+   ],
+   [
+    "Riverside International Friendship Garden",
+    "https://www.riversidegardens.org/"
+   ],
+   [
+    "Prairie Moon Sculpture Garden",
+    "https://www.kohlerfoundation.org/preservation/preserved-sites/prairie-moon-sculpture-garden-and-museum"
+   ],
+   [
+    "Laura Ingalls Wilder Museum",
+    "https://www.lauraingallspepin.com/"
+   ],
+   [
+    "Villa Bellezza",
+    "https://www.villabellezza.com/"
+   ],
+   [
+    "Stockholm Pie and General Store",
+    "https://www.stockholmpie.com/"
+   ],
+   [
+    "Great River Road Interpretive Center",
+    "https://www.freedomparkwi.org/"
+   ]
   ]
  },
  {
@@ -1684,6 +3370,40 @@ window.PLACES = [
     "id": "_3QGLhtWztM",
     "title": "Exploring Hidden Gems on the Great River Road - Southern Wisconsin"
    }
+  ],
+  "spots": [
+   [
+    "Dickeyville Grotto",
+    "https://www.dickeyvillegrotto.com/"
+   ],
+   [
+    "Potosi Brewery",
+    "https://www.potosibrewery.com/"
+   ],
+   [
+    "Cassville Ferry",
+    "https://www.cassville.org/news-and-notices/2025-car-ferry-rates/"
+   ],
+   [
+    "Moon's town pump",
+    "https://moonstownpump.com/"
+   ],
+   [
+    "Stonefield Historic site",
+    "https://stonefield.wisconsinhistory.org/"
+   ],
+   [
+    "Nelson Dewey State Park",
+    "https://dnr.wisconsin.gov/topic/parks/nelsondewey"
+   ],
+   [
+    "Wyalusing State Park",
+    "https://dnr.wisconsin.gov/topic/parks/wyalusing"
+   ],
+   [
+    "Villa Louis",
+    "https://villalouis.wisconsinhistory.org/"
+   ]
   ]
  },
  {
@@ -1705,6 +3425,20 @@ window.PLACES = [
     "id": "24QnRKYI2PA",
     "title": "Madeline Island Travel Guide | BEST things to do"
    }
+  ],
+  "spots": [
+   [
+    "Madeline Island Ferry Schedule",
+    "https://madferry.com/ferry-schedule"
+   ],
+   [
+    "Big Bay State Park",
+    "https://dnr.wisconsin.gov/topic/parks/bigbay"
+   ],
+   [
+    "Big Bay Town Park",
+    "http://www.bigbaytownpark.com/"
+   ]
   ]
  },
  {
@@ -1727,7 +3461,21 @@ window.PLACES = [
     "title": "The Best of Lake Superior's Southern Shores | Lake Superior Circle Tour | Copper Falls, Ashland Murals"
    }
   ],
-  "site": "https://dnr.wisconsin.gov/topic/parks/copperfalls"
+  "site": "https://dnr.wisconsin.gov/topic/parks/copperfalls",
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Ashland Mural Walk",
+    "https://www.visitashland.com/murals/"
+   ],
+   [
+    "SS Meteor",
+    "https://superiorpublicmuseums.org/ss-meteor/"
+   ]
+  ]
  },
  {
   "name": "Ironwood and Copper Peak",
@@ -1751,6 +3499,40 @@ window.PLACES = [
     "id": "RzzdMoplgT8",
     "title": "Facing a fear of heights at Copper Peak, the World's Tallest Man-Made Ski Jump"
    }
+  ],
+  "spots": [
+   [
+    "Stormy Kromer",
+    "https://www.stormykromer.com/"
+   ],
+   [
+    "Copper Peak",
+    "https://copperpeak.net/"
+   ],
+   [
+    "Ironwood Depot",
+    "https://ironwoodchamber.org/"
+   ],
+   [
+    "Historic Ironwood Theatre",
+    "https://www.ironwoodtheatre.net/"
+   ],
+   [
+    "Memorial Building",
+    "https://ironwoodmi.gov/"
+   ],
+   [
+    "Harbor park",
+    "https://www.fs.usda.gov/recarea/ottawa/recreation/scenicdrivinginfo/recarea/?recid=12343&actid=105"
+   ],
+   [
+    "Joe's Pasties",
+    "https://www.joespastyshopironwood.com/"
+   ],
+   [
+    "...",
+    "https://drive.google.com/file/d/1sEOh"
+   ]
   ]
  },
  {
@@ -1775,6 +3557,28 @@ window.PLACES = [
     "id": "ZzqgSz-9AWs",
     "title": "Experience the BEST of Michigan's Porcupine Mountains Without Hiking!"
    }
+  ],
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Porcupine Mountains State Park",
+    "https://www2.dnr.state.mi.us/parksandtrails/details.aspx?type=SPRK&id=426"
+   ],
+   [
+    "Porcupine Mountains State Park",
+    "https://www2.dnr.state.mi.us/parksandtrails/Details.aspx?id=426&type=SPRK"
+   ],
+   [
+    "Folk School",
+    "https://porkies.org/"
+   ],
+   [
+    "Ontonagon Lighthouse",
+    "https://www.lighthousefriends.com/light.asp?ID=219"
+   ]
   ]
  },
  {
@@ -1804,6 +3608,44 @@ window.PLACES = [
     "id": "-17XDm1q7rQ",
     "title": "Explore an Abandoned Cold War Radar Station in the Keweenaw"
    }
+  ],
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Dee Stadium",
+    "https://www.cityofhoughton.com/dee-stadium/"
+   ],
+   [
+    "Quincy Mines",
+    "https://quincymine.com/"
+   ],
+   [
+    "The Jam Lady",
+    "https://www.thimbleberryjamlady.com/"
+   ],
+   [
+    "The Jam pot",
+    "https://www.poorrockabbey.com/"
+   ],
+   [
+    "The laughing Loon",
+    "http://www.thelaughingloononline.com/"
+   ],
+   [
+    "Cliff Mine",
+    "https://www.visitkeweenaw.com/listing/cliff-mine-%26-clifton-the-ghost-town/514/"
+   ],
+   [
+    "Central Mine",
+    "https://www.visitkeweenaw.com/listing/central-mine-museum-complex/127/"
+   ],
+   [
+    "Open Skies Project",
+    "https://www.openskiesproject.org/"
+   ]
   ]
  },
  {
@@ -1825,6 +3667,20 @@ window.PLACES = [
     "id": "NjeVPiWWIgM",
     "title": "Explore Marquette: Top 6 things to Eat, See and Do in Michigan's U.P."
    }
+  ],
+  "spots": [
+   [
+    "Presque Isle Park",
+    "https://www.marquettemi.gov/departments/community-services/parks-and-recreation/presque-isle-rentals/"
+   ],
+   [
+    "Marquette Ore Docks",
+    "https://www.travelmarquette.com/things-to-do/arts-culture/ore-docks/"
+   ],
+   [
+    "Da Yoopers Tourist Trap",
+    "https://dayoopers.com/"
+   ]
   ]
  },
  {
@@ -1849,6 +3705,24 @@ window.PLACES = [
     "id": "im8XWh1IdfY",
     "title": "Pictured Rocks National Lakeshore | The best things to do see and eat so you won't waste your time"
    }
+  ],
+  "spots": [
+   [
+    "Pictured Rocks Cruises",
+    "https://picturedrocks.com/"
+   ],
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Pictured Rocks National Lakeshore",
+    "https://www.nps.gov/piro/index.htm"
+   ],
+   [
+    "Lakenland Sculpture Park",
+    "https://lakenenland.com/"
+   ]
   ]
  },
  {
@@ -1877,7 +3751,25 @@ window.PLACES = [
     "title": "Touring the Iconic Grand Hotel on Mackinac island"
    }
   ],
-  "site": "https://www.mackinacisland.org"
+  "site": "https://www.mackinacisland.org",
+  "spots": [
+   [
+    "Sheplers Ferry",
+    "https://www.sheplersferry.com/"
+   ],
+   [
+    "Mackinac Island State Park",
+    "https://www.mackinacparks.com/explore/"
+   ],
+   [
+    "The Grand Hotel",
+    "https://www.grandhotel.com/"
+   ],
+   [
+    "The Pink Pony",
+    "https://www.pinkponymackinac.com/"
+   ]
+  ]
  },
  {
   "name": "Petoskey and Harbor Springs",
@@ -1898,6 +3790,24 @@ window.PLACES = [
     "id": "FXefk3UFMVQ",
     "title": "Road Tripping the Tip of the Mitt | Petoskey, Harbor Springs & More"
    }
+  ],
+  "spots": [
+   [
+    "Kilwins",
+    "https://www.kilwins.com/"
+   ],
+   [
+    "Petoskey State Park",
+    "https://www.dnr.state.mi.us/parksandtrails/Details.aspx?id=483&type=SPRK"
+   ],
+   [
+    "Yummies Ice Cream",
+    "https://harborspringsyummies.com/"
+   ],
+   [
+    "Three Pines Studio",
+    "https://www.threepinesstudio.com/"
+   ]
   ]
  },
  {
@@ -1918,6 +3828,24 @@ window.PLACES = [
     "id": "QiXXEH9dKTY",
     "title": "The Best things to do in Charlevoix Michigan"
    }
+  ],
+  "spots": [
+   [
+    "Earl Young Mushroom houses",
+    "https://www.mushroomhousetours.com/"
+   ],
+   [
+    "Castle Farms",
+    "https://castlefarms.com/"
+   ],
+   [
+    "Cherry Republic",
+    "https://www.cherryrepublic.com/pages/cherry-republic-in-charlevoix"
+   ],
+   [
+    "Visit Charlevoix",
+    "https://www.visitcharlevoix.com/"
+   ]
   ]
  },
  {
@@ -1938,6 +3866,32 @@ window.PLACES = [
     "id": "Gr_ymmQSSdQ",
     "title": "Sleeping Bear Dunes, Fishtown & more | Epic Michigan Coast Road Trip"
    }
+  ],
+  "spots": [
+   [
+    "SS City of Milwaukee",
+    "https://www.carferry.com/"
+   ],
+   [
+    "Crescent Bakery 0",
+    "https://www.crescentbakery.com/"
+   ],
+   [
+    "Sleeping Bear National Lakeshore",
+    "https://www.nps.gov/slbe/index.htm"
+   ],
+   [
+    "Cherry Republic",
+    "https://www.cherryrepublic.com/pages/cherry-republic-in-glen-arbor"
+   ],
+   [
+    "Historic Fishtown",
+    "https://www.fishtownmi.org/"
+   ],
+   [
+    "LeeLanau State Park",
+    "https://www2.dnr.state.mi.us/parksandtrails/Details.aspx?id=467&type=SPRK"
+   ]
   ]
  },
  {
@@ -1959,6 +3913,12 @@ window.PLACES = [
     "id": "h7JNlTSDTdw",
     "title": "Mac Woods Dune Ride - The Best way to explore Michigans Sand Dunes"
    }
+  ],
+  "spots": [
+   [
+    "Mac Woods Dune Ride",
+    "https://macwoodsdunerides.com/"
+   ]
   ]
  },
  {
@@ -1979,6 +3939,40 @@ window.PLACES = [
     "id": "c8uWxSae-ps",
     "title": "Lake Michigan Circle Tour | Grand Haven Muskegon and Ludington"
    }
+  ],
+  "spots": [
+   [
+    "Grand Haven State Park",
+    "https://www.michigandnr.com/parksandtrails/Details.aspx?type=SPRK&id=449"
+   ],
+   [
+    "Midwest Miniatures Museum",
+    "https://www.midwestminiaturesmuseum.com/"
+   ],
+   [
+    "Grand Haven Fountain",
+    "https://www.ghfountain.org/"
+   ],
+   [
+    "Muskegon light houses",
+    "https://www.visitmuskegon.org/blog/post/muskegon-county-lights/"
+   ],
+   [
+    "Mac Woods Dune Ride",
+    "https://macwoodsdunerides.com/"
+   ],
+   [
+    "Little Sabel Light house",
+    "https://www.michigan.org/property/little-sable-lighthouse"
+   ],
+   [
+    "Ludington Beach State Park",
+    "https://visitludington.com/ludington-state-park"
+   ],
+   [
+    "House of Flavors",
+    "https://www.houseofflavorsrestaurants.com/"
+   ]
   ]
  },
  {
@@ -2000,6 +3994,40 @@ window.PLACES = [
     "id": "jLbxcXXhzbs",
     "title": "The Best of Holland & Saugatuck - Exploring Michigan's Lakeshore"
    }
+  ],
+  "spots": [
+   [
+    "Cranes Pie Pantry",
+    "https://www.cranespiepantry.com/"
+   ],
+   [
+    "Oval Beach",
+    "https://saugatuck.com/"
+   ],
+   [
+    "Express yourself Art Barn",
+    "https://expressyourselfartbarn.com/"
+   ],
+   [
+    "Veldneer's",
+    "http://veldheer.com/"
+   ],
+   [
+    "Windmill Island Gardens",
+    "https://www.cityofholland.com/471/Windmill-Island-Gardens"
+   ],
+   [
+    "Holland State Park",
+    "https://www.michigandnr.com/parksandtrails/Details.aspx?id=458&type=SPRK"
+   ],
+   [
+    "Nelis' Dutch Village",
+    "https://www.dutchvillage.com/"
+   ],
+   [
+    "Tunnel Park",
+    "https://www.miottawa.org/Parks/tunnel.htm"
+   ]
   ]
  },
  {
@@ -2045,6 +4073,32 @@ window.PLACES = [
     "id": "rDx9jnOFPuw",
     "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour"
    }
+  ],
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Canal Park",
+    "https://canalpark.com/"
+   ],
+   [
+    "Betty's Pies",
+    "https://www.bettyspies.com/"
+   ],
+   [
+    "Split Rock Lighthouse",
+    "https://www.mnhs.org/splitrock"
+   ],
+   [
+    "Gooseberry Falls State Park",
+    "https://www.dnr.state.mn.us/state_parks/park.html?id=spk00172#homepage"
+   ],
+   [
+    "Sven and Ole's",
+    "https://www.svenandoles.com/"
+   ]
   ]
  },
  {
@@ -2066,6 +4120,32 @@ window.PLACES = [
     "id": "I-r3HwjZN3I",
     "title": "Exploring Forts & Falls | Grand Marais to Thunder Bay | Lake Superior Circle Tour day 2 | Kakabeka"
    }
+  ],
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Worlds Best Donuts",
+    "https://www.worldsbestdonutsmn.com/"
+   ],
+   [
+    "Grand Portage National Monument",
+    "https://www.nps.gov/grpo/index.htm"
+   ],
+   [
+    "Grand Portage State Park",
+    "https://www.dnr.state.mn.us/state_parks/park.html?id=spk00173#homepage"
+   ],
+   [
+    "Fort Williams",
+    "https://fwhp.ca/"
+   ],
+   [
+    "Kakabeka Falls Provincial Park",
+    "https://www.ontarioparks.com/park/kakabekafalls"
+   ]
   ]
  },
  {
@@ -2091,7 +4171,61 @@ window.PLACES = [
     "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour"
    }
   ],
-  "site": "https://www.ontarioparks.ca/park/kakabekafalls"
+  "site": "https://www.ontarioparks.ca/park/kakabekafalls",
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Worlds Best Donuts",
+    "https://www.worldsbestdonutsmn.com/"
+   ],
+   [
+    "Grand Portage National Monument",
+    "https://www.nps.gov/grpo/index.htm"
+   ],
+   [
+    "Grand Portage State Park",
+    "https://www.dnr.state.mn.us/state_parks/park.html?id=spk00173#homepage"
+   ],
+   [
+    "Fort Williams",
+    "https://fwhp.ca/"
+   ],
+   [
+    "Kakabeka Falls Provincial Park",
+    "https://www.ontarioparks.com/park/kakabekafalls"
+   ],
+   [
+    "Terry Fox Memorial",
+    "https://www.visitthunderbay.com/en/about-us/visitor-centres.aspx?_mid_=466"
+   ],
+   [
+    "Diamond willow Amethyst mine",
+    "https://diamondwillowamethyst.com/"
+   ],
+   [
+    "Oimet Canyon Provincial Park",
+    "https://www.ontarioparks.com/park/ouimetcanyon"
+   ],
+   [
+    "Rainbow Falls Provincial Park",
+    "https://www.ontarioparks.com/park/rainbowfalls"
+   ],
+   [
+    "Aguasabon Falls & Gorge",
+    "http://www.terracebay.ca/visiting/attractions/aguasabonfalls/"
+   ],
+   [
+    "Red Chairs Canada",
+    "https://parks.canada.ca/voyage-travel/chaises-chairs"
+   ],
+   [
+    "Wawa Tourist information center",
+    "https://www.wawa.cc/en/things-to-do/experience-wawa.aspx"
+   ]
+  ]
  },
  {
   "name": "Wawa",
@@ -2116,6 +4250,56 @@ window.PLACES = [
     "id": "X1FX5Jv8qEk",
     "title": "Discovering Lake Superiors treasures: Lake Superior Circle Tour - Wawa to Grand Marais"
    }
+  ],
+  "spots": [
+   [
+    "Lake Superior Circle Tour",
+    "https://lakesuperiorcircletour.info/"
+   ],
+   [
+    "Terry Fox Memorial",
+    "https://www.visitthunderbay.com/en/about-us/visitor-centres.aspx?_mid_=466"
+   ],
+   [
+    "Diamond willow Amethyst mine",
+    "https://diamondwillowamethyst.com/"
+   ],
+   [
+    "Oimet Canyon Provincial Park",
+    "https://www.ontarioparks.com/park/ouimetcanyon"
+   ],
+   [
+    "Rainbow Falls Provincial Park",
+    "https://www.ontarioparks.com/park/rainbowfalls"
+   ],
+   [
+    "Aguasabon Falls & Gorge",
+    "http://www.terracebay.ca/visiting/attractions/aguasabonfalls/"
+   ],
+   [
+    "Red Chairs Canada",
+    "https://parks.canada.ca/voyage-travel/chaises-chairs"
+   ],
+   [
+    "Wawa Tourist information center",
+    "https://www.wawa.cc/en/things-to-do/experience-wawa.aspx"
+   ],
+   [
+    "Agawa Rock Pictographs",
+    "https://www.algomacountry.com/agawa-rock-pictographs/"
+   ],
+   [
+    "Soo Locks Visitor center",
+    "https://www.lre.usace.army.mil/Missions/Recreation/Soo-Locks-Visitor-Center/"
+   ],
+   [
+    "Museum Ship Valley Camp",
+    "https://www.saulthistoricsites.com/museum-ship-valley-camp/"
+   ],
+   [
+    "Tahquamenon Falls State Park",
+    "https://www2.dnr.state.mi.us/parksandtrails/Details.aspx?id=428&type=SPRK"
+   ]
   ]
  },
  {
@@ -2161,7 +4345,69 @@ window.PLACES = [
     "short": true
    }
   ],
-  "site": "https://www.mallofamerica.com"
+  "site": "https://www.mallofamerica.com",
+  "spots": [
+   [
+    "Visitlakeville",
+    "https://visitlakeville.org/explore/hot-deals/dining/mall-of-america-coupon-book/"
+   ],
+   [
+    "The lego store",
+    "https://shop.mallofamerica.com/store/lego"
+   ],
+   [
+    "nicelodeonuniverse",
+    "https://nickelodeonuniverse.com/home/"
+   ],
+   [
+    "Visitsealife",
+    "https://www.visitsealife.com/minnesota/tickets-passes/"
+   ],
+   [
+    "Amazing mirror maze",
+    "https://www.mallofamerica.com/directory/amzing-mirror-maze"
+   ],
+   [
+    "M&M store",
+    "https://www.mms.com/en-us/explore/mms-stores/mall-of-america"
+   ],
+   [
+    "Crayola Experience",
+    "https://crayolaexperiencemn.com/"
+   ],
+   [
+    "Duck Donuts",
+    "https://www.duckdonuts.com/bloomington/"
+   ],
+   [
+    "Wafels and Dinges",
+    "https://wafels.com/"
+   ],
+   [
+    "Bubba Gump Shrimp",
+    "https://www.bubbagump.com/location/bubba-gump-mall-of-america-mn/"
+   ],
+   [
+    "Pepper Palace",
+    "https://pepperpalace.com/"
+   ],
+   [
+    "Doc Popcorn",
+    "https://docpopcorn.com/"
+   ],
+   [
+    "Locations",
+    "https://locations.jamba.com/mn/bloomington/317-east-broadway"
+   ],
+   [
+    "Wetzel's Pretzel's",
+    "https://www.wetzels.com/home"
+   ],
+   [
+    "Canva",
+    "https://www.canva.com/design/DAG8vBHiIU8/0YCpVoD9mIadQ-NnQYhh6Q/view"
+   ]
+  ]
  },
  {
   "name": "Jim's Apple Farm candy store",
@@ -2197,12 +4443,38 @@ window.PLACES = [
    "food",
    "history"
   ],
-  "blurb": "Winter activities, what to see and eat.",
+  "blurb": "Winter activities, what to see and eat, and the World Snow Sculpting Championship.",
   "videos": [
    {
     "id": "Urklvrf0RE0",
     "title": "Best Winter Activities in Stillwater, MN - What to do, see & eat"
+   },
+   {
+    "id": "NgYGIkU-8wY",
+    "title": "World Snow Sculpting Championship 2024 - RESULTS"
    }
+  ],
+  "spots": [
+   [
+    "candyland",
+    "https://candylandstore.com/"
+   ],
+   [
+    "Smith and trade mercantile",
+    "https://smithandtrade.com/"
+   ],
+   [
+    "Worldsnowsculptingstillwatermn",
+    "https://www.worldsnowsculptingstillwatermn.com/"
+   ],
+   [
+    "Leo's grill and Malt shop",
+    "https://www.leosgrill.com/"
+   ],
+   [
+    "Discover Stillwater",
+    "https://www.discoverstillwater.com/"
+   ]
   ]
  },
  {
@@ -2224,6 +4496,24 @@ window.PLACES = [
     "id": "Si0fG1o6Uh4",
     "title": "Best Things to Do in Mankato MN | Day Trip Guide"
    }
+  ],
+  "spots": [
+   [
+    "Minneopa State Park",
+    "https://www.dnr.state.mn.us/state_parks/minneopa/bison.html"
+   ],
+   [
+    "Sibly Park",
+    "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation/community-parks/sibley-park"
+   ],
+   [
+    "River Front Park",
+    "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation/community-parks/riverfront-park"
+   ],
+   [
+    "Mom & Pop's",
+    "https://www.momandpopsicecream.com/"
+   ]
   ]
  },
  {
@@ -2245,6 +4535,28 @@ window.PLACES = [
     "id": "ZIsPndJQw-I",
     "title": "Taste of Germany in the Midwest | New Ulm Travel Guide"
    }
+  ],
+  "spots": [
+   [
+    "New Ulm Chamber of Commerce",
+    "https://www.newulm.com/"
+   ],
+   [
+    "Hermann the German",
+    "https://hermannmonument.com/"
+   ],
+   [
+    "Way of the Cross",
+    "https://www.newulm.com/things-to-do/attractions/way-of-the-cross/"
+   ],
+   [
+    "Schell's Brewery",
+    "https://www.schellsbrewery.com/event/bingo-at-the-bierhalle-6/"
+   ],
+   [
+    "Domeier's German Store",
+    "https://business.newulm.com/list/member/domeiers-german-store-994"
+   ]
   ]
  },
  {
@@ -2266,6 +4578,28 @@ window.PLACES = [
     "id": "EUoQbbTiEmo",
     "title": "Hidden Gems along Minnesota's Great River Road"
    }
+  ],
+  "spots": [
+   [
+    "Redwing Shoe Company",
+    "https://www.redwingshoes.com/"
+   ],
+   [
+    "Pottery Museum of Redwing",
+    "https://potterymuseumredwing.org/"
+   ],
+   [
+    "Slippery's",
+    "https://www.slipperys.com/"
+   ],
+   [
+    "Lark Toys",
+    "https://www.larktoys.com/hours/"
+   ],
+   [
+    "Pickwick Mill",
+    "https://pickwickmill.org/"
+   ]
   ]
  },
  {
@@ -2286,6 +4620,28 @@ window.PLACES = [
     "id": "WqWYwPr7yJ4",
     "title": "Exploring Iowa's most BEAUTIFUL small town - Decorah"
    }
+  ],
+  "spots": [
+   [
+    "Dunning's Spring",
+    "https://parks.decorahia.org/decorah-parks"
+   ],
+   [
+    "Fish Hatchery",
+    "https://decorahfishhatchery.org/"
+   ],
+   [
+    "Mabes Pizza",
+    "https://mabespizza.com/"
+   ],
+   [
+    "Vesterheim",
+    "https://vesterheim.org/"
+   ],
+   [
+    "Luther College",
+    "https://www.luther.edu/news/welcome-home-party-for-decorah-sea-scorpion"
+   ]
   ]
  },
  {
@@ -2307,6 +4663,28 @@ window.PLACES = [
     "id": "pxbeAblu4Dg",
     "title": "Explore Iowa's oldest city - Best things to do in Dubuque Iowa"
    }
+  ],
+  "spots": [
+   [
+    "Pikes Peak",
+    "https://www.iowadnr.gov/places-go/state-parks/all-parks/pikes-peak-state-park"
+   ],
+   [
+    "Fenelon Elevator",
+    "https://www.fenelonplaceelevator.com/"
+   ],
+   [
+    "National Mississippi River Museum",
+    "https://www.rivermuseum.org/"
+   ],
+   [
+    "Charlotte's Coffee house",
+    "https://www.charlottescoffeehouse.com/"
+   ],
+   [
+    "Mines of Spain",
+    "https://www.minesofspain.org/"
+   ]
   ]
  },
  {
@@ -2328,6 +4706,32 @@ window.PLACES = [
     "id": "TyClHqK7TLA",
     "title": "Beyond the Field of Dreams: 6 Surprising Things to Do in Dyersville, Iowa"
    }
+  ],
+  "spots": [
+   [
+    "Field of Dreams Movie site",
+    "https://www.fieldofdreamsmoviesite.com/"
+   ],
+   [
+    "Basilica of St Francis Xavier",
+    "https://xavierbasilica.com/"
+   ],
+   [
+    "National Farm Toy Museum",
+    "https://www.nationalfarmtoymuseum.com/"
+   ],
+   [
+    "Plaza Antique Mall",
+    "http://www.plaza-antique-mall.com/"
+   ],
+   [
+    "TOMY Outlet store",
+    "https://us.tomy.com/"
+   ],
+   [
+    "Textile Brewing Co.",
+    "https://textilebrews.com/"
+   ]
   ]
  },
  {
@@ -2349,6 +4753,12 @@ window.PLACES = [
     "id": "4mTVpFyZpFM",
     "title": "The Most Unique State Park in Iowa? Maquoketa Caves Will Blow Your Mind"
    }
+  ],
+  "spots": [
+   [
+    "Maquoketa Caves State Park",
+    "https://www.iowadnr.gov/places-go/state-parks/all-parks/maquoketa-caves-state-park"
+   ]
   ]
  },
  {
@@ -2370,6 +4780,28 @@ window.PLACES = [
     "id": "Kk7h9t6sDHY",
     "title": "Quad Cities What to Do, See and Eat"
    }
+  ],
+  "spots": [
+   [
+    "John Deere Pavilion",
+    "https://www.deere.com/en/connect-with-john-deere/visit-john-deere/pavilion/"
+   ],
+   [
+    "Java Java Cafe",
+    "https://javajavacafeqc.com/"
+   ],
+   [
+    "Mississippi Spoon Gallary",
+    "https://mississippispoongallery.com/"
+   ],
+   [
+    "Whiteys",
+    "https://www.whiteysicecream.com/"
+   ],
+   [
+    "Antique Archeology",
+    "https://antiquearchaeology.com/"
+   ]
   ]
  },
  {
@@ -2415,7 +4847,21 @@ window.PLACES = [
     "title": "Exploring the Amana Colonies, Iowa - What to do see and eat"
    }
   ],
-  "site": "https://amanacolonies.com"
+  "site": "https://amanacolonies.com",
+  "spots": [
+   [
+    "Hotel Millwright",
+    "https://hotelmillwright.com/"
+   ],
+   [
+    "Amana Colonies Bakery & Cafe",
+    "https://amanacoloniesbakeryandcafe.com/"
+   ],
+   [
+    "Chocolate Haus",
+    "https://chocolatehaus.com/"
+   ]
+  ]
  },
  {
   "name": "Antique Car Museum of Iowa",
@@ -2435,6 +4881,12 @@ window.PLACES = [
     "id": "8VfXgy35dak",
     "title": "The Antique Car Museum of Iowa - where the history of classic cars comes alive"
    }
+  ],
+  "spots": [
+   [
+    "Antique Car Museum of Iowa",
+    "https://antiquecarmuseumofiowa.org/"
+   ]
   ]
  },
  {
@@ -2456,6 +4908,32 @@ window.PLACES = [
     "id": "MOXw6o7twDM",
     "title": "Unique things to do in Des Moines Iowa"
    }
+  ],
+  "spots": [
+   [
+    "Capitol Tour",
+    "https://www.legis.iowa.gov/resources/tourCapitol"
+   ],
+   [
+    "Pappajohns Sculpture Park",
+    "https://desmoinesartcenter.org/visit/pappajohn-sculpture-park"
+   ],
+   [
+    "Zombie Burger + Drink Lab",
+    "https://www.zombieburgerdm.com/"
+   ],
+   [
+    "Robert D Ray Asian Gardens",
+    "https://dmbotanicalgarden.com/"
+   ],
+   [
+    "West End Architectural Salvage",
+    "https://www.westendsalvage.com/"
+   ],
+   [
+    "Cordova Observation Tower",
+    "https://www.mycountyparks.com/county/marion/Park/Cordova-Park.aspx"
+   ]
   ]
  },
  {
@@ -2477,6 +4955,44 @@ window.PLACES = [
     "id": "hMOc7z8xzvA",
     "title": "Pella: Discover Dutch Heritage in the Heartland - Exploring at Tulip Time"
    }
+  ],
+  "spots": [
+   [
+    "Maria's Tea Room",
+    "https://www.pellahistorical.org/mariastearoom"
+   ],
+   [
+    "Pella Opera House",
+    "https://pellaoperahouse.org/"
+   ],
+   [
+    "Jaarsma Bakery",
+    "https://www.jaarsmabakery.com/"
+   ],
+   [
+    "Dutch Fix",
+    "https://www.dutchfixpella.com/"
+   ],
+   [
+    "Pella Historical Society",
+    "https://www.pellahistorical.org/"
+   ],
+   [
+    "Van Veen Chocolates",
+    "https://www.vanveenchocolates.com/"
+   ],
+   [
+    "Ulrich Meat Market",
+    "https://www.ulrichsmeatmarket.com/buy-online/smoked-meats/ulrich-s-genuine-pella-bologna"
+   ],
+   [
+    "Vander Ploeg Bakery",
+    "https://www.pellabakery.com/"
+   ],
+   [
+    "Visit Pella",
+    "https://www.visitpella.com/"
+   ]
   ]
  },
  {
@@ -2508,6 +5024,108 @@ window.PLACES = [
     "id": "QZx85gW7ls0",
     "title": "Galena, Illinois Hidden Gems"
    }
+  ],
+  "spots": [
+   [
+    "Durty Gurt's",
+    "https://www.durtygurtsburgerjoynt.com/"
+   ],
+   [
+    "Elle & Beck's",
+    "https://elleandbecksgalena.com/"
+   ],
+   [
+    "Vinny Vanucchi's",
+    "https://www.vinnyvanucchis.com/default.aspx"
+   ],
+   [
+    "Fried Green Tomatoes",
+    "https://www.friedgreen.com/"
+   ],
+   [
+    "Root Beer Revelry",
+    "https://rootbeerrevelry.com/"
+   ],
+   [
+    "Galena Brewing Company",
+    "https://galenabrewery.com/"
+   ],
+   [
+    "Garlena Roasters",
+    "https://www.galenaroasters.com/"
+   ],
+   [
+    "Bread & Vine",
+    "https://breadandvinerestaurants.com/"
+   ],
+   [
+    "Hoof it",
+    "https://www.hoofit-galena.com/"
+   ],
+   [
+    "Great American Popcorn Company",
+    "https://www.greatpopcorn.com/"
+   ],
+   [
+    "Galena Canning Company",
+    "https://galenacanning.com/"
+   ],
+   [
+    "The DeSoto Hotel",
+    "https://desotohouse.com/"
+   ],
+   [
+    "Grant Home",
+    "https://www.granthome.org/"
+   ],
+   [
+    "Grant Park",
+    "https://www.cityofgalena.org/residents/parks-and-facilities/parks"
+   ],
+   [
+    "Galena River Trail",
+    "https://www.cityofgalena.org/residents/parks-and-facilities/parks/galena-river-trail"
+   ],
+   [
+    "Washburne House",
+    "https://dnrhistoric.illinois.gov/experience/sites/site.washburne-house.html"
+   ],
+   [
+    "River Bend Gallery",
+    "https://www.riverbendgalleries.com/"
+   ],
+   [
+    "Galena Center for the Arts",
+    "https://www.galenacenterforthearts.org/"
+   ],
+   [
+    "West Street Sculpture Park",
+    "http://www.weststreetsculpturepark.com/"
+   ],
+   [
+    "Chestnut Mountain Resort",
+    "https://www.chestnutmtn.com/"
+   ],
+   [
+    "Galena Spoon Co",
+    "https://galenaspoonco.com/"
+   ],
+   [
+    "Scent Workshop",
+    "https://scentworkshop.com/"
+   ],
+   [
+    "Galena Bakehouse",
+    "https://www.thegalenabakehouse.com/"
+   ],
+   [
+    "Hello Galena",
+    "https://www.hellogalena.org/"
+   ],
+   [
+    "Galena Trolley Tours",
+    "https://www.galenatrolleys.com/"
+   ]
   ]
  },
  {
@@ -2529,6 +5147,20 @@ window.PLACES = [
     "id": "5X-_vAuIWIM",
     "title": "Hidden Gems on the Great River Road in Northern Illinois - Fulton to Savannah"
    }
+  ],
+  "spots": [
+   [
+    "De Immigrant Windmill",
+    "https://cityoffulton.us/"
+   ],
+   [
+    "Heritage Canyon",
+    "https://www.greatriverroad-illinois.org/Heritage-Canyon"
+   ],
+   [
+    "Mississippi Palisades State Park",
+    "https://dnr.illinois.gov/parks/park.mississippipalisades.html"
+   ]
   ]
  },
  {
@@ -2554,6 +5186,32 @@ window.PLACES = [
     "id": "ZqM6iYyFoO8",
     "title": "Timeless Elegance: Exploring the Laurent house by Frank Lloyd Wright"
    }
+  ],
+  "spots": [
+   [
+    "Anderson Japanese Gardens",
+    "https://andersongardens.org/"
+   ],
+   [
+    "Frank Lloyd Wright - Laurent House",
+    "https://laurenthouse.com/"
+   ],
+   [
+    "Midway Village Museum",
+    "https://www.midwayvillage.com/"
+   ],
+   [
+    "Rock River Trail",
+    "https://rockrivertrail.com/bike-maps/"
+   ],
+   [
+    "Nicholas Conservatory & Gardens",
+    "https://nicholasconservatory.com/"
+   ],
+   [
+    "Rock Cut State Park",
+    "https://dnr.illinois.gov/parks/park.rockcut.html"
+   ]
   ]
  },
  {
@@ -2575,6 +5233,12 @@ window.PLACES = [
     "id": "V1GjA_Fv9RM",
     "title": "Inside The Most INCREDIBLE Car Museum You Never Knew Existed! - Historic Auto Attractions"
    }
+  ],
+  "spots": [
+   [
+    "Historic Auto Attractions",
+    "https://www.historicautoattractions.com/"
+   ]
   ]
  },
  {
@@ -2604,9 +5268,27 @@ window.PLACES = [
    {
     "id": "YL893c0cffI",
     "title": "Hollywood on Wheels: Exploring Iconic Movie & TV cars at the Volo Auto Museum"
+   },
+   {
+    "id": "MvbIjN7uNFk",
+    "title": "How much do Classic cars cost in 2026? (These Prices will SURPRISE you)"
+   },
+   {
+    "id": "JwPLRe4XFNA",
+    "title": "How Much Do Classic Cars Cost in 2025? Mind Blowing Prices!"
    }
   ],
-  "site": "https://www.volocars.com"
+  "site": "https://www.volocars.com",
+  "spots": [
+   [
+    "The Volo Auto Museum Attractions",
+    "https://www.volocars.com/attractions"
+   ],
+   [
+    "Volo Auto Sales",
+    "https://www.volocars.com/auto-sales"
+   ]
+  ]
  },
  {
   "name": "Starved Rock State Park",
@@ -2626,6 +5308,16 @@ window.PLACES = [
     "id": "sFioftb3QMA",
     "title": "Exploring Illinois top parks: Garden of the Gods and Starved Rock State Park"
    }
+  ],
+  "spots": [
+   [
+    "Starved Rock State Park",
+    "https://dnr.illinois.gov/parks/park.starvedrock.html"
+   ],
+   [
+    "Garden of the Gods Recreation area",
+    "https://www.fs.usda.gov/recarea/shawnee/recreation/hiking/recarea/?recid=10685&actid=51"
+   ]
   ]
  },
  {
@@ -2650,6 +5342,28 @@ window.PLACES = [
     "id": "8iQXtose3F4",
     "title": "Notre Dame Campus Tour and Traditions"
    }
+  ],
+  "spots": [
+   [
+    "National Studebaker Museum",
+    "https://www.studebakermuseum.org/"
+   ],
+   [
+    "To find out what events are going on on game day",
+    "https://experiencesandevents.nd.edu/gameday/"
+   ],
+   [
+    "Schedule a tour",
+    "https://www.nd.edu/visit/take-a-tour/"
+   ],
+   [
+    "Basilica",
+    "https://basilica.nd.edu/"
+   ],
+   [
+    "Snite Art Museum",
+    "https://sniteartmuseum.nd.edu/"
+   ]
   ]
  },
  {
@@ -2670,6 +5384,28 @@ window.PLACES = [
     "id": "91zOgf7Vrv4",
     "title": "Before Mount Rushmore Stop HERE - Sioux Falls"
    }
+  ],
+  "spots": [
+   [
+    "Falls Park",
+    "https://www.travelsouthdakota.com/city/sioux-falls"
+   ],
+   [
+    "La Luna Cafe",
+    "https://lalunacafesf.com/"
+   ],
+   [
+    "CH Patisserie",
+    "https://www.chpatisserie.com/"
+   ],
+   [
+    "Old Courthouse Museum",
+    "https://www.siouxlandmuseums.com/"
+   ],
+   [
+    "Cathedral of St. Joseph",
+    "https://www.stjosephcathedral.net/"
+   ]
   ]
  },
  {
@@ -2691,6 +5427,16 @@ window.PLACES = [
     "id": "bc0MfcbLeQM",
     "title": "Is Wall Drug worth the Hype? We followed the signs for 300 miles to find out"
    }
+  ],
+  "spots": [
+   [
+    "Wall Drug",
+    "https://www.walldrug.com/"
+   ],
+   [
+    "World's largest Jackalope",
+    "https://www.dahlschainsawart.com/"
+   ]
   ]
  },
  {
@@ -2710,6 +5456,20 @@ window.PLACES = [
     "id": "rPyikoQiies",
     "title": "Badlands National Park: Watch this BEFORE you go (One day itinerary)"
    }
+  ],
+  "spots": [
+   [
+    "Badlands National Park",
+    "https://www.nps.gov/badl/index.htm"
+   ],
+   [
+    "The Ranch Store",
+    "https://badlandsranchstore.com/about%20us.htm"
+   ],
+   [
+    "Minuteman Missile National Historic Site",
+    "https://www.nps.gov/mimi/index.htm"
+   ]
   ]
  },
  {
@@ -2731,6 +5491,28 @@ window.PLACES = [
     "id": "RdVbzJmq5Es",
     "title": "More than just Mount Rushmore - The real Rapid City"
    }
+  ],
+  "spots": [
+   [
+    "Dinosaur Park",
+    "https://www.rcgov.org/departments/parks-recreation/parks-recreation-department-78.html"
+   ],
+   [
+    "Hotel Alex Johnson",
+    "https://www.alexjohnson.com/"
+   ],
+   [
+    "Landstrom's & Mt. Rushmore Black Hills Gold Outlet",
+    "https://www.blackhillsgold.com/"
+   ],
+   [
+    "Alternative Fuel Coffee house",
+    "https://www.alternativefuelcoffeehouse.com/"
+   ],
+   [
+    "Who's Hobby house",
+    "https://www.whoshobby.com/"
+   ]
   ]
  },
  {
@@ -2751,6 +5533,12 @@ window.PLACES = [
     "id": "9OMGOJWrZXU",
     "title": "Mount Rushmore Ultimate Guide 2026: What you NEED to know before you go"
    }
+  ],
+  "spots": [
+   [
+    "World's largest BigFoot",
+    "https://www.dahlschainsawart.com/"
+   ]
   ]
  },
  {
@@ -2769,7 +5557,25 @@ window.PLACES = [
    {
     "id": "M3OLbWQHHt8",
     "title": "7 things you Can't Miss in Custer State Park: South Dakota Travel Guide"
+   },
+   {
+    "id": "6fvvx_AUoUs",
+    "title": "This was WAY more Wild than we Expected!"
    }
+  ],
+  "spots": [
+   [
+    "Custer State Park",
+    "https://gfp.sd.gov/parks/detail/custer-state-park/"
+   ],
+   [
+    "Custer Wolf",
+    "https://www.custerwolf.com/"
+   ],
+   [
+    "Custer State Park Jeep tour",
+    "https://www.custerresorts.com/activities/activities-experiences/buffalo-safari-jeep-tour"
+   ]
   ]
  },
  {
@@ -2789,6 +5595,12 @@ window.PLACES = [
     "id": "5WGsADjIaWw",
     "title": "The Best of Wind Cave National Park: The Full Tour Experience"
    }
+  ],
+  "spots": [
+   [
+    "Wind Cave National Park",
+    "https://www.nps.gov/wica/index.htm"
+   ]
   ]
  },
  {
@@ -2809,6 +5621,16 @@ window.PLACES = [
     "id": "dgHCGncb4lk",
     "title": "Hot Springs SD: The Best road trip stop you've NEVER heard of"
    }
+  ],
+  "spots": [
+   [
+    "The Mammoth Site",
+    "https://mammothsite.org/"
+   ],
+   [
+    "Moccasin Springs",
+    "https://www.moccasinsprings.com/"
+   ]
   ]
  },
  {
@@ -2849,6 +5671,16 @@ window.PLACES = [
     "id": "s4ACaUJTaj8",
     "title": "A tour of Cumberland Falls State park in Kentucky, Eagles Falls, and the birthplace of KFC | Vlog"
    }
+  ],
+  "spots": [
+   [
+    "Cumberland Falls state resort park",
+    "https://parks.ky.gov/corbin/parks/resort/cumberland-falls-state-resort-park"
+   ],
+   [
+    "Birthplace of Kentucky Fried Chicken",
+    "http://www.sanderscafe.com/"
+   ]
   ]
  },
  {
@@ -2869,6 +5701,16 @@ window.PLACES = [
     "id": "QNxDhksnyCA",
     "title": "Ocoee, Tennessee: The Ultimate Adventure - Canoeing, Hiking & Waterfalls"
    }
+  ],
+  "spots": [
+   [
+    "Cherokee National Forest",
+    "https://www.fs.usda.gov/cherokee/"
+   ],
+   [
+    "Ocoee Scenic Byway",
+    "https://www.fs.usda.gov/recarea/cherokee/recarea/?recid=35094"
+   ]
   ]
  },
  {
@@ -2898,6 +5740,44 @@ window.PLACES = [
     "id": "ktXJqPcUnpI",
     "title": "Exploring Jacksonville's unique attractions."
    }
+  ],
+  "spots": [
+   [
+    "Jacksonville self guided mural tour",
+    "https://www.jacksonvillebeachmoms.com/jacksonville-murals/"
+   ],
+   [
+    "Sweet Petes",
+    "https://www.sweetpetescandy.com/"
+   ],
+   [
+    "First Watch",
+    "https://www.firstwatch.com/"
+   ],
+   [
+    "Treaty Oak",
+    "https://www.florida-backroads-travel.com/treaty-oak.html"
+   ],
+   [
+    "USS Orleck",
+    "https://www.jaxnavalmuseum.org"
+   ],
+   [
+    "Cummer Museum",
+    "https://www.cummermuseum.org/"
+   ],
+   [
+    "Memorial Park",
+    "https://memparkjax.org/"
+   ],
+   [
+    "Mixed fillings",
+    "https://www.mixedfillingspieshop.com/"
+   ],
+   [
+    "Beaches Museum",
+    "https://www.beachesmuseum.org/"
+   ]
   ]
  },
  {
@@ -2918,6 +5798,12 @@ window.PLACES = [
     "id": "F5RfJ_SgRHM",
     "title": "Ichetucknee Springs - North Florida's must see attraction"
    }
+  ],
+  "spots": [
+   [
+    "Ichetucknee Springs State Park",
+    "https://www.floridastateparks.org/parks-and-trails/ichetucknee-springs-state-park"
+   ]
   ]
  },
  {
@@ -2937,6 +5823,32 @@ window.PLACES = [
     "id": "QblXI4oMGaI",
     "title": "Tips for enjoying St Augustine Nights of Lights"
    }
+  ],
+  "spots": [
+   [
+    "St Augustine Nights of Lights",
+    "https://www.floridashistoriccoast.com/nights-lights/"
+   ],
+   [
+    "St Augustine Light house",
+    "https://www.staugustinelighthouse.org/"
+   ],
+   [
+    "Castillo de San Marcos National Monument",
+    "https://www.nps.gov/casa/index.htm"
+   ],
+   [
+    "Schooner Freedom Charters",
+    "https://www.schoonerfreedom.com/"
+   ],
+   [
+    "Mojo's BBQ",
+    "https://www.mojobbq.com/"
+   ],
+   [
+    "Bar Harbor Cheesecake Company",
+    "https://barharborcheesecakecompany.com/"
+   ]
   ]
  },
  {
@@ -2957,74 +5869,495 @@ window.PLACES = [
     "id": "PlC6tWaHSH4",
     "title": "Island Hopping the Golden Isles of Georgia - Jekyll and St. Simon Islands Travel Vlog"
    }
+  ],
+  "spots": [
+   [
+    "Best link to everything",
+    "https://www.goldenisles.com/"
+   ],
+   [
+    "St. Simon Lighthouse",
+    "https://www.coastalgeorgiahistory.org/visit/st-simons-lighthouse-museum/"
+   ],
+   [
+    "Tree Spirit hunting",
+    "https://www.goldenisles.com/discover/golden-isles/tree-spirits-of-st-simons-island/"
+   ],
+   [
+    "Christ Church",
+    "https://ccfssi.org/"
+   ],
+   [
+    "Fort Frederica",
+    "https://www.nationalparks.org/connect/explore-parks/fort-frederica-national-monument"
+   ],
+   [
+    "Jekyll island",
+    "https://www.jekyllisland.com/"
+   ]
   ]
+ },
+ {
+  "name": "Montello and the Historic Dodge House",
+  "town": "Montello",
+  "state": "Wisconsin",
+  "lat": 43.7914,
+  "lng": -89.3198,
+  "kind": "episode",
+  "hours": 4,
+  "tags": [
+   "smalltown",
+   "history",
+   "shopping",
+   "food",
+   "outdoors"
+  ],
+  "blurb": "Stay in an 1893 house, watch a private movie in the historic theater, then find candy, antiques and the granite quarry falls.",
+  "videos": [
+   {
+    "id": "mGnPe0uZHZU",
+    "title": "The Wisconsin Small Town you've Never heard of (But should!)"
+   },
+   {
+    "id": "ycfvqthgwU4",
+    "title": "What if your Date Night took you back 130 years?"
+   }
+  ],
+  "site": "https://historicdodgehouse.com/",
+  "spots": [
+   [
+    "Montello Theater",
+    "https://www.montellotheater.com/"
+   ],
+   [
+    "Lil'Buddy's Popcorn",
+    "https://www.lilbuddyspopcorn.com/"
+   ],
+   [
+    "HH Creations Bakery & More",
+    "https://bakesy.shop/b/hh-creations-bakery-more-llc"
+   ],
+   [
+    "John Muir County Park",
+    "https://dnr.wisconsin.gov/topic/statenaturalareas/MuirPark"
+   ],
+   [
+    "Divine Antiques and Collectables",
+    "https://divineantiquesandcollectibles.com/"
+   ],
+   [
+    "The Montello Candy store",
+    "https://montellocandystore.com/"
+   ]
+  ]
+ },
+ {
+  "name": "Corn Palace and I-90 stops",
+  "town": "Mitchell",
+  "state": "South Dakota",
+  "lat": 43.7094,
+  "lng": -98.0298,
+  "kind": "episode",
+  "hours": 3,
+  "tags": [
+   "quirky",
+   "history",
+   "free",
+   "art"
+  ],
+  "blurb": "The Corn Palace, the Dignity statue and Al's Oasis: the stops most people drive right past.",
+  "videos": [
+   {
+    "id": "T6BrAA1VUrk",
+    "title": "Don't make this MISTAKE on your South Dakota Road Trip"
+   }
+  ],
+  "site": "https://cornpalace.com/",
+  "spots": [
+   [
+    "Dignity of Earth and Sky",
+    "https://www.lampherestudio.com/dignity"
+   ],
+   [
+    "Al's Oasis",
+    "https://alsoasissd.com/"
+   ]
+  ]
+ },
+ {
+  "name": "Winona and the Alexander Mansion",
+  "town": "Winona",
+  "state": "Minnesota",
+  "lat": 44.0554,
+  "lng": -91.6664,
+  "kind": "episode",
+  "hours": 4,
+  "tags": [
+   "history",
+   "smalltown"
+  ],
+  "blurb": "An Amtrak Borealis train trip to a hidden-gem bed and breakfast.",
+  "videos": [
+   {
+    "id": "AADWIQX7_O0",
+    "title": "Come along on a UNIQUE Train adventure in the Midwest (Hidden Gem B&B)"
+   }
+  ],
+  "site": "https://www.alexandermansionbb.com/",
+  "spots": [
+   [
+    "Amtrack",
+    "https://www.amtrak.com/home"
+   ]
+  ]
+ },
+ {
+  "name": "Country Christmas",
+  "town": "Pewaukee",
+  "state": "Wisconsin",
+  "lat": 43.0542,
+  "lng": -88.2169,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "family"
+  ],
+  "blurb": "Wisconsin's longest-running drive-through Christmas light display.",
+  "videos": [
+   {
+    "id": "Qfrg4MtZyTk",
+    "title": "Inside Wisconsin's 30-Year Christmas Light Tradition"
+   },
+   {
+    "id": "E6T4JN23__M",
+    "title": "Wisconsin's largest drive-thru Christmas light display - Country Christmas"
+   }
+  ],
+  "site": "https://www.thecountrychristmas.com/"
+ },
+ {
+  "name": "LARK Toys",
+  "town": "Kellogg",
+  "state": "Minnesota",
+  "lat": 44.3086,
+  "lng": -91.9957,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "quirky",
+   "shopping",
+   "family",
+   "food"
+  ],
+  "blurb": "A hand-carved carousel, vintage toys, candy and fudge.",
+  "videos": [
+   {
+    "id": "cycWRgRq4HU",
+    "title": "Inside one of the most unique toy stores in America"
+   }
+  ],
+  "site": "https://www.larktoys.com/"
+ },
+ {
+  "name": "Annunciation Greek Orthodox Church",
+  "town": "Wauwatosa",
+  "state": "Wisconsin",
+  "lat": 43.0495,
+  "lng": -88.0076,
+  "kind": "episode",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "art"
+  ],
+  "blurb": "One of Frank Lloyd Wright's most unusual buildings.",
+  "videos": [
+   {
+    "id": "raw2FBAE2Wc",
+    "title": "Frank Lloyd Wright created the most Beautiful Church You Never Knew Existed"
+   }
+  ],
+  "site": "https://www.annunciationwi.org/"
+ },
+ {
+  "name": "Top of the Lake Snowmobile Museum",
+  "town": "Naubinway",
+  "state": "Michigan",
+  "lat": 46.0925,
+  "lng": -85.4476,
+  "kind": "episode",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "quirky",
+   "indoor"
+  ],
+  "blurb": "Rare and vintage snowmobiles with an expert guide.",
+  "videos": [
+   {
+    "id": "gDrf9wYcEF4",
+    "title": "Tour a collection of RARE and Vintage Snowmobiles with an Expert Guide"
+   }
+  ],
+  "site": "https://www.snowmobilemuseum.com/"
+ },
+ {
+  "name": "Paine Art Center and Gardens",
+  "town": "Oshkosh",
+  "state": "Wisconsin",
+  "lat": 44.0247,
+  "lng": -88.5426,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "art",
+   "history",
+   "indoor"
+  ],
+  "blurb": "Nutcracker in the Castle, a holiday storybook inside a historic mansion.",
+  "videos": [
+   {
+    "id": "bYsyV3cwv84",
+    "title": "Step Inside a Holiday Storybook: Nutcracker in the Castle Tour"
+   }
+  ],
+  "site": "https://www.thepaine.org/"
+ },
+ {
+  "name": "Warbirds and Classics over the Midwest",
+  "town": "Fond du Lac",
+  "state": "Wisconsin",
+  "lat": 43.773,
+  "lng": -88.4471,
+  "kind": "episode",
+  "hours": 3,
+  "tags": [
+   "quirky",
+   "family",
+   "outdoors"
+  ],
+  "blurb": "Giant-scale radio-controlled warbirds in the air.",
+  "videos": [
+   {
+    "id": "MiqRmm3piME",
+    "title": "Giant RC Warbirds in action: Midwest's Ultimate Model Airplane event"
+   }
+  ],
+  "site": "https://midwestwarbirds.com/"
+ },
+ {
+  "name": "St. Ignace and the eastern U.P.",
+  "town": "St. Ignace",
+  "state": "Michigan",
+  "lat": 45.8756,
+  "lng": -84.7323,
+  "kind": "episode",
+  "hours": 6,
+  "tags": [
+   "outdoors",
+   "quirky",
+   "smalltown"
+  ],
+  "blurb": "Castle Rock, a troll statue, Palms Book State Park and the Fayette ghost town.",
+  "videos": [
+   {
+    "id": "DmbWxT9b1XA",
+    "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures"
+   }
+  ],
+  "site": "https://www.castlerockmi.com/",
+  "spots": [
+   [
+    "Top of the Lake Snow mobile Museum",
+    "https://www.snowmobilemuseum.com/"
+   ],
+   [
+    "Northland Outfitters",
+    "https://www.northlandoutfittersup.com/benny-the-beardfisher-troll"
+   ],
+   [
+    "Palm Book State Park",
+    "https://www.michigandnr.com/parksandtrails/Details.aspx?id=425&type=SPRK"
+   ],
+   [
+    "Fayette State Park",
+    "https://www2.dnr.state.mi.us/parksandtrails/details.aspx?id=417&type=SPRK"
+   ]
+  ]
+ },
+ {
+  "name": "Waukesha toy swap meet",
+  "town": "Waukesha",
+  "state": "Wisconsin",
+  "lat": 43.0108,
+  "lng": -88.2292,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "quirky",
+   "shopping",
+   "indoor"
+  ],
+  "blurb": "Vintage Hot Wheels and rare finds at a collectors' swap meet.",
+  "videos": [
+   {
+    "id": "IXNgYXooJ_Y",
+    "title": "Rare Finds at Toy Swap Meet: Explore the Value of Vintage Hot Wheels!"
+   }
+  ]
+ },
+ {
+  "name": "Sam's Christmas Village",
+  "town": "Somerset",
+  "state": "Wisconsin",
+  "lat": 45.1244,
+  "lng": -92.6735,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "family",
+   "outdoors"
+  ],
+  "blurb": "A big Christmas light display out in the woods, and more.",
+  "videos": [
+   {
+    "id": "a88MwRNmlZI",
+    "title": "Wisconsin's largest Christmas Light Display | Sams Christmas Village | Full walk through in 4K"
+   }
+  ],
+  "site": "https://samschristmasvillage.com/"
+ },
+ {
+  "name": "Timberland Hills Orchard",
+  "town": "Frederic",
+  "state": "Wisconsin",
+  "lat": 45.6591,
+  "lng": -92.4671,
+  "kind": "episode",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "food",
+   "family"
+  ],
+  "blurb": "Apple picking, cider making and fall fun.",
+  "videos": [
+   {
+    "id": "MhejYFWwpP8",
+    "title": "Hand Picked Happiness: A day of Apple Picking, Cider Making, and Laughter in Wisconsin!"
+   }
+  ],
+  "site": "https://www.timberlandhillsorchard.com/"
+ },
+ {
+  "name": "Tichigan Lions car show",
+  "town": "Big Bend",
+  "state": "Wisconsin",
+  "lat": 42.8864,
+  "lng": -88.2088,
+  "kind": "episode",
+  "hours": 3,
+  "tags": [
+   "quirky",
+   "family",
+   "outdoors"
+  ],
+  "blurb": "Wisconsin's largest one-day car show.",
+  "videos": [
+   {
+    "id": "nKNerSA32Z0",
+    "title": "Wisconsin's Largest 1 day car show!!! Classic cars, Hot Rods, Muscle Cars, Trucks and more!"
+   }
+  ],
+  "site": "https://www.lionscharitycarshow.com/",
+  "spots": [
+   [
+    "Tichigan Lions Club",
+    "https://www.tichiganlakelions.com/"
+   ]
+  ]
+ },
+ {
+  "name": "All-Ford car show",
+  "town": "Brookfield",
+  "state": "Wisconsin",
+  "lat": 43.0609,
+  "lng": -88.1261,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "quirky",
+   "outdoors"
+  ],
+  "blurb": "Thunderbirds, Mustangs and Model As from every decade.",
+  "videos": [
+   {
+    "id": "gwd2nxhz5HI",
+    "title": "The Ultimate Ford car show experience: Thunderbirds, Mustangs and More!"
+   }
+  ]
+ },
+ {
+  "name": "Toy Train Barn",
+  "town": "Argyle",
+  "state": "Wisconsin",
+  "lat": 42.7011,
+  "lng": -89.8671,
+  "kind": "episode",
+  "hours": 2,
+  "tags": [
+   "quirky",
+   "family",
+   "indoor"
+  ],
+  "blurb": "Huge model railroad layouts with clever animations.",
+  "videos": [
+   {
+    "id": "FIGepWpTIFs",
+    "title": "Wisconsin's most unique model railroad museum"
+   }
+  ]
+ },
+ {
+  "name": "Columbus Antique Mall",
+  "town": "Columbus",
+  "state": "Wisconsin",
+  "lat": 43.338,
+  "lng": -89.0154,
+  "kind": "episode",
+  "hours": 4,
+  "tags": [
+   "shopping",
+   "indoor",
+   "history"
+  ],
+  "blurb": "Wisconsin's largest antique mall: three floors that take all day.",
+  "videos": [
+   {
+    "id": "NXGCMNgwcIM",
+    "title": "The ENORMOUS Antique Mall that take an ENTIRE day to Explore"
+   }
+  ],
+  "site": "https://columbusantiquemall.wixsite.com/columbusantiquemall"
  }
 ];
 // Videos not tied to one spot (road trips, round-ups, events whose location is not in the title).
 window.MORE_VIDEOS = [
  {
-  "id": "gm4hmmvCVpM",
-  "title": "Wisconsin's Best kept secret: A Vegas-style Christmas Show!"
- },
- {
-  "id": "mAXLY5EfB9o",
-  "title": "Exploring a Massive Train show and meeting an Impractical Joker!"
- },
- {
-  "id": "ycfvqthgwU4",
-  "title": "What if your Date Night took you back 130 years?"
- },
- {
-  "id": "mGnPe0uZHZU",
-  "title": "The Wisconsin Small Town you've Never heard of (But should!)"
- },
- {
   "id": "JC_dKyyPZDc",
   "title": "The Best Roadside Attractions in South Dakota"
- },
- {
-  "id": "6fvvx_AUoUs",
-  "title": "This was WAY more Wild than we Expected!"
  },
  {
   "id": "-hBEK6pmJ-w",
   "title": "The 7 most Beautiful places in Wisconsin you need to visit!"
  },
  {
-  "id": "8dAQJ6lWAsw",
-  "title": "This New Wisconsin Supper Club BLEW us Away!"
- },
- {
-  "id": "T6BrAA1VUrk",
-  "title": "Don't make this MISTAKE on your South Dakota Road Trip"
- },
- {
   "id": "mJn3puxaBIY",
   "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)"
  },
  {
-  "id": "AADWIQX7_O0",
-  "title": "Come along on a UNIQUE Train adventure in the Midwest (Hidden Gem B&B)"
- },
- {
   "id": "rKQgHXHLJWI",
   "title": "How Becoming Empty Nesters Turned Into a YouTube Channel"
- },
- {
-  "id": "MvbIjN7uNFk",
-  "title": "How much do Classic cars cost in 2026? (These Prices will SURPRISE you)"
- },
- {
-  "id": "JvokRv-PKuw",
-  "title": "The Model Train Museum in Wisconsin you HAVE to see!"
- },
- {
-  "id": "U0cxJGmqayI",
-  "title": "We found the most magical Christmas Town in Wisconsin"
- },
- {
-  "id": "Qfrg4MtZyTk",
-  "title": "Inside Wisconsin's 30-Year Christmas Light Tradition"
  },
  {
   "id": "mVP17R47VBA",
@@ -3035,10 +6368,6 @@ window.MORE_VIDEOS = [
   "title": "Exploring Hidden Treasures in a Small Town!"
  },
  {
-  "id": "cycWRgRq4HU",
-  "title": "Inside one of the most unique toy stores in America"
- },
- {
   "id": "3GucEPi7UbM",
   "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes"
  },
@@ -3047,40 +6376,8 @@ window.MORE_VIDEOS = [
   "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls"
  },
  {
-  "id": "raw2FBAE2Wc",
-  "title": "Frank Lloyd Wright created the most Beautiful Church You Never Knew Existed"
- },
- {
-  "id": "bXfMEv59nV4",
-  "title": "Full tour of one of the BEST Model railroad shows in the Midwest"
- },
- {
-  "id": "2yqqm7qgC3Q",
-  "title": "The store with the WEIRDEST Scavenger Hunt | American Science and Surplus"
- },
- {
-  "id": "JwPLRe4XFNA",
-  "title": "How Much Do Classic Cars Cost in 2025? Mind Blowing Prices!"
- },
- {
   "id": "HKvb-r-fvSQ",
   "title": "Best Hidden and Weird Attractions in Wisconsin"
- },
- {
-  "id": "gDrf9wYcEF4",
-  "title": "Tour a collection of RARE and Vintage Snowmobiles with an Expert Guide"
- },
- {
-  "id": "bYsyV3cwv84",
-  "title": "Step Inside a Holiday Storybook: Nutcracker in the Castle Tour"
- },
- {
-  "id": "MiqRmm3piME",
-  "title": "Giant RC Warbirds in action: Midwest's Ultimate Model Airplane event"
- },
- {
-  "id": "DmbWxT9b1XA",
-  "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures"
  },
  {
   "id": "jl5Kt3hd4KU",
@@ -3091,56 +6388,20 @@ window.MORE_VIDEOS = [
   "title": "Finding Parks Canada Red Chairs along Lake Superior"
  },
  {
-  "id": "Xhq6Trutra8",
-  "title": "Magical Balloon Art: Behind the scenes of The Balloon Adventure"
- },
- {
   "id": "d-uK4j8E1GY",
   "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour"
- },
- {
-  "id": "IXNgYXooJ_Y",
-  "title": "Rare Finds at Toy Swap Meet: Explore the Value of Vintage Hot Wheels!"
- },
- {
-  "id": "a88MwRNmlZI",
-  "title": "Wisconsin's largest Christmas Light Display | Sams Christmas Village | Full walk through in 4K"
  },
  {
   "id": "I3iS6AOK6p0",
   "title": "Buc-ee's vs Kwik Trip - A battle of the gas station giants is brewing in Wisconsin"
  },
  {
-  "id": "MhejYFWwpP8",
-  "title": "Hand Picked Happiness: A day of Apple Picking, Cider Making, and Laughter in Wisconsin!"
- },
- {
-  "id": "nKNerSA32Z0",
-  "title": "Wisconsin's Largest 1 day car show!!! Classic cars, Hot Rods, Muscle Cars, Trucks and more!"
- },
- {
   "id": "7g98ZPMaoXY",
   "title": "Roadside attractions around Lake Superior | A Photo Worthy Tour"
  },
  {
-  "id": "gwd2nxhz5HI",
-  "title": "The Ultimate Ford car show experience: Thunderbirds, Mustangs and More!"
- },
- {
   "id": "YqcWnLjZ7dA",
   "title": "New Series Announcement - Lake Superior Circle Tour"
- },
- {
-  "id": "E6T4JN23__M",
-  "title": "Wisconsin's largest drive-thru Christmas light display - Country Christmas"
- },
- {
-  "id": "FIGepWpTIFs",
-  "title": "Wisconsin's most unique model railroad museum"
- },
- {
-  "id": "NXGCMNgwcIM",
-  "title": "The ENORMOUS Antique Mall that take an ENTIRE day to Explore"
  },
  {
   "id": "YiU49FKhWkc",

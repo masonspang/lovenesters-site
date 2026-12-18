@@ -119,17 +119,56 @@
 
   // ---- list ----
   const plist = document.getElementById('plist');
-  function renderList() {
-    const vis = places.map((p, i) => [p, i]).filter(([p]) => visible(p));
-    document.getElementById('count').textContent = '(' + vis.length + ')';
-    if (!vis.length) { plist.innerHTML = '<p class="note">No places match all of those filters yet. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>'; return; }
-    plist.innerHTML = vis.map(([p, i]) => `
+  // grouped by state; Wisconsin is split into its busiest areas plus the rest
+  const AREAS = [
+    ['Wisconsin Dells area', 43.6, -89.78, 25],
+    ['Madison area', 43.07, -89.4, 30],
+    ['Milwaukee area', 43.04, -87.95, 35],
+  ];
+  const kmTo = (p, lat, lng) => {
+    const r = Math.PI / 180, x = (lng - p.lng) * r * Math.cos((lat + p.lat) / 2 * r), y = (lat - p.lat) * r;
+    return Math.hypot(x, y) * 6371;
+  };
+  const area = p => {
+    if (p.state !== 'Wisconsin') return null;
+    if (p.lat > 44.65 && p.lng > -87.75) return 'Door County';
+    const hit = AREAS.find(([, lat, lng, km]) => kmTo(p, lat, lng) <= km);
+    return hit ? hit[0] : 'Rest of Wisconsin';
+  };
+  const AREA_ORDER = ['Wisconsin Dells area', 'Madison area', 'Milwaukee area', 'Door County', 'Rest of Wisconsin'];
+  const openGroups = new Set();
+  const card = ([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">
         <b>${esc(p.name)}</b>
         <span>${esc(p.town)}, ${esc(p.state)}</span>
         <small>${p.videos.length} ${p.videos.length > 1 ? 'videos' : 'video'}</small>
-      </button>`).join('');
+      </button>`;
+  const group = (key, label, items, cls) => `
+    <details class="pgroup ${cls}" data-g="${esc(key)}"${openGroups.has(key) ? ' open' : ''}>
+      <summary>${esc(label)} <span>${items.length}</span></summary>
+      <div class="plist">${items.map(card).join('')}</div>
+    </details>`;
+  function renderList() {
+    const vis = places.map((p, i) => [p, i]).filter(([p]) => visible(p));
+    document.getElementById('count').textContent = '(' + vis.length + ')';
+    if (!vis.length) { plist.innerHTML = '<p class="note">No places match all of those filters yet. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>'; return; }
+    const byState = new Map();
+    for (const x of vis) { const st = x[0].state; if (!byState.has(st)) byState.set(st, []); byState.get(st).push(x); }
+    const states = [...byState.keys()].sort((a, b) => byState.get(b).length - byState.get(a).length || a.localeCompare(b));
+    plist.innerHTML = states.map(st => {
+      const items = byState.get(st);
+      if (st !== 'Wisconsin') return group(st, st, items, 'pstate');
+      const subs = AREA_ORDER.map(a => [a, items.filter(([p]) => area(p) === a)]).filter(([, l]) => l.length);
+      return `<details class="pgroup pstate" data-g="Wisconsin"${openGroups.has('Wisconsin') ? ' open' : ''}>
+        <summary>Wisconsin <span>${items.length}</span></summary>
+        ${subs.map(([a, l]) => group(a, a, l, 'parea')).join('')}
+      </details>`;
+    }).join('');
   }
+  plist.addEventListener('toggle', e => {
+    const d = e.target.closest && e.target.closest('details.pgroup');
+    if (d) d.open ? openGroups.add(d.dataset.g) : openGroups.delete(d.dataset.g);
+  }, true);
   plist.addEventListener('click', e => {
     if (e.target.closest('[data-reset]')) { for (const k in pick) pick[k] = 0; render(); return; }
     const c = e.target.closest('.pcard');

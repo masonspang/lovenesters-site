@@ -562,3 +562,10 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 }
 .vch{display:block;font-size:13px;color:var(--muted);font-weight:600}
 .gvids .vch{display:inline;margin-left:4px}
+.pgroups{display:grid;gap:10px;margin-top:8px}
+.pgroup{border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
+.pgroup>summary{cursor:pointer;padding:14px 18px;font-family:"Lilita One",sans-serif;font-size:22px;list-style-position:inside}
+.pgroup>summary span{font-family:"Nunito",sans-serif;font-size:15px;font-weight:800;color:var(--muted);margin-left:6px}
+.pgroup>.plist{padding:0 14px 14px}
+.pgroup .pgroup{margin:0 14px 10px;background:var(--bg,transparent)}
+.pgroup .pgroup>summary{font-size:18px;padding:12px 16px}

@@ -87,7 +87,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261218b">
+<link rel="stylesheet" href="../styles.css?v=20261218d">
 {extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -102,14 +102,14 @@ def page(title, desc, search, body, cur, extra_head=''):
 </nav>
 {body}
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261218b" data-root="../"></script>
+<script src="../site.js?v=20261218d" data-root="../"></script>
 <script>
 {{ // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');
   if (f && !/claude|claudeusercontent/.test(location.hostname)) f.addEventListener('click', ev => {{
     ev.preventDefault();
     const i = document.createElement('iframe');
-    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1';
+    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1' + (f.dataset.t ? '&start=' + f.dataset.t : '');
     i.title = f.getAttribute('aria-label'); i.allow = 'autoplay; encrypted-media; picture-in-picture'; i.allowFullscreen = true;
     f.parentNode.replaceChildren(i);
   }});
@@ -162,8 +162,10 @@ def main():
         if p.get('site'):
             ld['url'] = p['site']
         maps = 'https://www.google.com/maps/search/?api=1&query=' + re.sub(r'\s', '+', f"{p['name']}, {p['town']}, {p['state']}")
+        tq = lambda v: f'&amp;t={v["t"]}s' if v.get('t') else ''
+        ch = lambda v: (f' <small class="vch">starts at {v["t"] // 60}:{v["t"] % 60:02d}' + (f': {e(v["chapter"])}' if v.get('chapter') else '') + '</small>') if v.get('t') else ''
         vlist = '\n'.join(
-            f'<li><a href="https://www.youtube.com/{"shorts/" if v.get("short") else "watch?v="}{e(v["id"])}" target="_blank" rel="noopener">▶ {e(v["title"])}</a>'
+            f'<li><a href="https://www.youtube.com/{"shorts/" if v.get("short") else "watch?v="}{e(v["id"])}{tq(v)}" target="_blank" rel="noopener">▶ {e(v["title"])}</a>{ch(v)}'
             f' <button type="button" class="sharebtn" data-share="https://www.youtube.com/watch?v={e(v["id"])}" data-title="{e(v["title"])}">Share</button></li>' for v in vids)
         nearby = '\n'.join(
             f'<li><span>{fmt_hr(km(p, q) * 1.25 / 88)}</span><span class="nb"><a href="{e(q.get("slug") or "")}.html">{e(q["name"])}</a><small>{e(q["town"])}</small></span></li>'
@@ -182,7 +184,7 @@ def main():
   <div class="wrap ggrid">
     <article class="gmain">
       <div class="gplayer player">
-        <a class="facade" href="https://www.youtube.com/watch?v={e(first['id'])}" target="_blank" rel="noopener" data-id="{e(first['id'])}" aria-label="Play: {e(first['title'])}">
+        <a class="facade" href="https://www.youtube.com/watch?v={e(first['id'])}{tq(first)}" target="_blank" rel="noopener" data-id="{e(first['id'])}" data-t="{first.get('t') or ''}" aria-label="Play: {e(first['title'])}">
           <img src="https://i.ytimg.com/vi/{e(first['id'])}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
           <span class="play"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
           <span class="cap">{e(first['title'])}</span>

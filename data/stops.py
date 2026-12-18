@@ -1,0 +1,205 @@
+"""Places inside compilation videos (state parks tours, waterfall tours, road trips...).
+
+A video title only names one place, so these come from the chapter list and the "places we visited" links in each
+video's description (Google Takeout). build_places.py reads this file:
+  - a row with `at` set adds the video, starting at that chapter, to that existing place (and its guide);
+  - a row with `at` None makes its own pin. Rows with the same name in different videos share one pin.
+Row: (name, town, state, lat, lng, chapter start 'm:ss', at)
+Each video: (short description used in a new pin's blurb, planner tags, hours to spend at each new pin, rows)
+"""
+
+STOPS = {
+    '3GucEPi7UbM': ('Wisconsin state parks tour', 'outdoors free', 3, [
+        ('Interstate State Park', 'St. Croix Falls', 'Wisconsin', 45.398, -92.645, '1:20', None),
+        ('Governor Dodge State Park', 'Dodgeville', 'Wisconsin', 43.022, -90.118, '3:27', None),
+        ('Rib Mountain State Park', 'Wausau', 'Wisconsin', 44.921, -89.687, '5:38', None),
+        ('Copper Falls State Park', 'Mellen', 'Wisconsin', 46.37, -90.64, '8:07', 'Copper Falls and Ashland murals'),
+        ('Kohler-Andrae State Park', 'Sheboygan', 'Wisconsin', 43.668, -87.718, '10:35', None),
+        ('Willow River State Park', 'Hudson', 'Wisconsin', 45.018, -92.668, '13:15', None),
+        ('High Cliff State Park', 'Sherwood', 'Wisconsin', 44.166, -88.291, '16:08', None),
+        ('Peninsula State Park', 'Fish Creek', 'Wisconsin', 45.165, -87.215, '18:33', None),
+        ('Kettle Moraine State Forest, Southern Unit', 'Eagle', 'Wisconsin', 42.843, -88.44, '20:47', None),
+        ("Devil's Lake State Park", 'Baraboo', 'Wisconsin', 43.421, -89.731, '24:42', None),
+    ]),
+    'Z8n1m26Mc_Y': ("Door County state parks video", 'outdoors free', 3, [
+        ('Potawatomi State Park', 'Sturgeon Bay', 'Wisconsin', 44.86, -87.415, '1:01', None),
+        ('Peninsula State Park', 'Fish Creek', 'Wisconsin', 45.165, -87.215, '3:49', None),
+        ('Whitefish Dunes State Park', 'Sturgeon Bay', 'Wisconsin', 44.925, -87.187, '7:03', None),
+        ('Newport State Park', 'Ellison Bay', 'Wisconsin', 45.24, -86.995, '8:57', None),
+        ('Rock Island State Park', 'Washington Island', 'Wisconsin', 45.41, -86.83, '12:24', None),
+    ]),
+    '-hBEK6pmJ-w': ('7 most beautiful places in Wisconsin', 'outdoors free', 3, [
+        ('Cave Point County Park', 'Sturgeon Bay', 'Wisconsin', 44.932, -87.176, '0:49', None),
+        ("Devil's Lake State Park", 'Baraboo', 'Wisconsin', 43.421, -89.731, '3:24', None),
+        ('Dells of the Eau Claire', 'Aniwa', 'Wisconsin', 45.0, -89.34, '5:07', None),
+        ('Cave of the Mounds', 'Blue Mounds', 'Wisconsin', 43.016, -89.815, '7:06', 'Cave of the Mounds'),
+        ('Horicon Marsh', 'Horicon', 'Wisconsin', 43.45, -88.63, '9:48', 'Horicon Marsh'),
+        ("Witches Gulch", 'Wisconsin Dells', 'Wisconsin', 43.66, -89.79, '12:17', 'Wisconsin Dells'),
+        ('Copper Falls State Park', 'Mellen', 'Wisconsin', 46.37, -90.64, '13:44', 'Copper Falls and Ashland murals'),
+        ('Apostle Islands National Lakeshore', 'Bayfield', 'Wisconsin', 46.815, -90.82, '15:16', None),
+    ]),
+    'mVP17R47VBA': ('top 7 coolest places in Wisconsin', 'history free', 2, [
+        ('Yerkes Observatory', 'Williams Bay', 'Wisconsin', 0, 0, '0:56', 'Yerkes Observatory'),
+        ('Holy Hill', 'Hubertus', 'Wisconsin', 0, 0, '5:03', 'Holy Hill and Fox & Hounds'),
+        ('Basilica of St. Josaphat', 'Milwaukee', 'Wisconsin', 0, 0, '7:14', 'Milwaukee'),
+        ('Taliesin', 'Spring Green', 'Wisconsin', 0, 0, '9:18', 'Taliesin'),
+        ('Wisconsin State Capitol', 'Madison', 'Wisconsin', 0, 0, '13:36', 'Madison'),
+        ('Lambeau Field', 'Green Bay', 'Wisconsin', 0, 0, '17:11', 'Green Bay'),
+    ]),
+    'HKvb-r-fvSQ': ('weird Wisconsin attractions video', 'quirky', 2, [
+        ("Dr. Evermor's Forevertron", 'North Freedom', 'Wisconsin', 0, 0, '0:53', "Dr. Evermor's Forevertron"),
+        ('National Bobblehead Hall of Fame', 'Milwaukee', 'Wisconsin', 0, 0, '2:25', 'Milwaukee'),
+        ('FAST fiberglass mold graveyard', 'Sparta', 'Wisconsin', 0, 0, '3:19', 'Sparta and the Elroy-Sparta Trail'),
+        ('Jurustic Park', 'Marshfield', 'Wisconsin', 0, 0, '6:55', 'Jurustic Park'),
+        ('Epic Systems campus', 'Verona', 'Wisconsin', 0, 0, '9:44', 'Epic Systems campus'),
+        ('House on the Rock', 'Spring Green', 'Wisconsin', 0, 0, '12:28', 'House on the Rock'),
+    ]),
+    'd-uK4j8E1GY': ("Lake Superior waterfalls video", 'outdoors free', 1.5, [
+        ('Gooseberry Falls State Park', 'Two Harbors', 'Minnesota', 47.14, -91.47, '1:24', None),
+        ('Caribou Falls', 'Little Marais', 'Minnesota', 47.465, -91.03, '3:54', None),
+        ('Grand Portage State Park (High Falls)', 'Grand Portage', 'Minnesota', 48.0, -89.59, '6:08', None),
+        ('Kakabeka Falls', 'Thunder Bay', 'Ontario', 0, 0, '8:23', 'Kakabeka Falls and Thunder Bay'),
+        ('Rainbow Falls Provincial Park', 'Rossport', 'Ontario', 48.835, -87.39, '11:25', None),
+        ('Aguasabon Falls and Gorge', 'Terrace Bay', 'Ontario', 48.785, -87.105, '12:46', None),
+        ('Scenic High Falls', 'Wawa', 'Ontario', 0, 0, '14:49', 'Wawa'),
+        ('Tahquamenon Falls State Park', 'Paradise', 'Michigan', 46.575, -85.255, '15:20', None),
+        ('Sable Falls', 'Grand Marais', 'Michigan', 46.67, -85.99, '16:36', None),
+        ('Chapel Falls', 'Munising', 'Michigan', 0, 0, '17:52', 'Pictured Rocks'),
+        ('Eagle River and Jacob\'s Falls', 'Eagle River', 'Michigan', 0, 0, '18:43', 'Keweenaw Peninsula'),
+        ('Bonanza Falls and the Presque Isle River', 'Ontonagon', 'Michigan', 0, 0, '19:45', 'Porcupine Mountains'),
+        ('Black River National Scenic Byway', 'Ironwood', 'Michigan', 0, 0, '24:51', 'Ironwood and Copper Peak'),
+        ('Copper Falls State Park', 'Mellen', 'Wisconsin', 0, 0, '29:29', 'Copper Falls and Ashland murals'),
+    ]),
+    '7YQdI_xFFsA': ('Upper Michigan waterfall tour', 'outdoors free', 1.5, [
+        ('Superior Falls', 'Saxon', 'Wisconsin', 46.565, -90.414, '1:31', None),
+        ('Interstate, Powderhorn and Black River falls', 'Ironwood', 'Michigan', 0, 0, '3:11', 'Ironwood and Copper Peak'),
+        ('Bonanza Falls and the Presque Isle River', 'Ontonagon', 'Michigan', 0, 0, '12:48', 'Porcupine Mountains'),
+        ('Bond Falls', 'Paulding', 'Michigan', 46.41, -89.133, '13:52', None),
+        ('Agate Falls', 'Trout Creek', 'Michigan', 46.46, -89.08, '15:20', None),
+        ('Eagle River Falls', 'Eagle River', 'Michigan', 0, 0, '20:35', 'Keweenaw Peninsula'),
+        ('Dead River Falls', 'Marquette', 'Michigan', 0, 0, '20:54', 'Marquette'),
+        ('Scott Falls and Au Train Falls', 'Au Train', 'Michigan', 46.43, -86.84, '21:36', None),
+        ('Sable Falls', 'Grand Marais', 'Michigan', 46.67, -85.99, '22:07', None),
+        ('Chapel, Spray, Alger and Wagner Falls', 'Munising', 'Michigan', 0, 0, '23:24', 'Pictured Rocks'),
+        ('Tahquamenon Falls State Park', 'Paradise', 'Michigan', 46.575, -85.255, '26:42', None),
+    ]),
+    'mJn3puxaBIY': ('Lake Michigan lighthouse tour', 'outdoors free history', 1, [
+        ('St. Joseph North Pier Lights', 'St. Joseph', 'Michigan', 42.116, -86.49, '0:57', None),
+        ('South Haven South Pierhead Light', 'South Haven', 'Michigan', 42.402, -86.288, '1:30', None),
+        ('Holland Harbor Light', 'Holland', 'Michigan', 0, 0, '1:59', 'Holland and Saugatuck'),
+        ('Grand Haven and Muskegon lighthouses', 'Grand Haven', 'Michigan', 0, 0, '3:03', 'Grand Haven, Muskegon and Ludington'),
+        ('Little Sable Point Lighthouse', 'Mears', 'Michigan', 43.651, -86.539, '5:11', None),
+        ('Ludington and Big Sable Point lighthouses', 'Ludington', 'Michigan', 0, 0, '6:19', 'Grand Haven, Muskegon and Ludington'),
+        ('Manistee lighthouse and pier', 'Manistee', 'Michigan', 44.25, -86.345, '8:19', None),
+        ('Point Betsie Lighthouse', 'Frankfort', 'Michigan', 44.691, -86.255, '9:22', None),
+        ('Grand Traverse Lighthouse and Leelanau State Park', 'Northport', 'Michigan', 45.21, -85.55, '9:47', None),
+        ('Charlevoix South Pier Light', 'Charlevoix', 'Michigan', 0, 0, '10:21', 'Charlevoix'),
+        ('Wawatam Lighthouse', 'St. Ignace', 'Michigan', 0, 0, '11:08', 'St. Ignace and the eastern U.P.'),
+        ('Gladstone lighthouse', 'Gladstone', 'Michigan', 45.837, -87.02, '11:33', None),
+        ('Sand Point Lighthouse', 'Escanaba', 'Michigan', 45.745, -87.04, '12:02', None),
+        ('Peninsula State Park', 'Fish Creek', 'Wisconsin', 45.165, -87.215, '12:22', None),
+        ('Cana Island Lighthouse', 'Baileys Harbor', 'Wisconsin', 45.088, -87.047, '12:59', None),
+        ('Sturgeon Bay lighthouses', 'Sturgeon Bay', 'Wisconsin', 44.795, -87.31, '15:13', None),
+        ('Port Washington lighthouses', 'Port Washington', 'Wisconsin', 43.388, -87.868, '16:48', None),
+        ('Wind Point Lighthouse', 'Racine', 'Wisconsin', 0, 0, '18:58', 'Racine'),
+        ('Kenosha lighthouses', 'Kenosha', 'Wisconsin', 0, 0, '19:50', 'Kenosha'),
+    ]),
+    'JC_dKyyPZDc': ('South Dakota roadside attractions video', 'quirky free', 1, [
+        ("Dahl's Chainsaw Art (giant Bigfoot)", 'Hill City', 'South Dakota', 43.932, -103.575, '0:36', None),
+        ('Giant prairie dog at the Ranch Store', 'Interior', 'South Dakota', 0, 0, '2:49', 'Badlands National Park'),
+        ('Bicycle cluster sculpture', 'Pringle', 'South Dakota', 43.61, -103.594, '3:35', None),
+        ('Dinosaur Park', 'Rapid City', 'South Dakota', 0, 0, '4:56', 'Rapid City'),
+        ('Corn Palace and Al\'s Oasis', 'Mitchell', 'South Dakota', 0, 0, '6:43', 'Corn Palace and I-90 stops'),
+        ('Wall Drug', 'Wall', 'South Dakota', 0, 0, '9:16', 'Wall Drug'),
+    ]),
+    'EUoQbbTiEmo': ("Minnesota Great River Road video", 'smalltown history', 2, [
+        ('Red Wing Shoe Museum and Pottery Museum', 'Red Wing', 'Minnesota', 44.566, -92.534, '1:50', None),
+        ('Lake City, birthplace of waterskiing', 'Lake City', 'Minnesota', 44.449, -92.268, '6:08', None),
+        ('LARK Toys', 'Kellogg', 'Minnesota', 0, 0, '12:20', 'LARK Toys'),
+        ('Basilica of St. Stanislaus Kostka', 'Winona', 'Minnesota', 0, 0, '15:04', 'Winona and the Alexander Mansion'),
+        ('Pickwick Mill', 'Pickwick', 'Minnesota', 43.98, -91.493, '16:59', None),
+    ]),
+    'C8wsw0loqUk': ("northern Wisconsin Great River Road video", 'smalltown outdoors', 1.5, [
+        ('Genoa fish hatchery and Lock and Dam 8', 'Genoa', 'Wisconsin', 43.576, -91.23, '1:26', None),
+        ('La Crosse', 'La Crosse', 'Wisconsin', 0, 0, '4:57', 'La Crosse'),
+        ('Sunny the Sunfish', 'Onalaska', 'Wisconsin', 43.884, -91.235, '8:21', None),
+        ('Perrot State Park', 'Trempealeau', 'Wisconsin', 44.02, -91.475, '9:42', None),
+        ('Prairie Moon Sculpture Garden', 'Cochrane', 'Wisconsin', 44.232, -91.85, '11:10', None),
+        ("Nelson Cheese Factory", 'Nelson', 'Wisconsin', 44.42, -92.005, '13:11', None),
+        ('Laura Ingalls Wilder Museum', 'Pepin', 'Wisconsin', 44.441, -92.148, '16:10', None),
+        ('Stockholm Pie and General Store', 'Stockholm', 'Wisconsin', 44.483, -92.267, '20:10', None),
+        ('Great River Road Interpretive Center', 'Prescott', 'Wisconsin', 44.749, -92.803, '22:48', None),
+    ]),
+    '_3QGLhtWztM': ("southern Wisconsin Great River Road video", 'smalltown history', 1.5, [
+        ('Dickeyville Grotto', 'Dickeyville', 'Wisconsin', 42.627, -90.592, '1:00', None),
+        ('National Brewery Museum and Potosi Brewery', 'Potosi', 'Wisconsin', 42.683, -90.714, '2:16', None),
+        ('Wyalusing State Park', 'Bagley', 'Wisconsin', 42.98, -91.12, '17:11', None),
+        ('Villa Louis', 'Prairie du Chien', 'Wisconsin', 43.05, -91.153, '20:53', None),
+    ]),
+    '5X-_vAuIWIM': ("northern Illinois Great River Road video", 'outdoors free', 1.5, [
+        ('Mississippi Palisades State Park', 'Savanna', 'Illinois', 42.135, -90.16, '9:51', None),
+    ]),
+    'rDx9jnOFPuw': ("North Shore video", 'outdoors free', 1.5, [
+        ('Canal Park and the Aerial Lift Bridge', 'Duluth', 'Minnesota', 46.783, -92.093, '1:12', None),
+        ('Gooseberry Falls State Park', 'Two Harbors', 'Minnesota', 47.14, -91.47, '2:23', None),
+        ('Split Rock Lighthouse', 'Two Harbors', 'Minnesota', 47.2, -91.367, '5:24', None),
+        ('Palisade Head', 'Silver Bay', 'Minnesota', 47.322, -91.209, '9:01', None),
+        ('Grand Marais', 'Grand Marais', 'Minnesota', 0, 0, '14:53', 'Grand Marais'),
+    ]),
+    'I-r3HwjZN3I': ("Grand Marais to Thunder Bay video", 'outdoors history', 1.5, [
+        ('Grand Portage National Monument', 'Grand Portage', 'Minnesota', 47.962, -89.685, '3:22', None),
+        ('Grand Portage State Park (High Falls)', 'Grand Portage', 'Minnesota', 48.0, -89.59, '4:45', None),
+    ]),
+    'LAcqRz0ojAs': ("Thunder Bay to Wawa video", 'outdoors free', 1, [
+        ('Ouimet Canyon Provincial Park', 'Dorion', 'Ontario', 48.79, -88.67, '3:37', None),
+        ('Nipigon River Bridge lookout', 'Nipigon', 'Ontario', 49.012, -88.262, '6:01', None),
+        ('Rainbow Falls Provincial Park', 'Rossport', 'Ontario', 48.835, -87.39, '6:41', None),
+        ('Aguasabon Falls and Gorge', 'Terrace Bay', 'Ontario', 48.785, -87.105, '8:27', None),
+        ('Winnie the Pooh statue', 'White River', 'Ontario', 48.592, -85.278, '14:03', None),
+        ('The Wawa goose', 'Wawa', 'Ontario', 0, 0, '14:39', 'Wawa'),
+    ]),
+    'X1FX5Jv8qEk': ("Wawa to Grand Marais video", 'outdoors history', 1.5, [
+        ('Scenic High Falls', 'Wawa', 'Ontario', 0, 0, '0:37', 'Wawa'),
+        ('Agawa Rock Pictographs', 'Lake Superior Provincial Park', 'Ontario', 47.363, -84.662, '2:16', None),
+        ('Soo Locks and the Valley Camp ship museum', 'Sault Ste. Marie', 'Michigan', 46.503, -84.35, '5:26', None),
+        ('Tahquamenon Falls State Park', 'Paradise', 'Michigan', 46.575, -85.255, '13:46', None),
+    ]),
+    'N8LO9RaLG3Y': ("Keweenaw Peninsula video", 'history outdoors', 1.5, [
+        ('Quincy Mine', 'Hancock', 'Michigan', 47.137, -88.575, '2:45', None),
+        ('Eagle Harbor Lighthouse', 'Eagle Harbor', 'Michigan', 47.46, -88.159, '6:43', None),
+        ('Delaware Copper Mine', 'Mohawk', 'Michigan', 47.42, -88.11, '8:26', None),
+        ('Copper Harbor', 'Copper Harbor', 'Michigan', 47.468, -87.888, '13:13', None),
+    ]),
+    'sPDzRbHB6C0': ("Lake Superior southern shore video", 'history outdoors', 1, [
+        ('SS Meteor whaleback ship and Superior Entry Lighthouse', 'Superior', 'Wisconsin', 46.72, -92.06, '9:26', None),
+    ]),
+    'DmbWxT9b1XA': ("eastern Upper Peninsula video", 'outdoors history', 1.5, [
+        ('Top of the Lake Snowmobile Museum', 'Naubinway', 'Michigan', 0, 0, '6:00', 'Top of the Lake Snowmobile Museum'),
+        ('Kitch-iti-kipi (Big Spring)', 'Manistique', 'Michigan', 46.004, -86.382, '15:20', None),
+        ('Fayette Historic State Park', 'Garden', 'Michigan', 45.72, -86.665, '17:47', None),
+        ('Sand Point Lighthouse', 'Escanaba', 'Michigan', 45.745, -87.04, '23:50', None),
+    ]),
+    'FXefk3UFMVQ': ("Tip of the Mitt road trip", 'outdoors smalltown', 1, [
+        ('Tunnel of Trees and Good Hart', 'Good Hart', 'Michigan', 45.55, -85.105, '9:09', None),
+    ]),
+    'Gr_ymmQSSdQ': ("Michigan coast road trip", 'outdoors free', 1.5, [
+        ('Ludington beach and pier light', 'Ludington', 'Michigan', 0, 0, '0:56', 'Grand Haven, Muskegon and Ludington'),
+        ('Manistee lighthouse and pier', 'Manistee', 'Michigan', 44.25, -86.345, '2:49', None),
+        ('Grand Traverse Lighthouse and Leelanau State Park', 'Northport', 'Michigan', 45.21, -85.55, '22:48', None),
+    ]),
+    'c8uWxSae-ps': ("Lake Michigan circle tour video", 'outdoors', 1, [
+        ('Mac Wood\'s Dune Rides', 'Mears', 'Michigan', 0, 0, '10:12', 'Mac Woods Dune Rides'),
+    ]),
+    'sFioftb3QMA': ("Illinois parks video", 'outdoors free', 3, [
+        ('Garden of the Gods', 'Herod', 'Illinois', 37.602, -88.378, '7:13', None),
+    ]),
+}
+
+# Compilations we could not place yet (chapters too vague and no links): listed in the README for Jeff and Debbye.
+UNPLACED = {
+    '7g98ZPMaoXY': 'Roadside attractions around Lake Superior (chapters say only "Minnesota", "Canadian statues", "Michigan", "Wisconsin")',
+    'BZ6b_qtxxpY': '7 hikes most Dells visitors miss (chapters describe the hikes but do not name the parks)',
+    'rDx9jnOFPuw': 'North Shore video: the roadside attraction, regional favorite, pink beach, lake-view hike, hidden waterfall and easiest hike',
+    'LAcqRz0ojAs': 'Thunder Bay to Wawa: the amethyst mine, Schreiber railway museum, Red Chairs, Mink Creek Falls and Marathon',
+    'HKvb-r-fvSQ': "Weird Wisconsin: M. Schettl Sales (\"Wisconsin's strangest store\"), town not given",
+}

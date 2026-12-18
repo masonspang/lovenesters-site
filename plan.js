@@ -41,7 +41,7 @@
   const driveHr = (a, b) => roadKm(a, b) * 1.25 / 88; // road factor and highway speed: a rough estimate
   const fmtHr = h => h < 0.75 ? Math.max(5, Math.round(h * 60 / 5) * 5) + ' min' : (Math.round(h * 2) / 2) + ' hr';
   const ll = p => [p.lat, p.lng];
-  const watchUrl = v => v.short ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id;
+  const watchUrl = v => v.short ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id + (v.t ? '&t=' + v.t + 's' : '');
   const placeQuery = p => p.name + ', ' + p.town + ', ' + p.state;
   const mapsUrl = p => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(placeQuery(p));
   const haystack = p => [p.name, p.town, p.state, p.blurb, ...(p.tags || []).map(t => (TAGS[t] || '') + ' ' + t), ...p.videos.map(v => v.title)].join(' ').toLowerCase();

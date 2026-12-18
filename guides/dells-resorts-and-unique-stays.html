@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261218b">
+<link rel="stylesheet" href="../styles.css?v=20261218d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristDestination", "name": "Dells resorts and unique stays", "description": "Treehouses, a fantasy-style resort, Chula Vista and a hotel unlike anything else.", "address": {"@type": "PostalAddress", "addressLocality": "Wisconsin Dells", "addressRegion": "Wisconsin"}, "geo": {"@type": "GeoCoordinates", "latitude": 43.6709, "longitude": -89.8971}}</script>
 </head>
 <body>
@@ -51,7 +51,7 @@
   <div class="wrap ggrid">
     <article class="gmain">
       <div class="gplayer player">
-        <a class="facade" href="https://www.youtube.com/watch?v=yYkWIErGMBM" target="_blank" rel="noopener" data-id="yYkWIErGMBM" aria-label="Play: These Treehouses just took the Wisconsin Dells to a NEW Level - Full Tour">
+        <a class="facade" href="https://www.youtube.com/watch?v=yYkWIErGMBM" target="_blank" rel="noopener" data-id="yYkWIErGMBM" data-t="" aria-label="Play: These Treehouses just took the Wisconsin Dells to a NEW Level - Full Tour">
           <img src="https://i.ytimg.com/vi/yYkWIErGMBM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
           <span class="play"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
           <span class="cap">These Treehouses just took the Wisconsin Dells to a NEW Level - Full Tour</span>
@@ -91,14 +91,14 @@
 <section class="band nlband"><div class="wrap nlwrap"><div><h2>Get our weekly Midwest pick</h2><p>New guides and adventures in your inbox once a week.</p></div><div data-nl-slot></div></div></section>
 
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261218b" data-root="../"></script>
+<script src="../site.js?v=20261218d" data-root="../"></script>
 <script>
 { // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');
   if (f && !/claude|claudeusercontent/.test(location.hostname)) f.addEventListener('click', ev => {
     ev.preventDefault();
     const i = document.createElement('iframe');
-    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1';
+    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1' + (f.dataset.t ? '&start=' + f.dataset.t : '');
     i.title = f.getAttribute('aria-label'); i.allow = 'autoplay; encrypted-media; picture-in-picture'; i.allowFullscreen = true;
     f.parentNode.replaceChildren(i);
   });

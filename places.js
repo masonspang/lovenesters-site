@@ -111,6 +111,13 @@ window.PLACES = [
     "title": "Wisconsin Dells at Night An Enchanting Laser Light Story!",
     "n": 9999,
     "short": true
+   },
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 737,
+    "chapter": "Witches Gulch"
    }
   ],
   "site": "https://www.wisdells.com",
@@ -861,6 +868,13 @@ window.PLACES = [
     "id": "G-w4Pb8zEI0",
     "title": "The World's Largest Scrap Metal Sculpture: Exploring Dr. Evermor's Visionary Park",
     "n": 242
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 53,
+    "chapter": "Dr. Evermor's Forevertron"
    }
   ],
   "spots": [
@@ -928,6 +942,13 @@ window.PLACES = [
     "id": "bXfMEv59nV4",
     "title": "Full tour of one of the BEST Model railroad shows in the Midwest",
     "n": 99
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 816,
+    "chapter": "Wisconsin State Capitol"
    }
   ],
   "site": "https://www.visitmadison.com",
@@ -1038,6 +1059,13 @@ window.PLACES = [
     "id": "KEbbLxyy7dA",
     "title": "A Tour of Wisconsin's hidden gem. Epic Systems is a little known tourist attraction. It is Unique!",
     "n": 255
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 584,
+    "chapter": "Epic Systems campus"
    }
   ],
   "site": "https://www.epic.com",
@@ -1093,6 +1121,13 @@ window.PLACES = [
     "id": "6QV_rP7xuoo",
     "title": "The Secrets of Taliesin | Explore the home of Americas greatest architect - Frank Lloyd Wright",
     "n": 169
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 558,
+    "chapter": "Taliesin"
    }
   ],
   "site": "https://www.taliesinpreservation.org",
@@ -1122,6 +1157,13 @@ window.PLACES = [
     "id": "ev4AH2t1CyA",
     "title": "House on the Rock Christmas Experience: When Wacky and Christmas Collide",
     "n": 219
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 748,
+    "chapter": "House on the Rock"
    }
   ],
   "site": "https://www.thehouseontherock.com"
@@ -1184,6 +1226,13 @@ window.PLACES = [
     "id": "XUdnr1AtrWA",
     "title": "Cave of the Mounds | Underground Wisconsin",
     "n": 212
+   },
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 426,
+    "chapter": "Cave of the Mounds"
    }
   ],
   "site": "https://caveofthemounds.com"
@@ -1412,6 +1461,13 @@ window.PLACES = [
     "id": "Huf3OFajfFA",
     "title": "Exploring the Wisconsin Horicon Marsh, Bird Watching, Bees and Cheese Free adventures - Vlog",
     "n": 245
+   },
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 588,
+    "chapter": "Horicon Marsh"
    }
   ],
   "spots": [
@@ -1601,6 +1657,13 @@ window.PLACES = [
     "id": "cQbVdVDvvzU",
     "title": "The Telescope that changed the world - Yerkes Observatory and The Great Refractor",
     "n": 165
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 56,
+    "chapter": "Yerkes Observatory"
    }
   ],
   "site": "https://yerkesobservatory.org"
@@ -1903,6 +1966,20 @@ window.PLACES = [
     "id": "2yqqm7qgC3Q",
     "title": "The store with the WEIRDEST Scavenger Hunt | American Science and Surplus",
     "n": 103
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 434,
+    "chapter": "Basilica of St. Josaphat"
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 145,
+    "chapter": "National Bobblehead Hall of Fame"
    }
   ],
   "site": "https://www.visitmilwaukee.org",
@@ -2111,6 +2188,13 @@ window.PLACES = [
     "id": "p92h3_gLtT8",
     "title": "Christmas Magic at an Iconic Wisconsin Supper Club - Fox & Hounds",
     "n": 107
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 303,
+    "chapter": "Holy Hill"
    }
   ],
   "spots": [
@@ -2233,6 +2317,13 @@ window.PLACES = [
     "id": "fSSZasqjt98",
     "title": "Frank Lloyd Wright inspired Day in Racine | Wingspread tour",
     "n": 217
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 1138,
+    "chapter": "Wind Point Lighthouse"
    }
   ],
   "spots": [
@@ -2298,6 +2389,13 @@ window.PLACES = [
     "id": "UV8H7GFzz2Y",
     "title": "Passionate Kite Flyers: Discover the Love Behind the Soaring Thrills! Kenosha Kite Festival",
     "n": 194
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 1190,
+    "chapter": "Kenosha lighthouses"
    }
   ],
   "spots": [
@@ -2474,6 +2572,13 @@ window.PLACES = [
     "id": "szdpbMZR18s",
     "title": "100 years of Classic cars in Wisconsin's Newest Automobile Museum: The Automobile Gallery",
     "n": 215
+   },
+   {
+    "id": "mVP17R47VBA",
+    "title": "Top 7 Coolest Places to Visit in Wisconsin!",
+    "n": 65,
+    "t": 1031,
+    "chapter": "Lambeau Field"
    }
   ],
   "spots": [
@@ -2910,6 +3015,13 @@ window.PLACES = [
     "id": "6_LOjoJ2JP4",
     "title": "Don't miss this Hidden Gem: The secrets of Jurustic Park",
     "n": 121
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 415,
+    "chapter": "Jurustic Park"
    }
   ],
   "spots": [
@@ -3298,6 +3410,13 @@ window.PLACES = [
     "id": "k5glF_Z0X0c",
     "title": "Wisconsin Ford museum preview",
     "n": 9999
+   },
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 297,
+    "chapter": "La Crosse"
    }
   ],
   "site": "https://www.explorelacrosse.com",
@@ -3404,6 +3523,13 @@ window.PLACES = [
     "id": "kZkxMefjLhQ",
     "title": "Explore the FAST graveyard; the Deke Slayton Museum and more in Sparta Wisconsin. Travel Vlog",
     "n": 252
+   },
+   {
+    "id": "HKvb-r-fvSQ",
+    "title": "Best Hidden and Weird Attractions in Wisconsin",
+    "n": 105,
+    "t": 199,
+    "chapter": "FAST fiberglass mold graveyard"
    }
   ],
   "spots": [
@@ -3615,6 +3741,27 @@ window.PLACES = [
     "id": "sPDzRbHB6C0",
     "title": "The Best of Lake Superior's Southern Shores | Lake Superior Circle Tour | Copper Falls, Ashland Murals",
     "n": 186
+   },
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 487,
+    "chapter": "Copper Falls State Park"
+   },
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 824,
+    "chapter": "Copper Falls State Park"
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 1769,
+    "chapter": "Copper Falls State Park"
    }
   ],
   "site": "https://dnr.wisconsin.gov/topic/parks/copperfalls",
@@ -3656,6 +3803,20 @@ window.PLACES = [
     "id": "RzzdMoplgT8",
     "title": "Facing a fear of heights at Copper Peak, the World's Tallest Man-Made Ski Jump",
     "n": 178
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 1491,
+    "chapter": "Black River National Scenic Byway"
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 191,
+    "chapter": "Interstate, Powderhorn and Black River falls"
    }
   ],
   "spots": [
@@ -3716,6 +3877,20 @@ window.PLACES = [
     "id": "ZzqgSz-9AWs",
     "title": "Experience the BEST of Michigan's Porcupine Mountains Without Hiking!",
     "n": 119
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 1185,
+    "chapter": "Bonanza Falls and the Presque Isle River"
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 768,
+    "chapter": "Bonanza Falls and the Presque Isle River"
    }
   ],
   "spots": [
@@ -3770,6 +3945,20 @@ window.PLACES = [
     "id": "-17XDm1q7rQ",
     "title": "Explore an Abandoned Cold War Radar Station in the Keweenaw",
     "n": 66
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 1123,
+    "chapter": "Eagle River and Jacob's Falls"
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1235,
+    "chapter": "Eagle River Falls"
    }
   ],
   "spots": [
@@ -3830,6 +4019,13 @@ window.PLACES = [
     "id": "NjeVPiWWIgM",
     "title": "Explore Marquette: Top 6 things to Eat, See and Do in Michigan's U.P.",
     "n": 122
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1254,
+    "chapter": "Dead River Falls"
    }
   ],
   "spots": [
@@ -3870,6 +4066,20 @@ window.PLACES = [
     "id": "im8XWh1IdfY",
     "title": "Pictured Rocks National Lakeshore | The best things to do see and eat so you won't waste your time",
     "n": 188
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 1072,
+    "chapter": "Chapel Falls"
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1404,
+    "chapter": "Chapel, Spray, Alger and Wagner Falls"
    }
   ],
   "spots": [
@@ -3997,6 +4207,13 @@ window.PLACES = [
     "id": "QiXXEH9dKTY",
     "title": "The Best things to do in Charlevoix Michigan",
     "n": 132
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 621,
+    "chapter": "Charlevoix South Pier Light"
    }
   ],
   "spots": [
@@ -4084,6 +4301,13 @@ window.PLACES = [
     "id": "h7JNlTSDTdw",
     "title": "Mac Woods Dune Ride - The Best way to explore Michigans Sand Dunes",
     "n": 126
+   },
+   {
+    "id": "c8uWxSae-ps",
+    "title": "Lake Michigan Circle Tour | Grand Haven Muskegon and Ludington",
+    "n": 134,
+    "t": 612,
+    "chapter": "Mac Wood's Dune Rides"
    }
   ],
   "spots": [
@@ -4111,6 +4335,20 @@ window.PLACES = [
     "id": "c8uWxSae-ps",
     "title": "Lake Michigan Circle Tour | Grand Haven Muskegon and Ludington",
     "n": 134
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 183,
+    "chapter": "Grand Haven and Muskegon lighthouses"
+   },
+   {
+    "id": "Gr_ymmQSSdQ",
+    "title": "Sleeping Bear Dunes, Fishtown & more | Epic Michigan Coast Road Trip",
+    "n": 133,
+    "t": 56,
+    "chapter": "Ludington beach and pier light"
    }
   ],
   "spots": [
@@ -4167,6 +4405,13 @@ window.PLACES = [
     "id": "jLbxcXXhzbs",
     "title": "The Best of Holland & Saugatuck - Exploring Michigan's Lakeshore",
     "n": 135
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 119,
+    "chapter": "Holland Harbor Light"
    }
   ],
   "spots": [
@@ -4297,6 +4542,13 @@ window.PLACES = [
     "id": "I-r3HwjZN3I",
     "title": "Exploring Forts & Falls | Grand Marais to Thunder Bay | Lake Superior Circle Tour day 2 | Kakabeka",
     "n": 191
+   },
+   {
+    "id": "rDx9jnOFPuw",
+    "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour",
+    "n": 192,
+    "t": 893,
+    "chapter": "Grand Marais"
    }
   ],
   "spots": [
@@ -4349,6 +4601,13 @@ window.PLACES = [
     "id": "LAcqRz0ojAs",
     "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
     "n": 190
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 503,
+    "chapter": "Kakabeka Falls"
    }
   ],
   "site": "https://www.ontarioparks.ca/park/kakabekafalls",
@@ -4431,6 +4690,13 @@ window.PLACES = [
     "id": "X1FX5Jv8qEk",
     "title": "Discovering Lake Superiors treasures: Lake Superior Circle Tour - Wawa to Grand Marais",
     "n": 189
+   },
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 889,
+    "chapter": "Scenic High Falls"
    }
   ],
   "spots": [
@@ -5647,6 +5913,13 @@ window.PLACES = [
     "id": "bc0MfcbLeQM",
     "title": "Is Wall Drug worth the Hype? We followed the signs for 300 miles to find out",
     "n": 29
+   },
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 556,
+    "chapter": "Wall Drug"
    }
   ],
   "spots": [
@@ -5677,6 +5950,13 @@ window.PLACES = [
     "id": "rPyikoQiies",
     "title": "Badlands National Park: Watch this BEFORE you go (One day itinerary)",
     "n": 32
+   },
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 169,
+    "chapter": "Giant prairie dog at the Ranch Store"
    }
   ],
   "spots": [
@@ -5713,6 +5993,13 @@ window.PLACES = [
     "id": "RdVbzJmq5Es",
     "title": "More than just Mount Rushmore - The real Rapid City",
     "n": 23
+   },
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 296,
+    "chapter": "Dinosaur Park"
    }
   ],
   "spots": [
@@ -6210,6 +6497,13 @@ window.PLACES = [
     "id": "T6BrAA1VUrk",
     "title": "Don't make this MISTAKE on your South Dakota Road Trip",
     "n": 33
+   },
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 403,
+    "chapter": "Corn Palace and Al's Oasis"
    }
   ],
   "site": "https://cornpalace.com/",
@@ -6242,6 +6536,13 @@ window.PLACES = [
     "id": "AADWIQX7_O0",
     "title": "Come along on a UNIQUE Train adventure in the Midwest (Hidden Gem B&B)",
     "n": 43
+   },
+   {
+    "id": "EUoQbbTiEmo",
+    "title": "Hidden Gems along Minnesota's Great River Road",
+    "n": 79,
+    "t": 904,
+    "chapter": "Basilica of St. Stanislaus Kostka"
    }
   ],
   "site": "https://www.alexandermansionbb.com/",
@@ -6298,6 +6599,13 @@ window.PLACES = [
     "id": "cycWRgRq4HU",
     "title": "Inside one of the most unique toy stores in America",
     "n": 86
+   },
+   {
+    "id": "EUoQbbTiEmo",
+    "title": "Hidden Gems along Minnesota's Great River Road",
+    "n": 79,
+    "t": 740,
+    "chapter": "LARK Toys"
    }
   ],
   "site": "https://www.larktoys.com/"
@@ -6343,6 +6651,13 @@ window.PLACES = [
     "id": "gDrf9wYcEF4",
     "title": "Tour a collection of RARE and Vintage Snowmobiles with an Expert Guide",
     "n": 109
+   },
+   {
+    "id": "DmbWxT9b1XA",
+    "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures",
+    "n": 129,
+    "t": 360,
+    "chapter": "Top of the Lake Snowmobile Museum"
    }
   ],
   "site": "https://www.snowmobilemuseum.com/"
@@ -6412,6 +6727,13 @@ window.PLACES = [
     "id": "DmbWxT9b1XA",
     "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures",
     "n": 129
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 668,
+    "chapter": "Wawatam Lighthouse"
    }
   ],
   "site": "https://www.castlerockmi.com/",
@@ -6595,54 +6917,1736 @@ window.PLACES = [
    }
   ],
   "site": "https://columbusantiquemall.wixsite.com/columbusantiquemall"
+ },
+ {
+  "name": "Interstate State Park",
+  "town": "St. Croix Falls",
+  "state": "Wisconsin",
+  "lat": 45.398,
+  "lng": -92.645,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 80
+   }
+  ]
+ },
+ {
+  "name": "Governor Dodge State Park",
+  "town": "Dodgeville",
+  "state": "Wisconsin",
+  "lat": 43.022,
+  "lng": -90.118,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 207
+   }
+  ]
+ },
+ {
+  "name": "Rib Mountain State Park",
+  "town": "Wausau",
+  "state": "Wisconsin",
+  "lat": 44.921,
+  "lng": -89.687,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 338
+   }
+  ]
+ },
+ {
+  "name": "Kohler-Andrae State Park",
+  "town": "Sheboygan",
+  "state": "Wisconsin",
+  "lat": 43.668,
+  "lng": -87.718,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 635
+   }
+  ]
+ },
+ {
+  "name": "Willow River State Park",
+  "town": "Hudson",
+  "state": "Wisconsin",
+  "lat": 45.018,
+  "lng": -92.668,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 795
+   }
+  ]
+ },
+ {
+  "name": "High Cliff State Park",
+  "town": "Sherwood",
+  "state": "Wisconsin",
+  "lat": 44.166,
+  "lng": -88.291,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 968
+   }
+  ]
+ },
+ {
+  "name": "Peninsula State Park",
+  "town": "Fish Creek",
+  "state": "Wisconsin",
+  "lat": 45.165,
+  "lng": -87.215,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour, Door County state parks video and Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 1113
+   },
+   {
+    "id": "Z8n1m26Mc_Y",
+    "title": "Door County has 5 State Parks - Which one is for you?",
+    "n": 8,
+    "t": 229
+   },
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 742
+   }
+  ]
+ },
+ {
+  "name": "Kettle Moraine State Forest, Southern Unit",
+  "town": "Eagle",
+  "state": "Wisconsin",
+  "lat": 42.843,
+  "lng": -88.44,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 1247
+   }
+  ]
+ },
+ {
+  "name": "Devil's Lake State Park",
+  "town": "Baraboo",
+  "state": "Wisconsin",
+  "lat": 43.421,
+  "lng": -89.731,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Wisconsin state parks tour and 7 most beautiful places in Wisconsin.",
+  "videos": [
+   {
+    "id": "3GucEPi7UbM",
+    "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
+    "n": 88,
+    "t": 1482
+   },
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 204
+   }
+  ]
+ },
+ {
+  "name": "Potawatomi State Park",
+  "town": "Sturgeon Bay",
+  "state": "Wisconsin",
+  "lat": 44.86,
+  "lng": -87.415,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Door County state parks video.",
+  "videos": [
+   {
+    "id": "Z8n1m26Mc_Y",
+    "title": "Door County has 5 State Parks - Which one is for you?",
+    "n": 8,
+    "t": 61
+   }
+  ]
+ },
+ {
+  "name": "Whitefish Dunes State Park",
+  "town": "Sturgeon Bay",
+  "state": "Wisconsin",
+  "lat": 44.925,
+  "lng": -87.187,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Door County state parks video.",
+  "videos": [
+   {
+    "id": "Z8n1m26Mc_Y",
+    "title": "Door County has 5 State Parks - Which one is for you?",
+    "n": 8,
+    "t": 423
+   }
+  ]
+ },
+ {
+  "name": "Newport State Park",
+  "town": "Ellison Bay",
+  "state": "Wisconsin",
+  "lat": 45.24,
+  "lng": -86.995,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Door County state parks video.",
+  "videos": [
+   {
+    "id": "Z8n1m26Mc_Y",
+    "title": "Door County has 5 State Parks - Which one is for you?",
+    "n": 8,
+    "t": 537
+   }
+  ]
+ },
+ {
+  "name": "Rock Island State Park",
+  "town": "Washington Island",
+  "state": "Wisconsin",
+  "lat": 45.41,
+  "lng": -86.83,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Door County state parks video.",
+  "videos": [
+   {
+    "id": "Z8n1m26Mc_Y",
+    "title": "Door County has 5 State Parks - Which one is for you?",
+    "n": 8,
+    "t": 744
+   }
+  ]
+ },
+ {
+  "name": "Cave Point County Park",
+  "town": "Sturgeon Bay",
+  "state": "Wisconsin",
+  "lat": 44.932,
+  "lng": -87.176,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our 7 most beautiful places in Wisconsin.",
+  "videos": [
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 49
+   }
+  ]
+ },
+ {
+  "name": "Dells of the Eau Claire",
+  "town": "Aniwa",
+  "state": "Wisconsin",
+  "lat": 45.0,
+  "lng": -89.34,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our 7 most beautiful places in Wisconsin.",
+  "videos": [
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 307
+   }
+  ]
+ },
+ {
+  "name": "Apostle Islands National Lakeshore",
+  "town": "Bayfield",
+  "state": "Wisconsin",
+  "lat": 46.815,
+  "lng": -90.82,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our 7 most beautiful places in Wisconsin.",
+  "videos": [
+   {
+    "id": "-hBEK6pmJ-w",
+    "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
+    "n": 17,
+    "t": 916
+   }
+  ]
+ },
+ {
+  "name": "Gooseberry Falls State Park",
+  "town": "Two Harbors",
+  "state": "Minnesota",
+  "lat": 47.14,
+  "lng": -91.47,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video and North Shore video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 84
+   },
+   {
+    "id": "rDx9jnOFPuw",
+    "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour",
+    "n": 192,
+    "t": 143
+   }
+  ]
+ },
+ {
+  "name": "Caribou Falls",
+  "town": "Little Marais",
+  "state": "Minnesota",
+  "lat": 47.465,
+  "lng": -91.03,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 234
+   }
+  ]
+ },
+ {
+  "name": "Grand Portage State Park (High Falls)",
+  "town": "Grand Portage",
+  "state": "Minnesota",
+  "lat": 48.0,
+  "lng": -89.59,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video and Grand Marais to Thunder Bay video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 368
+   },
+   {
+    "id": "I-r3HwjZN3I",
+    "title": "Exploring Forts & Falls | Grand Marais to Thunder Bay | Lake Superior Circle Tour day 2 | Kakabeka",
+    "n": 191,
+    "t": 285
+   }
+  ]
+ },
+ {
+  "name": "Rainbow Falls Provincial Park",
+  "town": "Rossport",
+  "state": "Ontario",
+  "lat": 48.835,
+  "lng": -87.39,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video and Thunder Bay to Wawa video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 685
+   },
+   {
+    "id": "LAcqRz0ojAs",
+    "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
+    "n": 190,
+    "t": 401
+   }
+  ]
+ },
+ {
+  "name": "Aguasabon Falls and Gorge",
+  "town": "Terrace Bay",
+  "state": "Ontario",
+  "lat": 48.785,
+  "lng": -87.105,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video and Thunder Bay to Wawa video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 766
+   },
+   {
+    "id": "LAcqRz0ojAs",
+    "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
+    "n": 190,
+    "t": 507
+   }
+  ]
+ },
+ {
+  "name": "Tahquamenon Falls State Park",
+  "town": "Paradise",
+  "state": "Michigan",
+  "lat": 46.575,
+  "lng": -85.255,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video, Upper Michigan waterfall tour and Wawa to Grand Marais video.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 920
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1602
+   },
+   {
+    "id": "X1FX5Jv8qEk",
+    "title": "Discovering Lake Superiors treasures: Lake Superior Circle Tour - Wawa to Grand Marais",
+    "n": 189,
+    "t": 826
+   }
+  ]
+ },
+ {
+  "name": "Sable Falls",
+  "town": "Grand Marais",
+  "state": "Michigan",
+  "lat": 46.67,
+  "lng": -85.99,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Lake Superior waterfalls video and Upper Michigan waterfall tour.",
+  "videos": [
+   {
+    "id": "d-uK4j8E1GY",
+    "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
+    "n": 148,
+    "t": 996
+   },
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1327
+   }
+  ]
+ },
+ {
+  "name": "Superior Falls",
+  "town": "Saxon",
+  "state": "Wisconsin",
+  "lat": 46.565,
+  "lng": -90.414,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Upper Michigan waterfall tour.",
+  "videos": [
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 91
+   }
+  ]
+ },
+ {
+  "name": "Bond Falls",
+  "town": "Paulding",
+  "state": "Michigan",
+  "lat": 46.41,
+  "lng": -89.133,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Upper Michigan waterfall tour.",
+  "videos": [
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 832
+   }
+  ]
+ },
+ {
+  "name": "Agate Falls",
+  "town": "Trout Creek",
+  "state": "Michigan",
+  "lat": 46.46,
+  "lng": -89.08,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Upper Michigan waterfall tour.",
+  "videos": [
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 920
+   }
+  ]
+ },
+ {
+  "name": "Scott Falls and Au Train Falls",
+  "town": "Au Train",
+  "state": "Michigan",
+  "lat": 46.43,
+  "lng": -86.84,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Upper Michigan waterfall tour.",
+  "videos": [
+   {
+    "id": "7YQdI_xFFsA",
+    "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
+    "n": 91,
+    "t": 1296
+   }
+  ]
+ },
+ {
+  "name": "St. Joseph North Pier Lights",
+  "town": "St. Joseph",
+  "state": "Michigan",
+  "lat": 42.116,
+  "lng": -86.49,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 57
+   }
+  ]
+ },
+ {
+  "name": "South Haven South Pierhead Light",
+  "town": "South Haven",
+  "state": "Michigan",
+  "lat": 42.402,
+  "lng": -86.288,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 90
+   }
+  ]
+ },
+ {
+  "name": "Little Sable Point Lighthouse",
+  "town": "Mears",
+  "state": "Michigan",
+  "lat": 43.651,
+  "lng": -86.539,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 311
+   }
+  ]
+ },
+ {
+  "name": "Manistee lighthouse and pier",
+  "town": "Manistee",
+  "state": "Michigan",
+  "lat": 44.25,
+  "lng": -86.345,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour and Michigan coast road trip.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 499
+   },
+   {
+    "id": "Gr_ymmQSSdQ",
+    "title": "Sleeping Bear Dunes, Fishtown & more | Epic Michigan Coast Road Trip",
+    "n": 133,
+    "t": 169
+   }
+  ]
+ },
+ {
+  "name": "Point Betsie Lighthouse",
+  "town": "Frankfort",
+  "state": "Michigan",
+  "lat": 44.691,
+  "lng": -86.255,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 562
+   }
+  ]
+ },
+ {
+  "name": "Grand Traverse Lighthouse and Leelanau State Park",
+  "town": "Northport",
+  "state": "Michigan",
+  "lat": 45.21,
+  "lng": -85.55,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour and Michigan coast road trip.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 587
+   },
+   {
+    "id": "Gr_ymmQSSdQ",
+    "title": "Sleeping Bear Dunes, Fishtown & more | Epic Michigan Coast Road Trip",
+    "n": 133,
+    "t": 1368
+   }
+  ]
+ },
+ {
+  "name": "Gladstone lighthouse",
+  "town": "Gladstone",
+  "state": "Michigan",
+  "lat": 45.837,
+  "lng": -87.02,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 693
+   }
+  ]
+ },
+ {
+  "name": "Sand Point Lighthouse",
+  "town": "Escanaba",
+  "state": "Michigan",
+  "lat": 45.745,
+  "lng": -87.04,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour and eastern Upper Peninsula video.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 722
+   },
+   {
+    "id": "DmbWxT9b1XA",
+    "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures",
+    "n": 129,
+    "t": 1430
+   }
+  ]
+ },
+ {
+  "name": "Cana Island Lighthouse",
+  "town": "Baileys Harbor",
+  "state": "Wisconsin",
+  "lat": 45.088,
+  "lng": -87.047,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 779
+   }
+  ]
+ },
+ {
+  "name": "Sturgeon Bay lighthouses",
+  "town": "Sturgeon Bay",
+  "state": "Wisconsin",
+  "lat": 44.795,
+  "lng": -87.31,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 913
+   }
+  ]
+ },
+ {
+  "name": "Port Washington lighthouses",
+  "town": "Port Washington",
+  "state": "Wisconsin",
+  "lat": 43.388,
+  "lng": -87.868,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free",
+   "history"
+  ],
+  "blurb": "Featured in our Lake Michigan lighthouse tour.",
+  "videos": [
+   {
+    "id": "mJn3puxaBIY",
+    "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
+    "n": 36,
+    "t": 1008
+   }
+  ]
+ },
+ {
+  "name": "Dahl's Chainsaw Art (giant Bigfoot)",
+  "town": "Hill City",
+  "state": "South Dakota",
+  "lat": 43.932,
+  "lng": -103.575,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "quirky",
+   "free"
+  ],
+  "blurb": "Featured in our South Dakota roadside attractions video.",
+  "videos": [
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 36
+   }
+  ]
+ },
+ {
+  "name": "Bicycle cluster sculpture",
+  "town": "Pringle",
+  "state": "South Dakota",
+  "lat": 43.61,
+  "lng": -103.594,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "quirky",
+   "free"
+  ],
+  "blurb": "Featured in our South Dakota roadside attractions video.",
+  "videos": [
+   {
+    "id": "JC_dKyyPZDc",
+    "title": "The Best Roadside Attractions in South Dakota",
+    "n": 13,
+    "t": 215
+   }
+  ]
+ },
+ {
+  "name": "Red Wing Shoe Museum and Pottery Museum",
+  "town": "Red Wing",
+  "state": "Minnesota",
+  "lat": 44.566,
+  "lng": -92.534,
+  "kind": "stop",
+  "hours": 2,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our Minnesota Great River Road video.",
+  "videos": [
+   {
+    "id": "EUoQbbTiEmo",
+    "title": "Hidden Gems along Minnesota's Great River Road",
+    "n": 79,
+    "t": 110
+   }
+  ]
+ },
+ {
+  "name": "Lake City, birthplace of waterskiing",
+  "town": "Lake City",
+  "state": "Minnesota",
+  "lat": 44.449,
+  "lng": -92.268,
+  "kind": "stop",
+  "hours": 2,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our Minnesota Great River Road video.",
+  "videos": [
+   {
+    "id": "EUoQbbTiEmo",
+    "title": "Hidden Gems along Minnesota's Great River Road",
+    "n": 79,
+    "t": 368
+   }
+  ]
+ },
+ {
+  "name": "Pickwick Mill",
+  "town": "Pickwick",
+  "state": "Minnesota",
+  "lat": 43.98,
+  "lng": -91.493,
+  "kind": "stop",
+  "hours": 2,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our Minnesota Great River Road video.",
+  "videos": [
+   {
+    "id": "EUoQbbTiEmo",
+    "title": "Hidden Gems along Minnesota's Great River Road",
+    "n": 79,
+    "t": 1019
+   }
+  ]
+ },
+ {
+  "name": "Genoa fish hatchery and Lock and Dam 8",
+  "town": "Genoa",
+  "state": "Wisconsin",
+  "lat": 43.576,
+  "lng": -91.23,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 86
+   }
+  ]
+ },
+ {
+  "name": "Sunny the Sunfish",
+  "town": "Onalaska",
+  "state": "Wisconsin",
+  "lat": 43.884,
+  "lng": -91.235,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 501
+   }
+  ]
+ },
+ {
+  "name": "Perrot State Park",
+  "town": "Trempealeau",
+  "state": "Wisconsin",
+  "lat": 44.02,
+  "lng": -91.475,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 582
+   }
+  ]
+ },
+ {
+  "name": "Prairie Moon Sculpture Garden",
+  "town": "Cochrane",
+  "state": "Wisconsin",
+  "lat": 44.232,
+  "lng": -91.85,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 670
+   }
+  ]
+ },
+ {
+  "name": "Nelson Cheese Factory",
+  "town": "Nelson",
+  "state": "Wisconsin",
+  "lat": 44.42,
+  "lng": -92.005,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 791
+   }
+  ]
+ },
+ {
+  "name": "Laura Ingalls Wilder Museum",
+  "town": "Pepin",
+  "state": "Wisconsin",
+  "lat": 44.441,
+  "lng": -92.148,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 970
+   }
+  ]
+ },
+ {
+  "name": "Stockholm Pie and General Store",
+  "town": "Stockholm",
+  "state": "Wisconsin",
+  "lat": 44.483,
+  "lng": -92.267,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 1210
+   }
+  ]
+ },
+ {
+  "name": "Great River Road Interpretive Center",
+  "town": "Prescott",
+  "state": "Wisconsin",
+  "lat": 44.749,
+  "lng": -92.803,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "outdoors"
+  ],
+  "blurb": "Featured in our northern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "C8wsw0loqUk",
+    "title": "The BEST of Wisconsin's Great River Road - what to eat see and do",
+    "n": 70,
+    "t": 1368
+   }
+  ]
+ },
+ {
+  "name": "Dickeyville Grotto",
+  "town": "Dickeyville",
+  "state": "Wisconsin",
+  "lat": 42.627,
+  "lng": -90.592,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our southern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "_3QGLhtWztM",
+    "title": "Exploring Hidden Gems on the Great River Road - Southern Wisconsin",
+    "n": 71,
+    "t": 60
+   }
+  ]
+ },
+ {
+  "name": "National Brewery Museum and Potosi Brewery",
+  "town": "Potosi",
+  "state": "Wisconsin",
+  "lat": 42.683,
+  "lng": -90.714,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our southern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "_3QGLhtWztM",
+    "title": "Exploring Hidden Gems on the Great River Road - Southern Wisconsin",
+    "n": 71,
+    "t": 136
+   }
+  ]
+ },
+ {
+  "name": "Wyalusing State Park",
+  "town": "Bagley",
+  "state": "Wisconsin",
+  "lat": 42.98,
+  "lng": -91.12,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our southern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "_3QGLhtWztM",
+    "title": "Exploring Hidden Gems on the Great River Road - Southern Wisconsin",
+    "n": 71,
+    "t": 1031
+   }
+  ]
+ },
+ {
+  "name": "Villa Louis",
+  "town": "Prairie du Chien",
+  "state": "Wisconsin",
+  "lat": 43.05,
+  "lng": -91.153,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "smalltown",
+   "history"
+  ],
+  "blurb": "Featured in our southern Wisconsin Great River Road video.",
+  "videos": [
+   {
+    "id": "_3QGLhtWztM",
+    "title": "Exploring Hidden Gems on the Great River Road - Southern Wisconsin",
+    "n": 71,
+    "t": 1253
+   }
+  ]
+ },
+ {
+  "name": "Mississippi Palisades State Park",
+  "town": "Savanna",
+  "state": "Illinois",
+  "lat": 42.135,
+  "lng": -90.16,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our northern Illinois Great River Road video.",
+  "videos": [
+   {
+    "id": "5X-_vAuIWIM",
+    "title": "Hidden Gems on the Great River Road in Northern Illinois - Fulton to Savannah",
+    "n": 74,
+    "t": 591
+   }
+  ]
+ },
+ {
+  "name": "Canal Park and the Aerial Lift Bridge",
+  "town": "Duluth",
+  "state": "Minnesota",
+  "lat": 46.783,
+  "lng": -92.093,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our North Shore video.",
+  "videos": [
+   {
+    "id": "rDx9jnOFPuw",
+    "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour",
+    "n": 192,
+    "t": 72
+   }
+  ]
+ },
+ {
+  "name": "Split Rock Lighthouse",
+  "town": "Two Harbors",
+  "state": "Minnesota",
+  "lat": 47.2,
+  "lng": -91.367,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our North Shore video.",
+  "videos": [
+   {
+    "id": "rDx9jnOFPuw",
+    "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour",
+    "n": 192,
+    "t": 324
+   }
+  ]
+ },
+ {
+  "name": "Palisade Head",
+  "town": "Silver Bay",
+  "state": "Minnesota",
+  "lat": 47.322,
+  "lng": -91.209,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our North Shore video.",
+  "videos": [
+   {
+    "id": "rDx9jnOFPuw",
+    "title": "Discover the 10 Best things to do on Minnesota's North Shore on a Lake Superior Circle Tour",
+    "n": 192,
+    "t": 541
+   }
+  ]
+ },
+ {
+  "name": "Grand Portage National Monument",
+  "town": "Grand Portage",
+  "state": "Minnesota",
+  "lat": 47.962,
+  "lng": -89.685,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "history"
+  ],
+  "blurb": "Featured in our Grand Marais to Thunder Bay video.",
+  "videos": [
+   {
+    "id": "I-r3HwjZN3I",
+    "title": "Exploring Forts & Falls | Grand Marais to Thunder Bay | Lake Superior Circle Tour day 2 | Kakabeka",
+    "n": 191,
+    "t": 202
+   }
+  ]
+ },
+ {
+  "name": "Ouimet Canyon Provincial Park",
+  "town": "Dorion",
+  "state": "Ontario",
+  "lat": 48.79,
+  "lng": -88.67,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Thunder Bay to Wawa video.",
+  "videos": [
+   {
+    "id": "LAcqRz0ojAs",
+    "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
+    "n": 190,
+    "t": 217
+   }
+  ]
+ },
+ {
+  "name": "Nipigon River Bridge lookout",
+  "town": "Nipigon",
+  "state": "Ontario",
+  "lat": 49.012,
+  "lng": -88.262,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Thunder Bay to Wawa video.",
+  "videos": [
+   {
+    "id": "LAcqRz0ojAs",
+    "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
+    "n": 190,
+    "t": 361
+   }
+  ]
+ },
+ {
+  "name": "Winnie the Pooh statue",
+  "town": "White River",
+  "state": "Ontario",
+  "lat": 48.592,
+  "lng": -85.278,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Thunder Bay to Wawa video.",
+  "videos": [
+   {
+    "id": "LAcqRz0ojAs",
+    "title": "Canadian Adventures | Exploring Thunder Bay to Wawa | Lake Superior Circle Tour",
+    "n": 190,
+    "t": 843
+   }
+  ]
+ },
+ {
+  "name": "Agawa Rock Pictographs",
+  "town": "Lake Superior Provincial Park",
+  "state": "Ontario",
+  "lat": 47.363,
+  "lng": -84.662,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "history"
+  ],
+  "blurb": "Featured in our Wawa to Grand Marais video.",
+  "videos": [
+   {
+    "id": "X1FX5Jv8qEk",
+    "title": "Discovering Lake Superiors treasures: Lake Superior Circle Tour - Wawa to Grand Marais",
+    "n": 189,
+    "t": 136
+   }
+  ]
+ },
+ {
+  "name": "Soo Locks and the Valley Camp ship museum",
+  "town": "Sault Ste. Marie",
+  "state": "Michigan",
+  "lat": 46.503,
+  "lng": -84.35,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "history"
+  ],
+  "blurb": "Featured in our Wawa to Grand Marais video.",
+  "videos": [
+   {
+    "id": "X1FX5Jv8qEk",
+    "title": "Discovering Lake Superiors treasures: Lake Superior Circle Tour - Wawa to Grand Marais",
+    "n": 189,
+    "t": 326
+   }
+  ]
+ },
+ {
+  "name": "Quincy Mine",
+  "town": "Hancock",
+  "state": "Michigan",
+  "lat": 47.137,
+  "lng": -88.575,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "outdoors"
+  ],
+  "blurb": "Featured in our Keweenaw Peninsula video.",
+  "videos": [
+   {
+    "id": "N8LO9RaLG3Y",
+    "title": "The best of the Keweenaw Peninsula | What to do, see & eat | Lake Superior Circle tour",
+    "n": 187,
+    "t": 165
+   }
+  ]
+ },
+ {
+  "name": "Eagle Harbor Lighthouse",
+  "town": "Eagle Harbor",
+  "state": "Michigan",
+  "lat": 47.46,
+  "lng": -88.159,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "outdoors"
+  ],
+  "blurb": "Featured in our Keweenaw Peninsula video.",
+  "videos": [
+   {
+    "id": "N8LO9RaLG3Y",
+    "title": "The best of the Keweenaw Peninsula | What to do, see & eat | Lake Superior Circle tour",
+    "n": 187,
+    "t": 403
+   }
+  ]
+ },
+ {
+  "name": "Delaware Copper Mine",
+  "town": "Mohawk",
+  "state": "Michigan",
+  "lat": 47.42,
+  "lng": -88.11,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "outdoors"
+  ],
+  "blurb": "Featured in our Keweenaw Peninsula video.",
+  "videos": [
+   {
+    "id": "N8LO9RaLG3Y",
+    "title": "The best of the Keweenaw Peninsula | What to do, see & eat | Lake Superior Circle tour",
+    "n": 187,
+    "t": 506
+   }
+  ]
+ },
+ {
+  "name": "Copper Harbor",
+  "town": "Copper Harbor",
+  "state": "Michigan",
+  "lat": 47.468,
+  "lng": -87.888,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "history",
+   "outdoors"
+  ],
+  "blurb": "Featured in our Keweenaw Peninsula video.",
+  "videos": [
+   {
+    "id": "N8LO9RaLG3Y",
+    "title": "The best of the Keweenaw Peninsula | What to do, see & eat | Lake Superior Circle tour",
+    "n": 187,
+    "t": 793
+   }
+  ]
+ },
+ {
+  "name": "SS Meteor whaleback ship and Superior Entry Lighthouse",
+  "town": "Superior",
+  "state": "Wisconsin",
+  "lat": 46.72,
+  "lng": -92.06,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "history",
+   "outdoors"
+  ],
+  "blurb": "Featured in our Lake Superior southern shore video.",
+  "videos": [
+   {
+    "id": "sPDzRbHB6C0",
+    "title": "The Best of Lake Superior's Southern Shores | Lake Superior Circle Tour | Copper Falls, Ashland Murals",
+    "n": 186,
+    "t": 566
+   }
+  ]
+ },
+ {
+  "name": "Kitch-iti-kipi (Big Spring)",
+  "town": "Manistique",
+  "state": "Michigan",
+  "lat": 46.004,
+  "lng": -86.382,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "history"
+  ],
+  "blurb": "Featured in our eastern Upper Peninsula video.",
+  "videos": [
+   {
+    "id": "DmbWxT9b1XA",
+    "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures",
+    "n": 129,
+    "t": 920
+   }
+  ]
+ },
+ {
+  "name": "Fayette Historic State Park",
+  "town": "Garden",
+  "state": "Michigan",
+  "lat": 45.72,
+  "lng": -86.665,
+  "kind": "stop",
+  "hours": 1.5,
+  "tags": [
+   "outdoors",
+   "history"
+  ],
+  "blurb": "Featured in our eastern Upper Peninsula video.",
+  "videos": [
+   {
+    "id": "DmbWxT9b1XA",
+    "title": "The Best things to do on the East side of Michigan's Upper Peninsula - Trolls and Treasures",
+    "n": 129,
+    "t": 1067
+   }
+  ]
+ },
+ {
+  "name": "Tunnel of Trees and Good Hart",
+  "town": "Good Hart",
+  "state": "Michigan",
+  "lat": 45.55,
+  "lng": -85.105,
+  "kind": "stop",
+  "hours": 1,
+  "tags": [
+   "outdoors",
+   "smalltown"
+  ],
+  "blurb": "Featured in our Tip of the Mitt road trip.",
+  "videos": [
+   {
+    "id": "FXefk3UFMVQ",
+    "title": "Road Tripping the Tip of the Mitt | Petoskey, Harbor Springs & More",
+    "n": 131,
+    "t": 549
+   }
+  ]
+ },
+ {
+  "name": "Garden of the Gods",
+  "town": "Herod",
+  "state": "Illinois",
+  "lat": 37.602,
+  "lng": -88.378,
+  "kind": "stop",
+  "hours": 3,
+  "tags": [
+   "outdoors",
+   "free"
+  ],
+  "blurb": "Featured in our Illinois parks video.",
+  "videos": [
+   {
+    "id": "sFioftb3QMA",
+    "title": "Exploring Illinois top parks: Garden of the Gods and Starved Rock State Park",
+    "n": 145,
+    "t": 433
+   }
+  ]
  }
 ];
 // Videos not tied to one spot (road trips, round-ups, events whose location is not in the title).
 window.MORE_VIDEOS = [
- {
-  "id": "JC_dKyyPZDc",
-  "title": "The Best Roadside Attractions in South Dakota",
-  "n": 13
- },
- {
-  "id": "-hBEK6pmJ-w",
-  "title": "The 7 most Beautiful places in Wisconsin you need to visit!",
-  "n": 17
- },
- {
-  "id": "mJn3puxaBIY",
-  "title": "The Most Beautiful Lighthouses Around Lake Michigan (Hidden Gems!)",
-  "n": 36
- },
  {
   "id": "rKQgHXHLJWI",
   "title": "How Becoming Empty Nesters Turned Into a YouTube Channel",
   "n": 46
  },
  {
-  "id": "mVP17R47VBA",
-  "title": "Top 7 Coolest Places to Visit in Wisconsin!",
-  "n": 65
- },
- {
   "id": "4X-9Mv-t4V0",
   "title": "Exploring Hidden Treasures in a Small Town!",
   "n": 75
- },
- {
-  "id": "3GucEPi7UbM",
-  "title": "Exploring the BEST State Parks in Wisconsin | Waterfalls, Lakes & Hikes",
-  "n": 88
- },
- {
-  "id": "7YQdI_xFFsA",
-  "title": "Waterfall tour of Upper Michigan - Hidden Gems and Popular Falls",
-  "n": 91
- },
- {
-  "id": "HKvb-r-fvSQ",
-  "title": "Best Hidden and Weird Attractions in Wisconsin",
-  "n": 105
  },
  {
   "id": "jl5Kt3hd4KU",
@@ -6653,11 +8657,6 @@ window.MORE_VIDEOS = [
   "id": "UNLlrt5b8-o",
   "title": "Finding Parks Canada Red Chairs along Lake Superior",
   "n": 141
- },
- {
-  "id": "d-uK4j8E1GY",
-  "title": "The Ultimate Guide to Lake Superior's Waterfalls - Chasing Cascades on the Lake Superior Circle Tour",
-  "n": 148
  },
  {
   "id": "I3iS6AOK6p0",

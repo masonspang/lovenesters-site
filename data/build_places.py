@@ -304,6 +304,41 @@ def main():
         if spots:
             p['spots'] = spots
         out.append(p)
+    # Places inside compilation videos (from chapters and description links): see data/stops.py.
+    import sys
+    sys.path.insert(0, HERE)
+    from stops import STOPS
+    by_name = {p['name']: p for p in out}
+    def secs(ts):
+        n = 0
+        for part in ts.split(':'):
+            n = n * 60 + int(part)
+        return n
+    for vid, (what, tags, hours, rows) in STOPS.items():
+        assert vid in titles, vid
+        used.add(vid)
+        for name, town, state, lat, lng, ts, at in rows:
+            if at:
+                assert at in by_name, (vid, at)
+                p = by_name[at]
+            elif name in by_name:
+                p = by_name[name]
+            else:
+                p = {'name': name, 'town': town, 'state': state, 'lat': lat, 'lng': lng, 'kind': 'stop', 'hours': hours,
+                     'tags': tags.split(), 'blurb': '', 'whats': [], 'videos': []}
+                out.append(p)
+                by_name[name] = p
+            if p.get('kind') == 'stop' and what not in p['whats']:
+                p['whats'].append(what)
+                w = p['whats']; p['blurb'] = 'Featured in our ' + (w[0] if len(w) == 1 else ', '.join(w[:-1]) + ' and ' + w[-1]) + '.'
+            if not any(v['id'] == vid for v in p['videos']):
+                p['videos'].append({'id': vid, 'title': titles[vid], 'n': order.get(vid, 9999), 't': secs(ts),
+                                    'chapter': name if at or p.get('kind') != 'stop' else None})
+            for v in p['videos']:
+                if v.get('chapter') is None:
+                    v.pop('chapter', None)
+    for p in out:
+        p.pop('whats', None)
     # Spread the many Dells-area pins in a small ring so each one can be clicked.
     import math
     ring = [p for p in out if p['town'] in ('Wisconsin Dells', 'Lake Delton') and p['name'] != 'Wisconsin Dells']

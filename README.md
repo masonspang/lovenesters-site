@@ -47,3 +47,15 @@ The player loads the channel's uploads playlist (`UU` + channel id), so it alway
 - Media kit stats (12.6K subscribers, 100K views a month, 2.5M total) are in `KIT` at the top of partners.js. Update them from YouTube Studio.
 - `data/build_recs.py` reads a Google Takeout "video metadata" folder and writes `data/recs.json` (every business linked in the video descriptions) and `data/recordings.json` (video recording locations). Re-run it with a new Takeout export, then `build_places.py` and `build_guides.py`.
 - The map panel and guides show "Places we recommend" from recs.json. Guides are built for places with 2+ videos or 4+ recommended spots.
+
+## Places inside compilation videos
+
+Some videos visit many places (state parks tours, waterfall tours, Great River Road and Lake Superior road trips).
+`data/stops.py` lists each place in those videos, taken from the chapter list and the "places we visited" links in the
+video description (Google Takeout). `build_places.py` turns each row into its own map pin, or adds the video to an
+existing place, with a link that starts the video at that chapter. Places with 2 or more videos get a guide.
+
+To add one: put a row in `STOPS` (name, town, state, lat, lng, chapter time, existing place or None), then run
+`python3 data/build_places.py && python3 data/build_guides.py`.
+
+Still to place (chapters too vague, no links): see `UNPLACED` in `data/stops.py`.

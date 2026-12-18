@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261218b">
+<link rel="stylesheet" href="../styles.css?v=20261218d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TouristDestination", "name": "Washington Island", "description": "Door County's magical island.", "address": {"@type": "PostalAddress", "addressLocality": "Washington Island", "addressRegion": "Wisconsin"}, "geo": {"@type": "GeoCoordinates", "latitude": 45.385, "longitude": -86.9}}</script>
 </head>
 <body>
@@ -51,7 +51,7 @@
   <div class="wrap ggrid">
     <article class="gmain">
       <div class="gplayer player">
-        <a class="facade" href="https://www.youtube.com/watch?v=BsdnRVN8R5E" target="_blank" rel="noopener" data-id="BsdnRVN8R5E" aria-label="Play: Discover Wisconsins magical island in Door County - Washington Island">
+        <a class="facade" href="https://www.youtube.com/watch?v=BsdnRVN8R5E" target="_blank" rel="noopener" data-id="BsdnRVN8R5E" data-t="" aria-label="Play: Discover Wisconsins magical island in Door County - Washington Island">
           <img src="https://i.ytimg.com/vi/BsdnRVN8R5E/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
           <span class="play"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
           <span class="cap">Discover Wisconsins magical island in Door County - Washington Island</span>
@@ -77,10 +77,10 @@
           <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Washington+Island,+Washington+Island,+Wisconsin" target="_blank" rel="noopener">Directions</a>
         </div>
       </div>
-      <div class="gbox nearby"><h3>Nearby stops we love</h3><ul><li><span>35 min</span><span class="nb"><a href="door-county.html">Door County</a><small>Fish Creek</small></span></li>
-<li><span>1.5 hr</span><span class="nb"><a href="sleeping-bear-dunes-and-fishtown.html">Sleeping Bear Dunes and Fishtown</a><small>Leland</small></span></li>
-<li><span>1.5 hr</span><span class="nb"><a href="pictured-rocks.html">Pictured Rocks</a><small>Munising</small></span></li>
-<li><span>2 hr</span><span class="nb"><a href="charlevoix.html">Charlevoix</a><small>Charlevoix</small></span></li></ul></div>
+      <div class="gbox nearby"><h3>Nearby stops we love</h3><ul><li><span>5 min</span><span class="nb"><a href="../map.html">Rock Island State Park</a><small>Washington Island</small></span></li>
+<li><span>15 min</span><span class="nb"><a href="../map.html">Newport State Park</a><small>Ellison Bay</small></span></li>
+<li><span>30 min</span><span class="nb"><a href="peninsula-state-park.html">Peninsula State Park</a><small>Fish Creek</small></span></li>
+<li><span>30 min</span><span class="nb"><a href="../map.html">Cana Island Lighthouse</a><small>Baileys Harbor</small></span></li></ul></div>
       <div class="gbox gcta"><h3>Make it a trip</h3><p>Build a LoveNesters-approved itinerary that includes this stop.</p><a class="btn btn-heart" href="../plan.html">Plan my trip</a></div>
     </aside>
   </div>
@@ -88,14 +88,14 @@
 <section class="band nlband"><div class="wrap nlwrap"><div><h2>Get our weekly Midwest pick</h2><p>New guides and adventures in your inbox once a week.</p></div><div data-nl-slot></div></div></section>
 
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261218b" data-root="../"></script>
+<script src="../site.js?v=20261218d" data-root="../"></script>
 <script>
 { // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');
   if (f && !/claude|claudeusercontent/.test(location.hostname)) f.addEventListener('click', ev => {
     ev.preventDefault();
     const i = document.createElement('iframe');
-    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1';
+    i.src = 'https://www.youtube-nocookie.com/embed/' + f.dataset.id + '?autoplay=1' + (f.dataset.t ? '&start=' + f.dataset.t : '');
     i.title = f.getAttribute('aria-label'); i.allow = 'autoplay; encrypted-media; picture-in-picture'; i.allowFullscreen = true;
     f.parentNode.replaceChildren(i);
   });

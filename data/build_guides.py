@@ -19,15 +19,12 @@ TIPS = {
 # Header photo for a guide, keyed by the place name. Values are classes in styles.css (ph-waterpark, ph-couple, ph-dragon);
 # photos live in images/road-*.jpg. Add a new one by dropping in a photo and a matching .ph-* class.
 PHOTOS = {
-    "Noah's Ark and Mt. Olympus": 'ph-waterpark',
     'Wisconsin Dells': 'ph-jetboat',
     'Kalahari Resort': 'ph-indoorpark',
-    'Trainfest': 'ph-trainfest',
-    'Sheboygan and Kohler': 'ph-sheboygan',
     'Custer State Park': 'ph-sylvanlake',
     'Dells resorts and unique stays': 'ph-dragonstatue',
 }
-INDEX_PHOTO = 'ph-waterpark'
+INDEX_PHOTO = 'ph-indoorpark'
 
 TAGS = {'outdoors': 'Outdoors and hikes', 'water': 'On the water', 'art': 'Art', 'food': 'Food and treats',
         'quirky': 'Quirky and one-of-a-kind', 'history': 'History and museums', 'family': 'Bringing the grandkids',
@@ -87,7 +84,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261218l">
+<link rel="stylesheet" href="../styles.css?v=20261218o">
 {extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -102,7 +99,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 </nav>
 {body}
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261218l" data-root="../"></script>
+<script src="../site.js?v=20261218o" data-root="../"></script>
 <script>
 {{ // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');
@@ -234,12 +231,12 @@ def main():
 <header class="band pagehead ghead photohead {INDEX_PHOTO}">
   <div class="wrap">
     <h1>Travel guides</h1>
-    <p>{len(cards)} destination guides built from our videos, with what to see, how long to plan and nearby stops. Pick a place to start.</p>
+    <p>Destination guides built from our videos, with what to see, how long to plan and nearby stops, are on the way.</p>
   </div>
 </header>
 <main class="band" id="main"><div class="wrap">
-<aside class="soon"><div><h2>More guides coming soon</h2><p>What would help you plan your next adventure? Weekend itineraries, food tours, hobby trips, rainy-day ideas? Tell us what guides you'd like and we'll make them.</p></div><a class="btn btn-heart" href="mailto:lovenestersadventures@gmail.com?subject=Guide%20idea">Email lovenestersadventures@gmail.com</a></aside>
-{grid}</div></main>
+<aside class="soon"><div><h2>Guides coming soon</h2><p>What would help you plan your next adventure? Weekend itineraries, food tours, hobby trips, rainy-day ideas? Tell us what guides you'd like and we'll make them.</p></div><a class="btn btn-heart" href="mailto:lovenestersadventures@gmail.com?subject=Guide%20idea">Email lovenestersadventures@gmail.com</a></aside>
+</div></main>
 '''
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page(
         'Travel guides | LoveNesters', f'{len(cards)} Midwest destination guides from Jeff and Debbye of LoveNesters.',

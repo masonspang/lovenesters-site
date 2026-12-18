@@ -1,6 +1,6 @@
 {
   // Same form service as the contact form: paste a Formspree (or similar) URL here to receive inquiries by email.
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = 'https://formspree.io/f/mvkrbdzl';
   const EMAIL = 'lovenestersadventures@gmail.com';
 
   const places = window.PLACES || [];
@@ -75,6 +75,7 @@
     try {
       const data = new FormData(form);
       data.append('interests', picked.join(', '));
+      data.append('_subject', 'Partnership inquiry from ' + val('p-biz'));
       const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error();
       form.reset(); picked = []; drawChips();

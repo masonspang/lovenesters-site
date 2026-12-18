@@ -64,11 +64,27 @@
   document.getElementById('yr').textContent = new Date().getFullYear();
 }
 
-// ---- animated logo in the hero: plays once, then offers a replay ----
+// ---- hero: the animated logo plays once, then fades to a photo slideshow ----
 (() => {
   const v = document.querySelector('.intro'), b = document.querySelector('.replay');
+  const slides = [...document.querySelectorAll('.slides img')];
   if (!v) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.currentTime = 11.3; b.hidden = false; }
-  v.addEventListener('ended', () => { b.hidden = false; });
-  b.addEventListener('click', () => { b.hidden = true; v.currentTime = 0; v.play(); });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timer = 0, i = 0;
+  const show = n => { slides[i]?.classList.remove('on'); i = n % slides.length; slides[i]?.classList.add('on'); };
+  const toPhotos = () => {
+    clearTimeout(fallback);
+    v.classList.add('gone'); b.hidden = false;
+    clearInterval(timer);
+    if (!still && slides.length > 1) timer = setInterval(() => show(i + 1), 5500);
+  };
+  // If the video can't autoplay (or fails to load), go straight to the photos.
+  const fallback = setTimeout(() => { if (v.paused || v.ended) toPhotos(); }, 2500);
+  v.addEventListener('ended', () => setTimeout(toPhotos, 600));
+  v.addEventListener('error', toPhotos);
+  if (still) { v.removeAttribute('autoplay'); v.pause(); toPhotos(); }
+  b.addEventListener('click', () => {
+    clearInterval(timer); b.hidden = true; show(0);
+    v.classList.remove('gone'); v.currentTime = 0; v.play().catch(toPhotos);
+  });
 })();

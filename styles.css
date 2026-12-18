@@ -496,3 +496,67 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .pthead .facts{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:600px){.pthead .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stamp img{width:40px;height:40px}.stamp-big img{width:60px;height:60px}.emptylogo{width:140px;height:auto;margin:0 auto 8px;display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.emptylogo,.stamp img,.stamp-big img){filter:invert(1)}}:root[data-theme=dark] :is(.emptylogo,.stamp img,.stamp-big img){filter:invert(1)}
+
+/* ---- photos (road-*.jpg): hero slideshow, photo bands, photo page headers ---- */
+.hero-art .slides{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#0a4a72;box-shadow:0 10px 30px rgb(0 0 0 / .25)}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.slides img.on{opacity:1}
+.hero-art .intro{position:absolute;inset:0;height:100%;transition:opacity .9s ease}
+.hero-art .intro.gone{opacity:0;pointer-events:none}
+.portrait picture img{aspect-ratio:4/3;object-fit:cover;object-position:45% 40%;border-radius:20px}
+.portrait{background:none;border-radius:20px}
+.photoband{position:relative;isolation:isolate;color:#fff;min-height:clamp(360px,48vw,560px);display:grid;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.photoband picture img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 35%}
+.photoband::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgb(6 38 58 / .88) 0%,rgb(6 38 58 / .6) 42%,rgb(6 38 58 / 0) 75%)}
+.photoband.pb-right::before{background:linear-gradient(270deg,rgb(6 38 58 / .88) 0%,rgb(6 38 58 / .6) 42%,rgb(6 38 58 / 0) 75%)}
+.photoband.pb-right picture img{object-position:35% 45%}
+.photoband .wrap>*{max-width:34rem}
+.photoband.pb-right .wrap{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.photoband h2{font-size:clamp(32px,4.4vw,52px);text-shadow:0 2px 12px rgb(0 0 0 / .35)}
+.photoband p{font-size:18px;color:#e6f4ff}
+.photoband .kicker{font-weight:800;color:var(--gold);margin-bottom:.4em}
+.photoband .btn-heart{background:var(--gold);color:#06263a;margin-top:10px}
+.photoband .btn-heart:hover{background:#8fd6ff}
+@media (max-width:700px){
+  .photoband{align-items:end}
+  .photoband::before,.photoband.pb-right::before{background:linear-gradient(0deg,rgb(6 38 58 / .92) 0%,rgb(6 38 58 / .7) 50%,rgb(6 38 58 / .1) 100%)}
+  .photoband.pb-right .wrap{align-items:flex-start;text-align:left}
+}
+.photohead{position:relative;isolation:isolate;color:var(--lake-ink);padding-block:clamp(40px,6vw,88px);
+  background:linear-gradient(90deg,rgb(6 38 58 / .92) 0%,rgb(6 38 58 / .72) 50%,rgb(6 38 58 / .25) 100%),var(--ph) var(--ph-pos,center)/cover no-repeat,var(--lake)}
+.photohead p{color:#e6f4ff}
+.photohead .kicker,.photohead .kicker a{color:var(--gold);font-weight:800}
+.photohead h1{text-shadow:0 2px 12px rgb(0 0 0 / .35)}
+.ph-couple{--ph:url(images/road-couple-1600.jpg);--ph-pos:70% 40%}
+.ph-waterpark{--ph:url(images/road-waterpark-1600.jpg);--ph-pos:70% 30%}
+.ph-dragon{--ph:url(images/road-dragon-1600.jpg);--ph-pos:60% 45%}
+@media (max-width:800px){
+  .ph-couple{--ph:url(images/road-couple-800.jpg)}.ph-waterpark{--ph:url(images/road-waterpark-800.jpg)}.ph-dragon{--ph:url(images/road-dragon-800.jpg)}
+  .photohead{background:linear-gradient(0deg,rgb(6 38 58 / .9),rgb(6 38 58 / .65)),var(--ph) var(--ph-pos,center)/cover no-repeat,var(--lake)}
+}
+.duo img{object-position:50% 40%}
+.pthead.photohead .facts li{background:rgb(6 38 58 / .72);backdrop-filter:blur(4px)}
+.photoband .wrap{width:100%;box-sizing:border-box}
+.photoband picture img{object-position:50% 40%}
+.photoband.pb-right picture img{object-position:30% 35%}
+.ggal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.gtile{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:4/3;color:#fff;text-decoration:none;box-shadow:0 6px 18px rgb(0 0 0 / .15)}
+.gtile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gtile:hover img,.gtile:focus-visible img{transform:scale(1.05)}
+.gtile span{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;font-weight:800;background:linear-gradient(0deg,rgb(6 38 58 / .85),transparent)}
+@media (max-width:1000px){.ggal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.ggal{grid-template-columns:minmax(0,1fr)}}
+.portrait picture img{object-position:50% 50%}
+.ph-indoorpark{--ph:url(images/road-indoorpark-1600.jpg);--ph-pos:50% 40%}
+.ph-trainfest{--ph:url(images/road-trainfest-1600.jpg);--ph-pos:60% 30%}
+.ph-forevertron{--ph:url(images/road-forevertron-1600.jpg);--ph-pos:50% 35%}
+.ph-sheboygan{--ph:url(images/road-sheboygan-1600.jpg);--ph-pos:60% 30%}
+.ph-jetboat{--ph:url(images/road-jetboat-1600.jpg);--ph-pos:50% 40%}
+.ph-dragonstatue{--ph:url(images/road-dragonstatue-1600.jpg);--ph-pos:50% 40%}
+.ph-sylvanlake{--ph:url(images/road-sylvanlake-1600.jpg);--ph-pos:50% 55%}
+.ph-cheers{--ph:url(images/road-cheers-1600.jpg);--ph-pos:50% 40%}
+@media (max-width:800px){
+  .ph-indoorpark{--ph:url(images/road-indoorpark-800.jpg)}.ph-trainfest{--ph:url(images/road-trainfest-800.jpg)}.ph-forevertron{--ph:url(images/road-forevertron-800.jpg)}
+  .ph-sheboygan{--ph:url(images/road-sheboygan-800.jpg)}.ph-jetboat{--ph:url(images/road-jetboat-800.jpg)}.ph-dragonstatue{--ph:url(images/road-dragonstatue-800.jpg)}
+  .ph-sylvanlake{--ph:url(images/road-sylvanlake-800.jpg)}.ph-cheers{--ph:url(images/road-cheers-800.jpg)}
+}

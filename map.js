@@ -3,7 +3,8 @@
   const more = window.MORE_VIDEOS || [];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const canEmbed = !/claude|claudeusercontent/.test(location.hostname);
-  const watchUrl = v => v.short ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id;
+  const watchUrl = v => v.short ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id + (v.t ? '&t=' + v.t + 's' : '');
+  const mmss = t => Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0');
   const mapsUrl = p => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.name + ', ' + p.town + ', ' + p.state);
   const NS = 'http://www.w3.org/2000/svg';
   const HEART = 'M0 0c-9-6-14-11-14-17a7 7 0 0 1 14-3 7 7 0 0 1 14 3c0 6-5 11-14 17z';
@@ -77,8 +78,8 @@
         <a class="btn btn-heart" href="plan.html">Plan a trip for me</a>`;
       return;
     }
-    const vids = p.videos.map(v => `<li class="vrow"><a class="vid" href="${esc(watchUrl(v))}" target="_blank" rel="noopener" data-id="${esc(v.id)}" data-short="${v.short ? 1 : ''}">
-        <span class="vplay" aria-hidden="true">▶</span><span>${esc(v.title)}</span></a>${window.LN_SHARE_BTN ? window.LN_SHARE_BTN(watchUrl(v), v.title) : ''}</li>`).join('');
+    const vids = p.videos.map(v => `<li class="vrow"><a class="vid" href="${esc(watchUrl(v))}" target="_blank" rel="noopener" data-id="${esc(v.id)}" data-t="${v.t || ''}" data-short="${v.short ? 1 : ''}">
+        <span class="vplay" aria-hidden="true">▶</span><span>${esc(v.title)}${v.t ? `<small class="vch">Starts at ${mmss(v.t)}${v.chapter ? ': ' + esc(v.chapter) : ''}</small>` : ''}</span></a>${window.LN_SHARE_BTN ? window.LN_SHARE_BTN(watchUrl(v), v.title) : ''}</li>`).join('');
     panel.innerHTML = `
       <p class="ptag">${esc(p.town)}, ${esc(p.state)}</p>
       <h3>${esc(p.name)}</h3>
@@ -98,7 +99,7 @@
     e.preventDefault();
     const box = document.getElementById('pframe');
     const f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.dataset.id) + '?autoplay=1';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.dataset.id) + '?autoplay=1' + (a.dataset.t ? '&start=' + a.dataset.t : '');
     f.title = a.textContent.trim();
     f.allow = 'autoplay; encrypted-media; picture-in-picture';
     f.allowFullscreen = true;

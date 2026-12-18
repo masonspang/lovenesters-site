@@ -23,12 +23,12 @@
   for (const v of more) all.push({ ...v, place: null });
   const seen = new Set();
   // newest uploads first (n = 0 is the newest, from data/videos.txt), at most 2 per town so the picks cover different trips
-  const matches = all.filter(v => season.match.test(v.title) && !(season.skip && season.skip.test(v.title)) && !seen.has(v.id) && seen.add(v.id))
+  const matches = all.filter(v => season.match.test(v.title) && !(season.skip && season.skip.test(v.title)) && !(season.skipIds || []).includes(v.id) && !seen.has(v.id) && seen.add(v.id))
     .sort((a, b) => (a.n ?? 9999) - (b.n ?? 9999));
   const perTown = new Map(), picks = [];
   for (const v of matches) {
     const k = v.place ? v.place.town : v.id, c = perTown.get(k) || 0;
-    if (c < 2 && picks.length < 6) { perTown.set(k, c + 1); picks.push(v); }
+    if (c < (season.perTown || 2) && picks.length < (season.limit || 6)) { perTown.set(k, c + 1); picks.push(v); }
   }
 
   const box = document.getElementById('season');

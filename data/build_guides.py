@@ -87,7 +87,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261218k">
+<link rel="stylesheet" href="../styles.css?v=20261218l">
 {extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -102,7 +102,7 @@ def page(title, desc, search, body, cur, extra_head=''):
 </nav>
 {body}
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261218k" data-root="../"></script>
+<script src="../site.js?v=20261218l" data-root="../"></script>
 <script>
 {{ // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');

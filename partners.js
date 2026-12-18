@@ -17,7 +17,7 @@
   const draw = k => {
     document.getElementById('facts').innerHTML = [
       [k.subscribers, 'YouTube subscribers'], [k.monthlyViews, k.monthlyLabel || 'average views a month'], [k.totalViews, 'total views'],
-      [k.videos, 'videos published'], [places.length, 'places on our map'], ['Weekly', 'new episodes']
+      [k.videos, 'videos published'], ['Weekly', 'new episodes']
     ].map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('');
   };
   draw(KIT);

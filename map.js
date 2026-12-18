@@ -121,10 +121,9 @@
   const plist = document.getElementById('plist');
   // grouped by state; Wisconsin is split into its busiest areas plus the rest
   const AREAS = [
-    ['Wisconsin Dells area', 43.6, -89.78, 25],
+    ['Wisconsin Dells', 43.6, -89.78, 25],
     ['Madison area', 43.07, -89.4, 30],
     ['Milwaukee area', 43.04, -87.95, 35],
-    ['Lake Geneva area', 42.6, -88.5, 25],
   ];
   const kmTo = (p, lat, lng) => {
     const r = Math.PI / 180, x = (lng - p.lng) * r * Math.cos((lat + p.lat) / 2 * r), y = (lat - p.lat) * r;
@@ -132,11 +131,10 @@
   };
   const area = p => {
     if (p.state !== 'Wisconsin') return null;
-    if (p.lat > 44.65 && p.lng > -87.75) return 'Door County';
     const hit = AREAS.find(([, lat, lng, km]) => kmTo(p, lat, lng) <= km);
     return hit ? hit[0] : p.lat >= 44.3 ? 'Northern Wisconsin' : 'Southern Wisconsin';
   };
-  const AREA_ORDER = ['Wisconsin Dells area', 'Madison area', 'Milwaukee area', 'Lake Geneva area', 'Door County', 'Northern Wisconsin', 'Southern Wisconsin'];
+  const AREA_ORDER = ['Wisconsin Dells', 'Madison area', 'Milwaukee area', 'Northern Wisconsin', 'Southern Wisconsin'];
   const openGroups = new Set();
   const card = ([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">

@@ -2,7 +2,7 @@
   // ---- Settings to change when this goes live ----
   const CHANNEL_ID = 'UCCRDJuXPxbl6-imnFS16xlw';
   // Paste a Formspree (or similar) endpoint here to make the contact form deliver email.
-  const FORM_ENDPOINT = '';
+  const FORM_ENDPOINT = 'https://formspree.io/f/mvkrbdzl';
 
   // ---- States ("Where we roam") ----
   const states = [
@@ -52,7 +52,8 @@
       return;
     }
     try {
-      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      const fd = new FormData(form); fd.append('_subject', 'Website message from ' + name);
+      const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error();
       form.reset();
       status.textContent = 'Thanks! Your message is on its way to Jeff and Debbye.';

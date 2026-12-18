@@ -584,3 +584,16 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .soon h2{margin:0 0 .2em;font-size:clamp(24px,3vw,32px)}
 .soon p{margin:0;max-width:60ch;color:#0b3550}
 .soon .btn-heart{background:#06263a;color:#fff}
+/* banners: keep whole heads in frame (taller on desktop; photo shown uncropped above the text on phones) */
+.photohead{min-height:clamp(320px,34vw,470px);display:flex;align-items:center}
+.photohead>.wrap{width:100%}
+.ph-couple{--ph-pos:50% 30%}.ph-waterpark{--ph-pos:60% 30%}.ph-trainfest{--ph-pos:60% 25%}
+@media (max-width:800px){
+  .photohead{display:block;min-height:0;padding-top:0;background:var(--lake)}
+  .photohead::before{content:"";display:block;aspect-ratio:16/9;margin:0 0 20px;background:var(--ph) center/cover no-repeat}
+  .photoband{display:block;min-height:0;padding:0 0 32px;background:#06263a}
+  .photoband::before,.photoband.pb-right::before{display:none}
+  .photoband picture img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/9;margin-bottom:20px}
+  .photoband .wrap{display:block!important;text-align:left!important}
+  .photoband h2{text-shadow:none}
+}

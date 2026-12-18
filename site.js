@@ -1,7 +1,7 @@
 {
   // Shared by every page: footer, newsletter signup and share buttons.
   // Settings to change when the site goes live:
-  const NEWSLETTER_ENDPOINT = ''; // e.g. a Mailchimp, Kit or Beehiiv form URL, or a Formspree URL
+  const NEWSLETTER_ENDPOINT = 'https://formspree.io/f/mvkrbdzl'; // e.g. a Mailchimp, Kit or Beehiiv form URL, or a Formspree URL
   const EMAIL = 'lovenestersadventures@gmail.com';
 
   const me = document.currentScript;
@@ -61,7 +61,8 @@
       return;
     }
     try {
-      const r = await fetch(NEWSLETTER_ENDPOINT, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      const fd = new FormData(f); fd.append('_subject', 'New email list signup');
+      const r = await fetch(NEWSLETTER_ENDPOINT, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error();
       f.reset();
       status.textContent = "You're in! Watch your inbox for our next adventure.";

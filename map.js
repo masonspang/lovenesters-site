@@ -137,6 +137,16 @@
   };
   const AREA_ORDER = ['Wisconsin Dells', 'Madison area', 'Milwaukee area', 'Door County', 'Northern Wisconsin', 'Southern Wisconsin'];
   const openGroups = new Set();
+  // a picture for each group: one of our own photos, or the thumbnail of a favorite episode there
+  const yt = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+  const PICS = {
+    Wisconsin: yt('-hBEK6pmJ-w'), 'Wisconsin Dells': 'images/road-waterpark-800.jpg', 'Madison area': yt('qdTq6r9MJss'),
+    'Milwaukee area': yt('hfk09UvIkBM'), 'Door County': yt('uycuHz1QF5o'), 'Northern Wisconsin': yt('sPDzRbHB6C0'),
+    'Southern Wisconsin': yt('ev4AH2t1CyA'), Michigan: yt('im8XWh1IdfY'), Minnesota: yt('rDx9jnOFPuw'),
+    'South Dakota': yt('9OMGOJWrZXU'), Iowa: yt('WqWYwPr7yJ4'), Illinois: yt('YUkQu_SfYbk'), Ontario: yt('LAcqRz0ojAs'),
+    Florida: yt('q8xPtI6iz7g'), Kentucky: yt('s4ACaUJTaj8'), Georgia: yt('PlC6tWaHSH4'), Indiana: yt('8iQXtose3F4'), Tennessee: yt('QNxDhksnyCA')
+  };
+  const pic = key => PICS[key] ? `<img class="gpic" src="${PICS[key]}" alt="" loading="lazy" onerror="this.remove()">` : '';
   const card = ([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">
         <b>${esc(p.name)}</b>
@@ -145,7 +155,7 @@
       </button>`;
   const group = (key, label, items, cls) => `
     <details class="pgroup ${cls}" data-g="${esc(key)}"${openGroups.has(key) ? ' open' : ''}>
-      <summary>${esc(label)} <span>${items.length}</span></summary>
+      <summary>${pic(key)}<b>${esc(label)}</b> <span>${items.length}</span></summary>
       <div class="plist">${items.map(card).join('')}</div>
     </details>`;
   function renderList() {
@@ -160,7 +170,7 @@
       if (st !== 'Wisconsin') return group(st, st, items, 'pstate');
       const subs = AREA_ORDER.map(a => [a, items.filter(([p]) => area(p) === a)]).filter(([, l]) => l.length);
       return `<details class="pgroup pstate" data-g="Wisconsin"${openGroups.has('Wisconsin') ? ' open' : ''}>
-        <summary>Wisconsin <span>${items.length}</span></summary>
+        <summary>${pic('Wisconsin')}<b>Wisconsin</b> <span>${items.length}</span></summary>
         ${subs.map(([a, l]) => group(a, a, l, 'parea')).join('')}
       </details>`;
     }).join('');

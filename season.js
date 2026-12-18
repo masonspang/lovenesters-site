@@ -33,8 +33,6 @@
 
   const box = document.getElementById('season');
   if (box && picks.length) {
-    const kick = document.querySelector('.hero .kicker');
-    if (kick) kick.textContent = season.kicker;
     box.innerHTML = `
       <div class="wrap">
         <div class="shead">

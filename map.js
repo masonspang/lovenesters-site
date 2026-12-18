@@ -131,10 +131,11 @@
   };
   const area = p => {
     if (p.state !== 'Wisconsin') return null;
+    if (p.lat > 44.65 && p.lng > -87.75) return 'Door County';
     const hit = AREAS.find(([, lat, lng, km]) => kmTo(p, lat, lng) <= km);
     return hit ? hit[0] : p.lat >= 44.3 ? 'Northern Wisconsin' : 'Southern Wisconsin';
   };
-  const AREA_ORDER = ['Wisconsin Dells', 'Madison area', 'Milwaukee area', 'Northern Wisconsin', 'Southern Wisconsin'];
+  const AREA_ORDER = ['Wisconsin Dells', 'Madison area', 'Milwaukee area', 'Door County', 'Northern Wisconsin', 'Southern Wisconsin'];
   const openGroups = new Set();
   const card = ([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">

@@ -10,12 +10,27 @@
   // ---- quick facts, counted from the site's own data ----
   const vids = new Set([...places.flatMap(p => p.videos.map(v => v.id)), ...more.map(v => v.id)]).size;
   const states = new Set(places.map(p => p.state)).size;
-  // From the media kit. Update these from YouTube Studio when they change.
-  const KIT = { subscribers: '12.6K', monthlyViews: '100K', totalViews: '2.5M' };
-  document.getElementById('facts').innerHTML = [
-    [KIT.subscribers, 'YouTube subscribers'], [KIT.monthlyViews, 'average views a month'], [KIT.totalViews, 'total views'],
-    [Math.floor(vids / 10) * 10 + '+', 'videos published'], [places.length, 'places on our map'], ['Weekly', 'new episodes']
-  ].map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('');
+  // Fallbacks from the media kit. data/stats.json replaces them once the weekly stats job has run
+  // (.github/workflows/stats.yml, needs the YT_API_KEY secret). Monthly views appear after 4 weeks of history.
+  const KIT = { subscribers: '12.6K', monthlyViews: '100K', totalViews: '2.5M', videos: Math.floor(vids / 10) * 10 + '+' };
+  const short = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'K' : String(n);
+  const draw = k => {
+    document.getElementById('facts').innerHTML = [
+      [k.subscribers, 'YouTube subscribers'], [k.monthlyViews, k.monthlyLabel || 'average views a month'], [k.totalViews, 'total views'],
+      [k.videos, 'videos published'], [places.length, 'places on our map'], ['Weekly', 'new episodes']
+    ].map(([n, l]) => `<li><b>${esc(n)}</b><span>${esc(l)}</span></li>`).join('');
+  };
+  draw(KIT);
+  fetch('data/stats.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(s => {
+    if (!s || !s.subscribers) return;
+    draw({
+      subscribers: short(s.subscribers), totalViews: short(s.totalViews), videos: s.videos,
+      monthlyViews: s.monthlyViews ? short(s.monthlyViews) : KIT.monthlyViews,
+      monthlyLabel: s.monthlyViews ? 'views in the last 30 days' : null
+    });
+    const u = document.getElementById('stats-updated');
+    if (u) u.textContent = 'Channel numbers updated ' + new Date(s.updated + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + '.';
+  }).catch(() => {});
 
   // ---- a sample of featured places (the ones with a website link) ----
   const feat = places.filter(p => p.site && p.state !== 'Ontario').slice(0, 14);

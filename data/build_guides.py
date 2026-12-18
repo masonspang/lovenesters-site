@@ -16,6 +16,19 @@ TIPS = {
     # 'Door County': ['Go midweek in fall for the colors without the crowds.', '...'],
 }
 
+# Header photo for a guide, keyed by the place name. Values are classes in styles.css (ph-waterpark, ph-couple, ph-dragon);
+# photos live in images/road-*.jpg. Add a new one by dropping in a photo and a matching .ph-* class.
+PHOTOS = {
+    "Noah's Ark and Mt. Olympus": 'ph-waterpark',
+    'Wisconsin Dells': 'ph-jetboat',
+    'Kalahari Resort': 'ph-indoorpark',
+    'Trainfest': 'ph-trainfest',
+    'Sheboygan and Kohler': 'ph-sheboygan',
+    'Custer State Park': 'ph-sylvanlake',
+    'Dells resorts and unique stays': 'ph-dragonstatue',
+}
+INDEX_PHOTO = 'ph-waterpark'
+
 TAGS = {'outdoors': 'Outdoors and hikes', 'water': 'On the water', 'art': 'Art', 'food': 'Food and treats',
         'quirky': 'Quirky and one-of-a-kind', 'history': 'History and museums', 'family': 'Bringing the grandkids',
         'smalltown': 'Small-town charm', 'shopping': 'Shopping', 'indoor': 'Rainy days', 'free': 'Free or cheap fun',
@@ -158,7 +171,7 @@ def main():
             f'<li><span>{fmt_hr(km(p, q) * 1.25 / 88)}</span><span class="nb"><a href="../map.html">{e(q["name"])}</a><small>{e(q["town"])}</small></span></li>'
             for q in near)
         body = f'''
-<header class="band pagehead ghead">
+<header class="band pagehead ghead{(' photohead ' + PHOTOS[p['name']]) if p['name'] in PHOTOS else ''}">
   <div class="wrap">
     <p class="kicker"><a href="index.html">Travel guides</a> · {e(p['town'])}, {e(p['state'])}</p>
     <h1>{e(p['name'])} travel guide</h1>
@@ -215,7 +228,7 @@ def main():
             f'<a class="gcard" href="{p["slug"]}.html"><b>{e(p["name"])}</b><span>{e(p["blurb"])}</span><small>{len(p["videos"])} video{'s' if len(p["videos"]) != 1 else ''} · {e(p["town"])}</small></a>'
             for p in cards if p['state'] == st) + '</div></section>' for st in states)
     body = f'''
-<header class="band pagehead ghead">
+<header class="band pagehead ghead photohead {INDEX_PHOTO}">
   <div class="wrap">
     <h1>Travel guides</h1>
     <p>{len(cards)} destination guides built from our videos, with what to see, how long to plan and nearby stops. Pick a place to start.</p>

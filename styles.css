@@ -569,3 +569,14 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .pgroup>.plist{padding:0 14px 14px}
 .pgroup .pgroup{margin:0 14px 10px;background:var(--bg,transparent)}
 .pgroup .pgroup>summary{font-size:18px;padding:12px 16px}
+.pgroup>summary{display:flex;align-items:center;gap:14px;list-style:none}
+.pgroup>summary::-webkit-details-marker{display:none}
+.pgroup>summary::after{content:"▸";margin-left:auto;color:var(--muted);transition:transform .2s}
+.pgroup[open]>summary::after{transform:rotate(90deg)}
+.pgroup>summary b{font-weight:400}
+.gpic{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:none;background:#cfe9f8}
+.pgroup .pgroup .gpic{width:88px}
+@media (max-width:600px){.gpic{width:80px}.pgroup .pgroup .gpic{width:64px}}
+.hero .tagline{font-weight:800;letter-spacing:.06em;font-size:15px;color:var(--gold);margin:14px 0 2px}
+.hero .weekly{font-weight:800;letter-spacing:.08em;font-size:13px;color:#d6ebf7;margin:0}
+.hero h1{font-size:clamp(38px,5.2vw,64px)}

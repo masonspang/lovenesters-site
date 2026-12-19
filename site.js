@@ -14,9 +14,17 @@
         <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
         <button class="btn btn-heart" type="submit">Notify me</button>
       </label>
-      <label class="nl-check"><input type="checkbox" name="group_trips" value="yes"> Tell me about LoveNesters group trips</label>
       <p class="nl-status" role="status"></p>
     </form>`;
+
+  // ---- social icons in the top banner ----
+  const navWrap = document.querySelector('.nav .wrap');
+  if (navWrap && !navWrap.querySelector('.navsocial')) {
+    const d = document.createElement('div');
+    d.className = 'navsocial';
+    d.innerHTML = `<a href="https://www.youtube.com/@Lovenesters" target="_blank" rel="noopener" aria-label="LoveNesters on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg></a><a href="https://www.facebook.com/LoveNesters/" target="_blank" rel="noopener" aria-label="LoveNesters on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.3 23v-8.2h2.8l.4-3.3h-3.2V9.4c0-.9.3-1.6 1.6-1.6h1.7V4.9a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3v2.4H7.1v3.3h2.8V23z" fill="#fff"/></svg></a><a href="https://www.instagram.com/Lovenesters/" target="_blank" rel="noopener" aria-label="LoveNesters on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig-nav" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F77737"/><stop offset=".45" stop-color="#E1306C"/><stop offset="1" stop-color="#C13584"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="url(#ig-nav)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg></a>`;
+    navWrap.appendChild(d);
+  }
 
   // ---- footer ----
   const foot = document.getElementById('site-footer');
@@ -36,8 +44,8 @@
           <a href="mailto:${EMAIL}">${EMAIL}</a></nav>
         <nav class="fcol" aria-label="Follow"><b>Follow</b>
           <a href="https://www.youtube.com/@Lovenesters" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.instagram.com/Lovenesters/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.facebook.com/LoveNesters/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/Lovenesters/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://lovenesters-shop.fourthwall.com/" target="_blank" rel="noopener">Merch shop</a></nav>
       </div>
       <div class="wrap flegal">
@@ -56,7 +64,7 @@
     const email = f.email.value.trim();
     if (!/^\S+@\S+\.\S+$/.test(email)) { status.textContent = 'Please enter a valid email address.'; return; }
     if (!NEWSLETTER_ENDPOINT) {
-      const body = 'Please add me to the LoveNesters email list: ' + email + (f.group_trips.checked ? '\nI would like to hear about group trips too.' : '');
+      const body = 'Please add me to the LoveNesters email list: ' + email;
       status.innerHTML = `Our sign-up list isn't connected yet, so nothing was sent. <a href="mailto:${EMAIL}?subject=${encodeURIComponent('Add me to your email list')}&body=${encodeURIComponent(body)}">Email us to join</a>.`;
       return;
     }

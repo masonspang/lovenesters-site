@@ -618,3 +618,9 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .plist .pcard{border-left-width:1.5px}
 .plist .pcard b{padding:8px 14px 0;font-size:17px}
 .plist .pcard span:not(.sphoto){padding:0 14px}
+/* social icons in the top banner */
+.navsocial{display:flex;align-items:center;gap:10px}
+.navsocial a{display:flex;padding:4px;border-radius:8px}
+.navsocial a:hover{background:rgba(255,255,255,.15)}
+.navsocial svg{width:26px;height:26px}
+@media (max-width:600px){.navsocial{order:1;margin-left:auto}.links{order:2}.navsocial svg{width:24px;height:24px}}

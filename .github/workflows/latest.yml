@@ -1,0 +1,25 @@
+name: Update newest video
+# Every morning, save the channel's newest upload to data/latest.json so the home page player shows its thumbnail.
+# Needs the repository secret YT_API_KEY (the same one the weekly stats job uses).
+on:
+  schedule:
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 data/update_latest.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git diff --cached --quiet || (git commit -m "Newest video" && git push)

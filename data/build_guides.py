@@ -215,7 +215,6 @@ def main():
     </aside>
   </div>
 </main>
-<section class="band nlband"><div class="wrap nlwrap"><div><h2>Get our weekly Midwest pick</h2><p>New guides and adventures in your inbox once a week.</p></div><div data-nl-slot></div></div></section>
 '''
         extra = '<script type="application/ld+json">' + json.dumps(ld) + '</script>\n'
         open(os.path.join(OUT, p['slug'] + '.html'), 'w', encoding='utf-8').write(page(title, desc, search, body, 'Guides', extra))

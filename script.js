@@ -24,11 +24,27 @@
   // The "UU" uploads playlist always plays the channel's newest videos first.
   const facade = document.getElementById('facade');
   const canEmbed = !/claude|claudeusercontent/.test(location.hostname);
+  // show the newest video's thumbnail and title (data/latest.json is refreshed daily by a GitHub Action)
+  let latest = null;
+  fetch('data/latest.json?d=' + new Date().toISOString().slice(0, 10)).then(r => r.ok ? r.json() : null).then(v => {
+    if (!v || !v.id) return;
+    latest = v;
+    const img = new Image();
+    img.className = 'fthumb'; img.alt = ''; img.decoding = 'async';
+    img.onerror = () => { if (!img.src.includes('hqdefault')) img.src = 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg'; else img.remove(); };
+    img.src = 'https://i.ytimg.com/vi/' + v.id + '/maxresdefault.jpg';
+    facade.querySelector('svg.bg')?.remove();
+    facade.prepend(img);
+    facade.href = 'https://www.youtube.com/watch?v=' + v.id;
+    const cap = facade.querySelector('.cap');
+    if (cap) cap.textContent = 'Newest episode: ' + v.title;
+  }).catch(() => {});
   facade.addEventListener('click', e => {
     if (!canEmbed) return; // preview sandbox blocks YouTube; let the link open the channel
     e.preventDefault();
     const f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=UU' + CHANNEL_ID.slice(2) + '&autoplay=1';
+    f.src = latest ? 'https://www.youtube-nocookie.com/embed/' + latest.id + '?list=UU' + CHANNEL_ID.slice(2) + '&autoplay=1'
+      : 'https://www.youtube-nocookie.com/embed/videoseries?list=UU' + CHANNEL_ID.slice(2) + '&autoplay=1';
     f.title = 'LoveNesters latest videos';
     f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     f.allowFullscreen = true;

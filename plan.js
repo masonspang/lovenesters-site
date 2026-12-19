@@ -144,7 +144,8 @@
     const filtered = words.length || state.tags.length;
     const matches = s => (state.tags.length && s.tagHits.length) || (words.length && s.wordHits.length >= anchor.wordHits.length && s.wordHits.length);
     // matching stops first; unrelated ones only to round out a trip that would otherwise be a single stop
-    for (const pass of [true, false]) {
+    // with interests picked, every stop must match one; without, unrelated stops round out a single-stop trip
+    for (const pass of filtered ? [true] : [true, false]) {
       for (const s of others) {
         if (picked.length >= L.stops || (!pass && picked.length >= 2)) break;
         if (picked.includes(s) || (filtered && pass && !matches(s))) continue;
@@ -164,8 +165,8 @@
       n.leg = driveHr(cur, ll(n.p)); drive += n.leg;
       route.push(n); cur = ll(n.p);
     }
-    const nearby = scored.filter(s => s.hr <= maxHr && !route.some(x => x.p === s.p)).sort((a, b) => a.hr - b.hr).slice(0, 8);
-    return { L, origin, originName, route, hours, drive, total: pool.length, nearby, maxHr };
+    const nearby = (filtered ? pool : scored).filter(s => s.hr <= maxHr && !route.some(x => x.p === s.p)).sort((a, b) => a.hr - b.hr).slice(0, 8);
+    return { L, origin, originName, route, hours, drive, total: pool.length, nearby, maxHr, filtered };
   }
 
   // ---- route map (uses the same base map as the adventure map) ----
@@ -263,6 +264,7 @@
       <figure class="routefig"><svg id="routemap" role="img" aria-label="Map of the route from ${esc(r.originName)} through each stop"></svg>
         <figcaption>${state.drive >= 99 ? 'Your route' : `Shaded: roughly ${esc(DRIVES.find(d => d[0] === state.drive)[1])} of driving from ${esc(r.originName)}`}. Lines show the order, not the roads.</figcaption></figure>
       <ol class="stops-list">${stops}</ol>
+      ${r.filtered && r.route.length < r.L.stops ? `<p class="note">We only found ${r.route.length} ${r.route.length > 1 ? 'stops' : 'stop'} near each other that ${r.route.length > 1 ? 'match' : 'matches'} what you picked. Try a longer drive or another interest for more.</p>` : ''}
       ${r.nearby.length ? `<div class="nearby"><h3>Also within ${state.drive >= 99 ? 'reach' : esc(DRIVES.find(d => d[0] === state.drive)[1])}</h3><ul>${r.nearby.map(s => `<li><span>${esc(fmtHr(s.hr))}</span><span class="nb"><a href="${esc(s.p.videos[0] ? watchUrl(s.p.videos[0]) : mapsUrl(s.p))}" target="_blank" rel="noopener">${esc(s.p.name)}</a><small>${esc(s.p.town)}</small></span></li>`).join('')}</ul></div>` : ''}
       <div class="tk-actions">
         <a class="btn btn-heart" href="${esc(routeUrl)}" target="_blank" rel="noopener">Open the route in Google Maps</a>

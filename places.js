@@ -1103,7 +1103,8 @@ window.PLACES = [
   "tags": [
    "quirky",
    "free",
-   "smalltown"
+   "smalltown",
+   "food"
   ],
   "blurb": "Thousands of mustards and a fun small town to explore.",
   "videos": [
@@ -1295,8 +1296,7 @@ window.PLACES = [
   "hours": 3,
   "tags": [
    "history",
-   "smalltown",
-   "food"
+   "smalltown"
   ],
   "blurb": "Syttende Mai and Norwegian culture.",
   "videos": [
@@ -2257,7 +2257,6 @@ window.PLACES = [
   "tags": [
    "art",
    "family",
-   "food",
    "smalltown",
    "shopping"
   ],
@@ -3573,8 +3572,7 @@ window.PLACES = [
   "hours": 4,
   "tags": [
    "outdoors",
-   "smalltown",
-   "food"
+   "smalltown"
   ],
   "blurb": "Westby, Elroy and Cashton.",
   "videos": [
@@ -4124,7 +4122,6 @@ window.PLACES = [
   "tags": [
    "outdoors",
    "history",
-   "food",
    "water",
    "splurge"
   ],
@@ -4956,8 +4953,7 @@ window.PLACES = [
   "hours": 4,
   "tags": [
    "smalltown",
-   "outdoors",
-   "food"
+   "outdoors"
   ],
   "blurb": "A day trip guide.",
   "videos": [
@@ -5127,8 +5123,7 @@ window.PLACES = [
   "hours": 5,
   "tags": [
    "history",
-   "water",
-   "food"
+   "water"
   ],
   "blurb": "Iowa's oldest city.",
   "videos": [
@@ -5995,7 +5990,6 @@ window.PLACES = [
   "kind": "episode",
   "hours": 4,
   "tags": [
-   "food",
    "history",
    "art"
   ],
@@ -8063,7 +8057,8 @@ window.PLACES = [
   "hours": 1.5,
   "tags": [
    "smalltown",
-   "outdoors"
+   "outdoors",
+   "food"
   ],
   "blurb": "Featured in our northern Wisconsin Great River Road video.",
   "videos": [
@@ -8107,7 +8102,8 @@ window.PLACES = [
   "hours": 1.5,
   "tags": [
    "smalltown",
-   "outdoors"
+   "outdoors",
+   "food"
   ],
   "blurb": "Featured in our northern Wisconsin Great River Road video.",
   "videos": [
@@ -8173,7 +8169,8 @@ window.PLACES = [
   "hours": 1.5,
   "tags": [
    "smalltown",
-   "history"
+   "history",
+   "food"
   ],
   "blurb": "Featured in our southern Wisconsin Great River Road video.",
   "videos": [

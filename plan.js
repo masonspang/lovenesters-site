@@ -131,11 +131,15 @@
     // anchor: best match (or the next ones on "Show me another")
     const anchor = pool[state.skip % pool.length];
     const picked = [anchor];
+    // competing businesses (two waterparks, two resorts) never share a trip; a meal is a better pairing
+    const RIVALS = [/waterpark|water park|noah|olympus|kalahari|wilderness|great wolf|chula vista|aquadome/i];
+    const rivals = (a, b) => RIVALS.some(r => r.test(a.name) && r.test(b.name));
+    const isFood = p => (p.tags || []).includes('food');
     const effHr = p => Math.min(p.hours || 3, { day: 3.5, night: 5, weekend: 6 }[L.id] || 8);
     let hours = effHr(anchor.p);
     const others = scored
       .filter(s => s !== anchor && s.hr <= maxHr && roadKm(ll(s.p), ll(anchor.p)) < (L.id === 'day' ? 90 : L.id === 'night' ? 150 : L.id === 'weekend' ? 220 : 400))
-      .map(s => ({ ...s, score: s.score + (s.tagHits.length || s.wordHits.length ? 2 : 0) - roadKm(ll(s.p), ll(anchor.p)) / 50 }))
+      .map(s => ({ ...s, score: s.score + (s.tagHits.length || s.wordHits.length ? 2 : 0) + (isFood(s.p) && !isFood(anchor.p) ? 3 : 0) - roadKm(ll(s.p), ll(anchor.p)) / 50 }))
       .sort((a, b) => b.score - a.score);
     const filtered = words.length || state.tags.length;
     const matches = s => (state.tags.length && s.tagHits.length) || (words.length && s.wordHits.length >= anchor.wordHits.length && s.wordHits.length);
@@ -144,6 +148,7 @@
       for (const s of others) {
         if (picked.length >= L.stops || (!pass && picked.length >= 2)) break;
         if (picked.includes(s) || (filtered && pass && !matches(s))) continue;
+        if (picked.some(x => rivals(x.p, s.p))) continue; // never pair competing businesses
         const h = effHr(s.p);
         if (hours + h > L.budget) continue;
         picked.push(s); hours += h;

@@ -12,7 +12,7 @@
     <form class="nl ${big ? 'nl-big' : ''}" data-nl novalidate>
       <label class="nl-row"><span class="sr">Email address</span>
         <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
-        <button class="btn btn-heart" type="submit">Sign me up</button>
+        <button class="btn btn-heart" type="submit">Notify me</button>
       </label>
       <label class="nl-check"><input type="checkbox" name="group_trips" value="yes"> Tell me about LoveNesters group trips</label>
       <p class="nl-status" role="status"></p>
@@ -25,12 +25,12 @@
       <div class="wrap fgrid2">
         <div class="fcol fnl">
           <a class="brand" href="${root}index.html"><img src="${root}images/logo-white-128.png" alt="" width="44" height="44">LoveNesters</a>
-          <p>One email a week with our newest Midwest adventure. No spam, unsubscribe anytime.</p>
+          <p>Get an email when a new video drops. No spam.</p>
           ${nlForm('foot')}
         </div>
         <nav class="fcol" aria-label="Explore"><b>Explore</b>
           <a href="${root}index.html#videos">Videos</a><a href="${root}plan.html">Plan a trip</a><a href="${root}map.html">Adventure map</a>
-          <a href="${root}guides/index.html">Travel guides</a><a href="${root}events.html">Events</a><a href="${root}resources.html">Trip resources</a></nav>
+          <a href="${root}events.html">Events</a><a href="${root}resources.html">Trip resources</a></nav>
         <nav class="fcol" aria-label="About"><b>About</b>
           <a href="${root}index.html#about">Our story</a><a href="${root}partners.html">Work with us</a><a href="${root}index.html#contact">Contact</a>
           <a href="mailto:${EMAIL}">${EMAIL}</a></nav>
@@ -61,11 +61,11 @@
       return;
     }
     try {
-      const fd = new FormData(f); fd.append('_subject', 'New email list signup');
+      const fd = new FormData(f); fd.append('_subject', 'New video alert signup');
       const r = await fetch(NEWSLETTER_ENDPOINT, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error();
       f.reset();
-      status.textContent = "You're in! Watch your inbox for our next adventure.";
+      status.textContent = "You're in! We'll email you when a new video drops.";
     } catch {
       status.textContent = 'Sorry, that did not go through. Please try again later.';
     }

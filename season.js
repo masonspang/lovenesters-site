@@ -36,7 +36,7 @@
     box.innerHTML = `
       <div class="wrap">
         <div class="shead">
-          <div><p class="seasontag">Right now · ${esc(MONTHS[today.getMonth()])}</p><h2>${esc(season.title)}</h2><p>${esc(season.intro)}</p></div>
+          <div><p class="seasontag">Seasonal Suggestions</p><h2>${esc(season.title)}</h2><p>${esc(season.intro)}</p></div>
           <a class="btn btn-ghost" href="events.html">See the events calendar</a>
         </div>
         <div class="sgrid2">${picks.map(v => `

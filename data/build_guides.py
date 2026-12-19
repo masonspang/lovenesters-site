@@ -86,7 +86,7 @@ if(/(^|\\.)lovenesters\\.com$/i.test(location.hostname)){{var ga=document.create
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261219f">
+<link rel="stylesheet" href="../styles.css?v=20261219g">
 {extra_head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -101,7 +101,7 @@ if(/(^|\\.)lovenesters\\.com$/i.test(location.hostname)){{var ga=document.create
 </nav>
 {body}
 <footer id="site-footer"></footer>
-<script src="../site.js?v=20261219f" data-root="../"></script>
+<script src="../site.js?v=20261219g" data-root="../"></script>
 <script>
 {{ // play the featured video on the page where embeds are allowed; elsewhere the link opens YouTube
   const f = document.querySelector('.gplayer a[data-id]');

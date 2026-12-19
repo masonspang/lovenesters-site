@@ -37,28 +37,38 @@ window.EVENTS = [
 ];
 
 // Home page "Right now" themes. Each season picks videos whose titles match its pattern.
+// Home page "Seasonal Suggestions". Picks are the newest videos (by upload order) whose titles match.
+// Schedule set by LoveNesters on 2026-12-18.
 window.SEASONS = [
-  { id: 'holiday', from: [11, 15], to: [12, 17], title: 'Holiday magic is here',
-    intro: 'Light shows, Christmas towns and festive supper clubs: our favorite ways to celebrate the season.',
+  { id: 'holiday', from: [11, 1], to: [12, 24], title: 'Holiday magic is here',
+    intro: 'Light shows, Christmas towns and festive outings that are running this season.',
     kicker: 'Our holiday picks are below',
-    match: /christmas|holiday|santa|lights|nutcracker|krampus|snowglobe|festival of trees/i },
-  { id: 'winter', from: [12, 18], to: [3, 15], title: 'Winter fun, inside and out',
-    intro: 'Indoor waterparks, ice, snow and snowmobiles: our favorite ways to beat the cold.',
+    match: /christmas|holiday|santa|lights|nutcracker|krampus|snowglobe|festival of trees/i,
+    // only Christmas videos whose event or attraction was confirmed by 2+ outside sources as running this year
+    // (checked 2026-12-18). Not confirmed for 2026, so left out: Nights of Lights (Dells), Enchant and SnowGlobe
+    // (Milwaukee), Fox & Hounds Christmas decor.
+    onlyIds: ['gm4hmmvCVpM', 'U0cxJGmqayI', 'Qfrg4MtZyTk', 'E6T4JN23__M', 'LeIz_NtJLRY', 'bYsyV3cwv84', 'lTuyzLSlZ6E',
+      'a88MwRNmlZI', 'qXE2QL8mP_o', 'Ce-rApsoCbI', 'QblXI4oMGaI', 'ev4AH2t1CyA', '4WUo5xaIYuU'],
+    limit: 10, perTown: 99 },
+  { id: 'winter', from: [12, 25], to: [3, 1], title: 'Winter fun, inside and out',
+    intro: 'Indoor waterparks, snow and snowmobiles: our favorite ways to beat the cold.',
     kicker: 'Beat the winter blues with these',
-    // newest first, 8 picks, no limit per town
     limit: 8, perTown: 99, skipIds: ['OtZczEnRW-c', 'mAXLY5EfB9o'],
-    match: /winter|snow|\bice\b|\bicy\b|frozen|birkebeiner|kalahari|wilderness|aquadome|indoor water|chula vista|great wolf/i,
-    skip: /christmas|holiday|santa|nutcracker|krampus|snowglobe|lights|halloween|summer|impractical joker/i },
-  { id: 'spring', from: [3, 16], to: [5, 31], title: 'Spring is for getting outside',
-    intro: 'Tulips, waterfalls, gardens and the first road trips of the year.',
+    match: /winter|snow|indoor water|kalahari|wilderness|aquadome|chula vista|great wolf/i,
+    skip: /christmas|holiday|santa|nutcracker|krampus|lights|halloween|summer|impractical joker/i },
+  { id: 'spring', from: [3, 2], to: [5, 31], title: 'Spring is for getting outside',
+    intro: 'Waterfalls, hikes, state parks and a Mall of America day for the rainy ones.',
     kicker: 'Spring road trip ideas below',
-    match: /tulip|syttende|garden|waterfall|falls|state park|trail|hike|cave/i, skip: /christmas|halloween|winter|lights/i },
+    limit: 8, perTown: 99,
+    match: /waterfall|\bfalls\b|\bhik(e|es|ing)\b|state park|mall of america/i, skip: /christmas|halloween|winter|snow/i },
   { id: 'summer', from: [6, 1], to: [8, 31], title: 'Summer on the water',
-    intro: 'Waterparks, lake towns, dune rides, boat tours and island getaways.',
+    intro: 'Wisconsin Dells, waterpark resorts and summer days on the water.',
     kicker: 'Summer getaways below',
-    match: /waterpark|waterslide|slide|noah|olympus|dune|boat|cruise|lighthouse|island|lakeshore|kite|harbor/i, skip: /without|santa|christmas|winter/i },
-  { id: 'fall', from: [9, 1], to: [11, 14], title: 'Fall colors and harvest fun',
-    intro: 'Pumpkin trails, apple orchards, cranberry festivals and supper clubs.',
+    limit: 8, perTown: 99,
+    match: /wisconsin dells|\bdells\b|water ?park|waterslide|summer|\bwater\b/i, skip: /without|santa|christmas|winter|snow/i },
+  { id: 'fall', from: [9, 1], to: [10, 31], title: 'Fall colors and Halloween fun',
+    intro: 'Fall color drives, hikes and Halloween trails.',
     kicker: 'Fall favorites below',
-    match: /\bfall\b|pumpkin|halloween|hollow|apple|cranberr|cranfest|supper club|porcupine|keweenaw/i, skip: /christmas/i }
+    limit: 8, perTown: 99,
+    match: /\bfall\b|autumn|\bhik(e|es|ing)\b|halloween/i, skip: /christmas/i }
 ];

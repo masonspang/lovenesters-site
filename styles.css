@@ -597,3 +597,9 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
   .photoband .wrap{display:block!important;text-align:left!important}
   .photoband h2{text-shadow:none}
 }
+.wintro-text{max-width:760px;margin:0 auto;font-size:19px}
+.wintro-text p{margin:0 0 1em}
+.wintro-text .wbig{font-family:'Lilita One',sans-serif;font-size:clamp(22px,3vw,30px);color:#0b5a87;line-height:1.2}
+.otop article{background:#0b5a87;color:#fff;box-shadow:0 4px 0 #56c1ff}
+.otop h3{color:#fff}
+.omore{margin:28px 0 12px}

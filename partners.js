@@ -32,9 +32,16 @@
     if (u) u.textContent = 'Channel numbers updated ' + new Date(s.updated + 'T12:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + '.';
   }).catch(() => {});
 
-  // ---- a sample of featured places (the ones with a website link) ----
-  const feat = places.filter(p => p.site && p.state !== 'Ontario').slice(0, 14);
-  document.getElementById('featured').innerHTML = feat.map(p => `<a href="${esc(p.site)}" target="_blank" rel="noopener">${esc(p.name)}</a>`).join(' · ');
+  // ---- places we've featured (chosen by LoveNesters; edit this list to change it) ----
+  const feat = [
+    ['Wisconsin Dells', 'https://www.wisdells.com'], ['Kalahari Resort', 'https://www.kalahariresorts.com/wisconsin/'],
+    ['Wilderness Resort', 'https://www.wildernessresort.com'], ["Noah's Ark Waterpark", 'https://www.noahsarkwaterpark.com/'],
+    ['Mt. Olympus Water and Theme Park', 'https://www.mtolympuspark.com/'], ['Circus World and Baraboo', ''],
+    ['Madison', ''], ['Epic Systems campus', ''], ['Taliesin', ''], ['Cave of the Mounds', ''],
+    ['Canoe Bay Couples Resort', 'https://www.canoebay.com/'], ['Wall Drug', 'https://www.walldrug.com/'],
+    ['Cranfest', 'https://www.cranfest.com/'], ['Galena', 'https://www.visitgalena.org/']
+  ].map(([name, site]) => [name, site || ((places.find(p => p.name === name) || {}).site || '')]);
+  document.getElementById('featured').innerHTML = feat.map(([n, u]) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>` : esc(n)).join(' · ');
 
   // ---- interest chips ----
   const INTERESTS = ['Featured episode', 'Part of a bigger trip', 'Hosted visit', 'Event coverage', 'Shorts and social', 'Not sure yet'];

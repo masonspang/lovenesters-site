@@ -8,6 +8,8 @@ window.EVENTS = [
     when: 'Late January into early February (Jan 28 to Feb 1 in 2026)', videos: ['HfeAco0UaI0', 'qS8Rom6Yz_Q'], site: 'https://www.visitlakegeneva.com/winterfest/' },
   { name: 'American Birkebeiner', town: 'Cable and Hayward, WI', months: [2],
     when: 'Late February (race day was Feb 21 in 2026)', videos: ['gAvmMtlbbbk'], site: 'https://www.birkie.com' },
+  { name: 'Mad City Model Railroad Show', town: 'Madison, WI', months: [2],
+    when: 'A late-February weekend at the Alliant Energy Center (Feb 21 and 22 in 2026)', videos: ['MF-YeE4pMdY', 'bXfMEv59nV4', '0ziuegtwvH0', 'eXQZykETqgs'], site: 'https://www.nmra-scwd.org/mad-city-model-railroad-show' },
   { name: 'Pella Tulip Time', town: 'Pella, IA', months: [5],
     when: 'Early May, Thursday to Saturday (May 7 to 9 in 2026)', videos: ['hMOc7z8xzvA'], site: 'https://www.visitpella.com/tulip_time/' },
   { name: 'Syttende Mai', town: 'Stoughton, WI', months: [5],

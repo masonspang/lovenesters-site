@@ -48,14 +48,14 @@
       g.opts.forEach(([name, fn], k) => {
         const n = places.filter(p => fn(p) && test(p, g.id)).length;
         const o = sel.options[k];
-        o.textContent = `${name} (${n})`;
+        o.textContent = name;
         o.disabled = k !== 0 && !n && pick[g.id] !== k;
       });
       sel.closest('.fsel').classList.toggle('on', pick[g.id] !== 0);
     }
     const n = places.filter(visible).length;
     document.getElementById('fsum').innerHTML = filtered()
-      ? `Showing ${n} of ${places.length} places · <button type="button" class="linkbtn" id="freset">Clear filters</button>` : `${places.length} places · ${nVideos} videos`;
+      ? `<button type="button" class="linkbtn" id="freset">Clear filters</button>` : '';
   }
   filtersEl.addEventListener('change', e => {
     const sel = e.target.closest('select');
@@ -73,7 +73,7 @@
     const p = places[i];
     if (!p) {
       panel.innerHTML = `<h3>Pick a heart</h3>
-        <p>${places.length} places and ${nVideos} videos so far. Choose a pin on the map or a card below to see the episodes and how to visit.</p>
+        <p>Choose a pin on the map or a state below to see the episodes and how to visit.</p>
         <p class="note">Use the filters above to narrow it down. The map zooms to what you pick.</p>
         <a class="btn btn-heart" href="plan.html">Plan a trip for me</a>`;
       return;
@@ -136,9 +136,9 @@
     return hit ? hit[0] : p.lat >= 44.3 ? 'Northern Wisconsin' : 'Southern Wisconsin';
   };
   const AREA_ORDER = ['Wisconsin Dells', 'Madison area', 'Milwaukee area', 'Door County', 'Northern Wisconsin', 'Southern Wisconsin'];
-  const openGroups = new Set();
+  let curState = null, curArea = null;
   // a picture for each group: one of our own photos, or the thumbnail of a favorite episode there
-  const yt = id => `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+  const yt = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
   const PICS = {
     Wisconsin: yt('-hBEK6pmJ-w'), 'Wisconsin Dells': 'images/road-waterpark-800.jpg', 'Madison area': yt('qdTq6r9MJss'),
     'Milwaukee area': yt('hfk09UvIkBM'), 'Door County': yt('uycuHz1QF5o'), 'Northern Wisconsin': yt('sPDzRbHB6C0'),
@@ -146,50 +146,60 @@
     'South Dakota': yt('9OMGOJWrZXU'), Iowa: yt('WqWYwPr7yJ4'), Illinois: yt('YUkQu_SfYbk'), Ontario: yt('LAcqRz0ojAs'),
     Florida: yt('q8xPtI6iz7g'), Kentucky: yt('s4ACaUJTaj8'), Georgia: yt('PlC6tWaHSH4'), Indiana: yt('8iQXtose3F4'), Tennessee: yt('QNxDhksnyCA')
   };
-  const pic = key => PICS[key] ? `<img class="gpic" src="${PICS[key]}" alt="" loading="lazy" onerror="this.remove()">` : '';
+  const img = src => src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '';
+  const scard = (key, attr, on) => `
+      <button type="button" class="scard" ${attr}="${esc(key)}" aria-pressed="${on}">
+        <span class="sphoto">${img(PICS[key])}</span><b>${esc(key)}</b>
+      </button>`;
   const card = ([p, i]) => `
       <button type="button" class="pcard" data-i="${i}" aria-pressed="${i === selected}">
+        <span class="sphoto">${img(p.videos[0] ? yt(p.videos[0].id) : '')}</span>
         <b>${esc(p.name)}</b>
         <span>${esc(p.town)}, ${esc(p.state)}</span>
-        <small>${p.videos.length} ${p.videos.length > 1 ? 'videos' : 'video'}</small>
       </button>`;
-  const group = (key, label, items, cls) => `
-    <details class="pgroup ${cls}" data-g="${esc(key)}"${openGroups.has(key) ? ' open' : ''}>
-      <summary>${pic(key)}<b>${esc(label)}</b> <span>${items.length}</span></summary>
-      <div class="plist">${items.map(card).join('')}</div>
-    </details>`;
   function renderList() {
     const vis = places.map((p, i) => [p, i]).filter(([p]) => visible(p));
-    document.getElementById('count').textContent = '(' + vis.length + ')';
     if (!vis.length) { plist.innerHTML = '<p class="note">No places match all of those filters yet. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>'; return; }
     const byState = new Map();
     for (const x of vis) { const st = x[0].state; if (!byState.has(st)) byState.set(st, []); byState.get(st).push(x); }
     const states = [...byState.keys()].sort((a, b) => byState.get(b).length - byState.get(a).length || a.localeCompare(b));
-    plist.innerHTML = states.map(st => {
-      const items = byState.get(st);
-      if (st !== 'Wisconsin') return group(st, st, items, 'pstate');
-      const subs = AREA_ORDER.map(a => [a, items.filter(([p]) => area(p) === a)]).filter(([, l]) => l.length);
-      return `<details class="pgroup pstate" data-g="Wisconsin"${openGroups.has('Wisconsin') ? ' open' : ''}>
-        <summary>${pic('Wisconsin')}<b>Wisconsin</b> <span>${items.length}</span></summary>
-        ${subs.map(([a, l]) => group(a, a, l, 'parea')).join('')}
-      </details>`;
-    }).join('');
+    if (curState && !byState.has(curState)) { curState = null; curArea = null; }
+    let html = `<div class="sgrid2">${states.map(st => scard(st, 'data-st', st === curState)).join('')}</div>`;
+    if (curState) {
+      const items = byState.get(curState);
+      html += `<div class="stdetail" id="stdetail"><h3>${esc(curState)}</h3>`;
+      if (curState === 'Wisconsin') {
+        const subs = AREA_ORDER.map(a => [a, items.filter(([p]) => area(p) === a)]).filter(([, l]) => l.length);
+        if (curArea && !subs.some(([a]) => a === curArea)) curArea = null;
+        html += `<p class="note">Pick an area.</p><div class="sgrid2 areas">${subs.map(([a]) => scard(a, 'data-area', a === curArea)).join('')}</div>`;
+        if (curArea) html += `<h3 class="areahead">${esc(curArea)}</h3><div class="plist">${subs.find(([a]) => a === curArea)[1].map(card).join('')}</div>`;
+      } else html += `<div class="plist">${items.map(card).join('')}</div>`;
+      html += '</div>';
+    }
+    plist.innerHTML = html;
   }
-  plist.addEventListener('toggle', e => {
-    const d = e.target.closest && e.target.closest('details.pgroup');
-    if (d) d.open ? openGroups.add(d.dataset.g) : openGroups.delete(d.dataset.g);
-  }, true);
   plist.addEventListener('click', e => {
     if (e.target.closest('[data-reset]')) { for (const k in pick) pick[k] = 0; render(); return; }
+    const st = e.target.closest('[data-st]');
+    if (st) {
+      curState = curState === st.dataset.st ? null : st.dataset.st; curArea = null; renderList();
+      const d = document.getElementById('stdetail'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    const ar = e.target.closest('[data-area]');
+    if (ar) {
+      curArea = curArea === ar.dataset.area ? null : ar.dataset.area; renderList();
+      const h = plist.querySelector('.areahead'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
     const c = e.target.closest('.pcard');
-    if (c) select(+c.dataset.i, true);
+    if (c) { select(+c.dataset.i, false); (window.innerWidth < 860 ? panel : mapSvg.closest('section') || mapSvg).scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   });
 
   // ---- videos without one spot ----
   const moreEl = document.getElementById('more');
   if (moreEl) {
     moreEl.innerHTML = more.map(v => `<li><a href="${esc(watchUrl(v))}" target="_blank" rel="noopener">${esc(v.title)}</a></li>`).join('');
-    document.getElementById('morecount').textContent = '(' + more.length + ')';
   }
 
   // ---- map ----

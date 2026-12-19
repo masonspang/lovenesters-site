@@ -452,8 +452,8 @@ window.PLACES = [
   "name": "Wilderness Resort",
   "town": "Wisconsin Dells",
   "state": "Wisconsin",
-  "lat": 43.7057,
-  "lng": -89.6837,
+  "lat": 43.6982,
+  "lng": -89.672,
   "kind": "episode",
   "hours": 6,
   "tags": [
@@ -478,11 +478,11 @@ window.PLACES = [
   "site": "https://www.wildernessresort.com"
  },
  {
-  "name": "Noah's Ark and Mt. Olympus",
+  "name": "Noah's Ark Waterpark",
   "town": "Wisconsin Dells",
   "state": "Wisconsin",
-  "lat": 43.725,
-  "lng": -89.8022,
+  "lat": 43.7275,
+  "lng": -89.771,
   "kind": "episode",
   "hours": 6,
   "tags": [
@@ -491,13 +491,32 @@ window.PLACES = [
    "quirky",
    "splurge"
   ],
-  "blurb": "Neon Nights at Noah's Ark and the tallest waterslide in America at Mt. Olympus.",
+  "blurb": "Neon Nights, the after-dark glow party at America's largest outdoor waterpark.",
   "videos": [
    {
     "id": "HI_9t9HbgjI",
     "title": "Noah's Ark at Night is WILD! | New Neon Nights",
     "n": 18
-   },
+   }
+  ],
+  "site": "https://www.noahsarkwaterpark.com/"
+ },
+ {
+  "name": "Mt. Olympus Water and Theme Park",
+  "town": "Wisconsin Dells",
+  "state": "Wisconsin",
+  "lat": 43.6982,
+  "lng": -89.87,
+  "kind": "episode",
+  "hours": 6,
+  "tags": [
+   "water",
+   "family",
+   "quirky",
+   "splurge"
+  ],
+  "blurb": "The tallest waterslide in America, plus our tips, tricks and whether the deal is too good to be true.",
+  "videos": [
    {
     "id": "6TY4mxSGHbU",
     "title": "Mt. Olympus Resort Wisconsin Dells | Tips, Tricks & Tallest Waterslide in America | POV",
@@ -509,15 +528,8 @@ window.PLACES = [
     "n": 152
    }
   ],
+  "site": "https://www.mtolympuspark.com/",
   "spots": [
-   [
-    "Noah's Ark Waterpark",
-    "https://www.noahsarkwaterpark.com/"
-   ],
-   [
-    "Mount Olympus Waterpark",
-    "https://www.mtolympuspark.com/"
-   ],
    [
     "Christmas Mountain Village",
     "https://christmasmountainvillage.co/ski-3"
@@ -528,8 +540,8 @@ window.PLACES = [
   "name": "Dells resorts and unique stays",
   "town": "Wisconsin Dells",
   "state": "Wisconsin",
-  "lat": 43.6709,
-  "lng": -89.8971,
+  "lat": 43.6275,
+  "lng": -89.911,
   "kind": "episode",
   "hours": 4,
   "tags": [
@@ -584,8 +596,8 @@ window.PLACES = [
   "name": "Dells attractions after dark and indoors",
   "town": "Wisconsin Dells",
   "state": "Wisconsin",
-  "lat": 43.5841,
-  "lng": -89.8971,
+  "lat": 43.5568,
+  "lng": -89.87,
   "kind": "episode",
   "hours": 4,
   "tags": [
@@ -661,8 +673,8 @@ window.PLACES = [
   "name": "Dells supper clubs and Dawn Manor",
   "town": "Lake Delton",
   "state": "Wisconsin",
-  "lat": 43.53,
-  "lng": -89.8022,
+  "lat": 43.5275,
+  "lng": -89.771,
   "kind": "episode",
   "hours": 3,
   "tags": [
@@ -746,8 +758,8 @@ window.PLACES = [
   "name": "Seth Peterson Cottage",
   "town": "Lake Delton",
   "state": "Wisconsin",
-  "lat": 43.5493,
-  "lng": -89.6837,
+  "lat": 43.5568,
+  "lng": -89.672,
   "kind": "episode",
   "hours": 2,
   "tags": [

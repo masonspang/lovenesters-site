@@ -8661,11 +8661,6 @@ window.MORE_VIDEOS = [
   "n": 75
  },
  {
-  "id": "jl5Kt3hd4KU",
-  "title": "LoveNesters New Series Announcement",
-  "n": 136
- },
- {
   "id": "UNLlrt5b8-o",
   "title": "Finding Parks Canada Red Chairs along Lake Superior",
   "n": 141
@@ -8681,18 +8676,8 @@ window.MORE_VIDEOS = [
   "n": 184
  },
  {
-  "id": "YqcWnLjZ7dA",
-  "title": "New Series Announcement - Lake Superior Circle Tour",
-  "n": 193
- },
- {
   "id": "YiU49FKhWkc",
   "title": "Check out these vintage snowmobiles and the people who restored them.",
   "n": 260
- },
- {
-  "id": "iqtbLTNNx0E",
-  "title": "LoveNesters Trailer",
-  "n": 265
  }
 ];

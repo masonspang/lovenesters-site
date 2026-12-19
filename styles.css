@@ -624,3 +624,8 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .navsocial a:hover{background:rgba(255,255,255,.15)}
 .navsocial svg{width:26px;height:26px}
 @media (max-width:600px){.navsocial{order:1;margin-left:auto}.links{order:2}.navsocial svg{width:24px;height:24px}}
+.rtphead{margin:14px 0 8px}
+.rtplay{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.rtplay a{display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:#0b5a87;color:#fff;text-decoration:none;box-shadow:0 4px 0 #56c1ff}
+.rtplay a span{font-size:14px;opacity:.85}
+.rtplay a:hover{filter:brightness(1.1)}

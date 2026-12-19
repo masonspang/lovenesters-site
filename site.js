@@ -40,14 +40,14 @@
           <a href="${root}index.html#videos">Videos</a><a href="${root}plan.html">Plan a trip</a><a href="${root}map.html">Adventure map</a>
           <a href="${root}events.html">Events</a><a href="${root}resources.html">Trip resources</a></nav>
         <nav class="fcol" aria-label="About"><b>About</b>
-          <a href="${root}index.html#about">Our story</a><a href="${root}partners.html">Work with us</a><a href="${root}index.html#contact">Contact</a>
-          <a href="mailto:${EMAIL}">${EMAIL}</a></nav>
+          <a href="${root}index.html#about">Our story</a><a href="${root}partners.html">Work with us</a><a href="${root}index.html#contact">Contact</a></nav>
         <nav class="fcol" aria-label="Follow"><b>Follow</b>
           <a href="https://www.youtube.com/@Lovenesters" target="_blank" rel="noopener">YouTube</a>
           <a href="https://www.facebook.com/LoveNesters/" target="_blank" rel="noopener">Facebook</a>
           <a href="https://www.instagram.com/Lovenesters/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://lovenesters-shop.fourthwall.com/" target="_blank" rel="noopener">Merch shop</a></nav>
       </div>
+      <div class="wrap femail">Email us: <a href="mailto:${EMAIL}">${EMAIL}</a></div>
       <div class="wrap flegal">
         <p>© ${new Date().getFullYear()} LoveNesters · Jeff and Debbye · Made in the Midwest<span id="yr" hidden></span></p>
         <p>Some links on this site may be affiliate links. If you buy through them we may earn a small commission at no extra cost to you. Hosted or sponsored visits are always disclosed in our videos.</p>

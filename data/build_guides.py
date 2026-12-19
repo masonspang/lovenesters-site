@@ -61,7 +61,7 @@ LOGO = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"
 <path d="M6 36c4 16 48 16 52 0" fill="#8a5a2b"/><path d="M6 36c8 6 44 6 52 0M9 42c10 5 36 5 46 0M14 48c8 3 28 3 36 0" stroke="#c48a4a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
 <path d="M32 34c-9-6-14-11-14-17a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 6-5 11-14 17z" fill="#e04a3f"/></symbol></defs></svg>'''
 FAV = ('<link rel="icon" type="image/png" href="../images/icon-64.png">\n<link rel="apple-touch-icon" href="../images/icon-180.png">'
-       '\n<meta name="theme-color" content="#0b5a87">\n<meta property="og:image" content="../images/logo-512.png">')
+       '\n<meta name="theme-color" content="#0b5a87">\n<meta property="og:image" content="https://lovenesters.com/images/logo-512.png">')
 
 
 def page(title, desc, search, body, cur, extra_head=''):

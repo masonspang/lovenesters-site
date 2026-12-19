@@ -148,7 +148,7 @@
   };
   const img = src => src ? `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '';
   const scard = (key, attr, on) => `
-      <button type="button" class="scard" ${attr}="${esc(key)}" aria-pressed="${on}">
+      <button type="button" class="stcard" ${attr}="${esc(key)}" aria-pressed="${on}">
         <span class="sphoto">${img(PICS[key])}</span><b>${esc(key)}</b>
       </button>`;
   const card = ([p, i]) => `
@@ -164,14 +164,14 @@
     for (const x of vis) { const st = x[0].state; if (!byState.has(st)) byState.set(st, []); byState.get(st).push(x); }
     const states = [...byState.keys()].sort((a, b) => byState.get(b).length - byState.get(a).length || a.localeCompare(b));
     if (curState && !byState.has(curState)) { curState = null; curArea = null; }
-    let html = `<div class="sgrid2">${states.map(st => scard(st, 'data-st', st === curState)).join('')}</div>`;
+    let html = `<div class="stgrid">${states.map(st => scard(st, 'data-st', st === curState)).join('')}</div>`;
     if (curState) {
       const items = byState.get(curState);
       html += `<div class="stdetail" id="stdetail"><h3>${esc(curState)}</h3>`;
       if (curState === 'Wisconsin') {
         const subs = AREA_ORDER.map(a => [a, items.filter(([p]) => area(p) === a)]).filter(([, l]) => l.length);
         if (curArea && !subs.some(([a]) => a === curArea)) curArea = null;
-        html += `<p class="note">Pick an area.</p><div class="sgrid2 areas">${subs.map(([a]) => scard(a, 'data-area', a === curArea)).join('')}</div>`;
+        html += `<p class="note">Pick an area.</p><div class="stgrid areas">${subs.map(([a]) => scard(a, 'data-area', a === curArea)).join('')}</div>`;
         if (curArea) html += `<h3 class="areahead">${esc(curArea)}</h3><div class="plist">${subs.find(([a]) => a === curArea)[1].map(card).join('')}</div>`;
       } else html += `<div class="plist">${items.map(card).join('')}</div>`;
       html += '</div>';

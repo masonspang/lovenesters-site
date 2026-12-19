@@ -629,3 +629,7 @@ form.nl{background:none;border:0;padding:0;border-radius:0}
 .rtplay a{display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:#0b5a87;color:#fff;text-decoration:none;box-shadow:0 4px 0 #56c1ff}
 .rtplay a span{font-size:14px;opacity:.85}
 .rtplay a:hover{filter:brightness(1.1)}
+.femail{padding-top:8px;padding-bottom:4px;font-weight:700}
+.femail a{white-space:nowrap;color:inherit;text-underline-offset:3px}
+footer#site-footer .femail{display:block;margin-top:20px}
+footer#site-footer .fgrid2{align-items:start}

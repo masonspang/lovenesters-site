@@ -1,5 +1,6 @@
 name: Update channel stats
-# Every Monday morning, pull the channel's subscriber, view and video counts into data/stats.json.
+# Every Monday morning, pull the channel's subscriber, view and video counts into data/stats.json
+# and the channel's playlists into data/playlists.json.
 # Needs a repository secret named YT_API_KEY (a YouTube Data API v3 key).
 on:
   schedule:
@@ -17,9 +18,12 @@ jobs:
       - run: python3 data/update_stats.py
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      - run: python3 data/update_playlists.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add data/stats.json
+          git add data/stats.json data/playlists.json
           git diff --cached --quiet || (git commit -m "Weekly channel stats" && git push)

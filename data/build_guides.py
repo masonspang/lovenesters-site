@@ -73,6 +73,8 @@ def page(title, desc, search, body, cur, extra_head=''):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCG7NQ8D7D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-DCG7NQ8D7D');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="claude:search" content="{e(search)}">

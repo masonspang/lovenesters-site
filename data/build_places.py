@@ -341,6 +341,18 @@ def main():
                     v.pop('chapter', None)
     for p in out:
         p.pop('whats', None)
+    # Hand fixes to planner tags (a stop inherits its video's tags, so a cheese factory on a road trip needs 'food').
+    TAG_FIX = {
+        'food': (['Nelson Cheese Factory', 'Stockholm Pie and General Store', 'National Brewery Museum and Potosi Brewery',
+                  'National Mustard Museum'],
+                 ['Stoughton', 'West Bend', 'Kickapoo Valley', 'Mackinac Island', 'Rapid City', 'Dubuque', 'Mankato']),
+    }
+    for tag, (add, drop) in TAG_FIX.items():
+        for p in out:
+            if p['name'] in add and tag not in p['tags']:
+                p['tags'].append(tag)
+            if p['name'] in drop and tag in p['tags']:
+                p['tags'].remove(tag)
     # Spread the many Dells-area pins in a small ring so each one can be clicked.
     import math
     ring = [p for p in out if p['town'] in ('Wisconsin Dells', 'Lake Delton') and p['name'] != 'Wisconsin Dells']

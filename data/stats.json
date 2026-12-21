@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "subscribers": 16800,
- "totalViews": 3807321,
- "videos": 405,
+ "totalViews": 3821722,
+ "videos": 406,
  "monthlyViews": null,
  "history": [
   {
@@ -12,6 +12,10 @@
   {
    "date": "2026-12-19",
    "views": 3807321
+  },
+  {
+   "date": "2026-12-21",
+   "views": 3821722
   }
  ]
 }
